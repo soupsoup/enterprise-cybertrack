@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:16:56.088Z",
+ "generated": "2026-11-29T14:19:40.950Z",
  "cves": [
   {
    "id": "CVE-2026-50691",
@@ -11500,7 +11500,7 @@
    "title": "Out-of-bounds read in Windows Text Services Framework allows an authorized attacker to elevate privileges...",
    "summary": "Out-of-bounds read in Windows Text Services Framework allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-119929",
@@ -11513,7 +11513,7 @@
    "title": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-95942",
@@ -11544,7 +11544,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-95953",
@@ -11575,7 +11575,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-119960",
@@ -11588,7 +11588,7 @@
    "title": "Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "summary": "Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00282
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-119961",
@@ -11601,7 +11601,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00554
+   "epss": 0.00542
   },
   {
    "id": "CVE-2026-119962",
@@ -11614,7 +11614,7 @@
    "title": "Double free in Windows Cred SSProvider Protocol allows an unauthorized attacker to execute code over a...",
    "summary": "Double free in Windows Cred SSProvider Protocol allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-119963",
@@ -11627,7 +11627,7 @@
    "title": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
    "summary": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-119964",
@@ -11640,7 +11640,7 @@
    "title": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
    "summary": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-119966",
@@ -11653,7 +11653,7 @@
    "title": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges...",
    "summary": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00282
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-119967",
@@ -11666,7 +11666,7 @@
    "title": "Use after free in Windows Message Queuing Queue Manager allows an unauthorized attacker to execute code over...",
    "summary": "Use after free in Windows Message Queuing Queue Manager allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-119969",
@@ -11679,7 +11679,7 @@
    "title": "Heap-based buffer overflow in Graphic Fonts allows an unauthorized attacker to execute code over a network.",
    "summary": "Heap-based buffer overflow in Graphic Fonts allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-115338",
@@ -13299,7 +13299,7 @@
      "version": "19.5.0"
     }
    ],
-   "epss": 0.00293
+   "epss": 0.00318
   },
   {
    "id": "CVE-2026-15723",
@@ -39811,7 +39811,7 @@
    "published": "2026-10-01",
    "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet...",
    "summary": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2.0 through 7.2.9, FortiMail 7.0 all versions may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.",
-   "epss": 0.01473,
+   "epss": 0.15652,
    "kevAdded": "2026-10-01",
    "affects": [
     {
@@ -64218,7 +64218,7 @@
    "published": "2026-09-08",
    "title": "A condition in the ScreenConnect client may allow files to be transferred and executed through an active...",
    "summary": "A condition in the ScreenConnect client may allow files to be transferred and executed through an active remote session without authorization or Host confirmation in certain circumstances. ScreenConnect servers are not impacted.",
-   "epss": 0.00924,
+   "epss": 0.01317,
    "kevAdded": "2026-09-11",
    "affects": [
     {
