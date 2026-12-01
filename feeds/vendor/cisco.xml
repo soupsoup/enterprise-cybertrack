@@ -6,12 +6,23 @@
 <description>High and critical Cisco vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/cisco.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-76506 Cisco ucs central software: A vulnerability in the web-based management interface of Cisco UCS Central Software could allow an...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-76506</link>
+<guid isPermaLink="false">CVE-2026-76506</guid>
+<pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+<category>Identity &amp; Directory</category>
+<description>A vulnerability in the web-based management interface of Cisco UCS Central Software could allow an authenticated, remote attacker to achieve remote code execution or conduct information disclosure attacks on an affected device.
+
+This vulnerability is due to insufficient validation of user-supplied input in an HTTP request. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected endpoint on an affected device. A successful exploit could allow the attacker to execute arbitrary commands, write arbitrary files to the filesystem, and obtain sensitive information. To exploit this vulnerability, the attacker must have valid user credentials on the affected device.
+Cisco has released software updates that address this vulnerability There are no workarounds that address this vulnerability. | CVSS 7.6 | EPSS 1.7%</description>
+</item>
+<item>
 <title>CVE-2026-76418 Cisco adaptive security appliance software: A vulnerability in the Remote Access SSL VPN service of Cisco Secure Firewall Adaptive Security Appliance...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-76418</link>
 <guid isPermaLink="false">CVE-2026-76418</guid>
 <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>A vulnerability in the Remote Access SSL VPN service of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition. This vulnerability is due to logic errors when secondary authentication is configured on a tunnel group. An attacker could exploit this vulnerability by sending a crafted request when connecting to the SSL remote access VPN. A successful exploit could allow the attacker to cause the affected device to reload, resulting in a DoS condition. | CVSS 8.6 | Known exploited (CISA KEV, added 2026-10-29) | EPSS 1.0%</description>
+<description>A vulnerability in the Remote Access SSL VPN service of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition. This vulnerability is due to logic errors when secondary authentication is configured on a tunnel group. An attacker could exploit this vulnerability by sending a crafted request when connecting to the SSL remote access VPN. A successful exploit could allow the attacker to cause the affected device to reload, resulting in a DoS condition. | CVSS 8.6 | Known exploited (CISA KEV, added 2026-10-29) | EPSS 9.0%</description>
 </item>
 <item>
 <title>CVE-2026-76519 Cisco asyncos: A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco Secure Email Gateway could allow an...</title>
@@ -21,7 +32,7 @@
 <category>Email &amp; Collaboration</category>
 <description>A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.
 
-This vulnerability is due to improper handling of email attachments when the file reputation service is enabled. An attacker could exploit this vulnerability by sending an email that contains a crafted attachment through an affected device. A successful exploit could allow the attacker to write arbitrary files and execute commands with&amp;nbsp;root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-10-14) | EPSS 2.7%</description>
+This vulnerability is due to improper handling of email attachments when the file reputation service is enabled. An attacker could exploit this vulnerability by sending an email that contains a crafted attachment through an affected device. A successful exploit could allow the attacker to write arbitrary files and execute commands with&amp;nbsp;root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-10-14) | EPSS 6.6%</description>
 </item>
 <item>
 <title>CVE-2026-76504 Cisco catalyst sd-wan manager: A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could...</title>
@@ -31,7 +42,7 @@ This vulnerability is due to improper handling of email attachments when the fil
 <category>Network Infrastructure</category>
 <description>A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user.
 
-This vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-30) | EPSS 1.3%</description>
+This vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-30) | EPSS 44.1%</description>
 </item>
 <item>
 <title>CVE-2026-20234 Cisco identity services engine: As part of Cisco&apos;s ongoing commitment to proactive security and product quality, the Cisco Identity Services...</title>
@@ -51,7 +62,7 @@ The vulnerabilities tracked by CVE-2026-20234 are related to insufficiently prot
 <category>Identity &amp; Directory</category>
 <description>As part of Cisco&apos;s ongoing commitment to proactive security and product quality, the Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC), engineering teams have conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
 
-The vulnerabilities tracked by CVE-2026-20130 are related to improper neutralization of special elements issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-74. | CVSS 10 | EPSS 0.5%</description>
+The vulnerabilities tracked by CVE-2026-20130 are related to improper neutralization of special elements issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-74. | CVSS 10 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-20192 Cisco identity services engine: As part of Cisco&apos;s ongoing commitment to proactive security and product quality, the Cisco Identity Services...</title>
@@ -71,7 +82,7 @@ The vulnerabilities tracked by CVE-2026-20192 are related to improper access con
 <category>Identity &amp; Directory</category>
 <description>A vulnerability in the REST API of Cisco ISE could allow an authenticated, remote attacker to upload or copy arbitrary files on an affected device.
 
-This vulnerability is due to insufficient validation in file operations. An attacker could exploit this vulnerability by uploading a file with a crafted path. A successful exploit could allow the attacker to upload files to arbitrary locations and execute arbitrary commands as root on the affected device.&amp;nbsp;To exploit this vulnerability, the attacker must have valid administrative credentials. | CVSS 7.2 | EPSS 0.9%</description>
+This vulnerability is due to insufficient validation in file operations. An attacker could exploit this vulnerability by uploading a file with a crafted path. A successful exploit could allow the attacker to upload files to arbitrary locations and execute arbitrary commands as root on the affected device.&amp;nbsp;To exploit this vulnerability, the attacker must have valid administrative credentials. | CVSS 7.2 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-76425 Cisco identity services engine: A vulnerability in the APIs of Cisco ISE could allow an authenticated, remote attacker to conduct SQL...</title>
@@ -81,7 +92,7 @@ This vulnerability is due to insufficient validation in file operations. An atta
 <category>Identity &amp; Directory</category>
 <description>A vulnerability in the APIs of Cisco ISE could allow an authenticated, remote attacker to conduct SQL injection attacks against the backend database.
 
-This vulnerability is due to insufficient validation of certain parameters that are concatenated directly into an SQL query. An attacker could exploit this vulnerability by sending a crafted request that contains SQL statements to an affected endpoint. A successful exploit could allow the attacker to read arbitrary content from the SQL database and conduct server-side request forgery (SSRF) attacks. To exploit this vulnerability, the attacker must have valid administrative credentials. | CVSS 7.6 | EPSS 0.4%</description>
+This vulnerability is due to insufficient validation of certain parameters that are concatenated directly into an SQL query. An attacker could exploit this vulnerability by sending a crafted request that contains SQL statements to an affected endpoint. A successful exploit could allow the attacker to read arbitrary content from the SQL database and conduct server-side request forgery (SSRF) attacks. To exploit this vulnerability, the attacker must have valid administrative credentials. | CVSS 7.6 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-76460 Cisco identity services engine: A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote...</title>
@@ -91,7 +102,7 @@ This vulnerability is due to insufficient validation of certain parameters that 
 <category>Identity &amp; Directory</category>
 <description>A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote attacker to bypass authentication.
 
-This vulnerability is due to insufficient authentication control on an API endpoint. An attacker could exploit this vulnerability by sending a crafted request to an affected API endpoint. A successful exploit could allow the attacker to gain unauthorized access to the affected device by bypassing the web-based management interface. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-16) | EPSS 11.8%</description>
+This vulnerability is due to insufficient authentication control on an API endpoint. An attacker could exploit this vulnerability by sending a crafted request to an affected API endpoint. A successful exploit could allow the attacker to gain unauthorized access to the affected device by bypassing the web-based management interface. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-16) | EPSS 76.0%</description>
 </item>
 <item>
 <title>CVE-2026-76461 Cisco asyncos: A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an...</title>
@@ -101,7 +112,7 @@ This vulnerability is due to insufficient authentication control on an API endpo
 <category>Email &amp; Collaboration</category>
 <description>A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system.
 
-This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-14) | EPSS 3.3%</description>
+This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-14) | EPSS 40.2%</description>
 </item>
 </channel>
 </rss>

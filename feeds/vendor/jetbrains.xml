@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-132891</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull requests | CVSS 9.8 | EPSS 0.8%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull requests | CVSS 9.8 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-132893 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 an SSRF via pipeline repository branch listing was...</title>
@@ -35,7 +35,7 @@
 <guid isPermaLink="false">CVE-2026-132895</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Subversion VCS root settings | CVSS 7.5 | EPSS 0.6%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Subversion VCS root settings | CVSS 7.5 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-132897 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 improper authorization allowed access to credentials...</title>
@@ -51,7 +51,7 @@
 <guid isPermaLink="false">CVE-2026-132898</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 arbitrary file write on the server was possible via Kotlin DSL settings | CVSS 7.2 | EPSS 0.6%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 arbitrary file write on the server was possible via Kotlin DSL settings | CVSS 7.2 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-132899 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 stored XSS in the NPM Registry build feature was...</title>
@@ -83,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-132902</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 access keys of parent project AWS connections could be disclosed | CVSS 7.7 | EPSS 1.1%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 access keys of parent project AWS connections could be disclosed | CVSS 7.7 | EPSS 1.0%</description>
 </item>
 <item>
 <title>CVE-2026-132903 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 missing authorization allowed any authenticated user...</title>
@@ -115,7 +115,7 @@
 <guid isPermaLink="false">CVE-2026-132906</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via native code loading in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.7%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via native code loading in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-132907 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 project viewers could redirect GitHub App connection...</title>
@@ -123,7 +123,7 @@
 <guid isPermaLink="false">CVE-2026-132907</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 project viewers could redirect GitHub App connection credentials of parent projects | CVSS 8.1 | EPSS 0.4%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 project viewers could redirect GitHub App connection credentials of parent projects | CVSS 8.1 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-132908 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Mercurial VCS...</title>
@@ -131,7 +131,7 @@
 <guid isPermaLink="false">CVE-2026-132908</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Mercurial VCS root settings | CVSS 7.5 | EPSS 0.6%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Mercurial VCS root settings | CVSS 7.5 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-132909 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via Mercurial...</title>
@@ -155,7 +155,7 @@
 <guid isPermaLink="false">CVE-2026-132911</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via build access codes disclosed to project users | CVSS 7.5 | EPSS 0.5%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via build access codes disclosed to project users | CVSS 7.5 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-132912 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via class...</title>
@@ -163,7 +163,7 @@
 <guid isPermaLink="false">CVE-2026-132912</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via class injection in the Kotlin DSL sandbox | CVSS 7.2 | EPSS 0.8%</description>
+<description>In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via class injection in the Kotlin DSL sandbox | CVSS 7.2 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-132913 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 stored XSS on the P4 Code Review build tab was...</title>
@@ -251,7 +251,55 @@
 <guid isPermaLink="false">CVE-2026-133027</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 privilege escalation was possible via username handling in token authentication | CVSS 8.8 | EPSS 0.6%</description>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 privilege escalation was possible via username handling in token authentication | CVSS 8.8 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-133014 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via public reflection in...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133014</link>
+<guid isPermaLink="false">CVE-2026-133014</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via public reflection in the Kotlin DSL sandbox | CVSS 7.2 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-133015 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via boot classpath...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133015</link>
+<guid isPermaLink="false">CVE-2026-133015</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via boot classpath libraries in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.5%</description>
+</item>
+<item>
+<title>CVE-2026-133016 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via script definitions in...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133016</link>
+<guid isPermaLink="false">CVE-2026-133016</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via script definitions in the Kotlin DSL settings repository | CVSS 8.8 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133017 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via Git VCS root settings</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133017</link>
+<guid isPermaLink="false">CVE-2026-133017</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via Git VCS root settings | CVSS 8 | EPSS 0.5%</description>
+</item>
+<item>
+<title>CVE-2026-133018 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via a UI patches callback...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133018</link>
+<guid isPermaLink="false">CVE-2026-133018</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via a UI patches callback in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133019 JetBrains teamcity: In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via a context parameters...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133019</link>
+<guid isPermaLink="false">CVE-2026-133019</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via a context parameters callback in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-123293 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.3, 
@@ -299,7 +347,7 @@
 <guid isPermaLink="false">CVE-2026-123305</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>In JetBrains IntelliJ IDEA before 2026.3 path traversal was possible via unpacking Dev Container archives from a remote host | CVSS 7.5 | EPSS 0.4%</description>
+<description>In JetBrains IntelliJ IDEA before 2026.3 path traversal was possible via unpacking Dev Container archives from a remote host | CVSS 7.5 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-123306 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.3 improper checks allowed server certificates to be added to the trust...</title>
@@ -317,7 +365,7 @@
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
 <description>In JetBrains IntelliJ IDEA before 2026.3, 
-2026.2.1 command injection was possible in untrusted projects via Tomcat run configurations on WSL | CVSS 7.8 | EPSS 0.7%</description>
+2026.2.1 command injection was possible in untrusted projects via Tomcat run configurations on WSL | CVSS 7.8 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-123838 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.3 code execution was possible in Safe Mode via UI Designer form file</title>
@@ -381,7 +429,7 @@
 <guid isPermaLink="false">CVE-2026-123281</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains Datalore before 2026.4 notebook code could execute commands in the sidecar container via the mount broker | CVSS 7.5 | EPSS 0.6%</description>
+<description>In JetBrains Datalore before 2026.4 notebook code could execute commands in the sidecar container via the mount broker | CVSS 7.5 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-123282 JetBrains datalore: In JetBrains Datalore before 2026.4 missing expiration validation of account tokens allowed a new...</title>
@@ -405,7 +453,7 @@
 <guid isPermaLink="false">CVE-2026-123836</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains Datalore before 2026.4 workspace collaborators could obtain the owner&apos;s SSH private key via Git backup | CVSS 8.8 | EPSS 0.6%</description>
+<description>In JetBrains Datalore before 2026.4 workspace collaborators could obtain the owner&apos;s SSH private key via Git backup | CVSS 8.8 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-111094 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 
@@ -417,7 +465,7 @@
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2, 
 2026.1.4, 
-2025.11.8 remote code execution via a whitelist bypass in the build messages protocol was possible | CVSS 8.1 | EPSS 0.7%</description>
+2025.11.8 remote code execution via a whitelist bypass in the build messages protocol was possible | CVSS 8.1 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-111095 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 
@@ -429,7 +477,7 @@
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2, 
 2026.1.4, 
-2025.11.8 stored XSS in the classic project overview was possible | CVSS 8 | EPSS 0.3%</description>
+2025.11.8 stored XSS in the classic project overview was possible | CVSS 8 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-106218 JetBrains teamcity: In JetBrains TeamCity before 2026.1.3
@@ -439,7 +487,7 @@
 <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.1.3
-2025.11.7 kotlin DSL sandbox escape leading to RCE on the server was possible | CVSS 8.8 | EPSS 0.5%</description>
+2025.11.7 kotlin DSL sandbox escape leading to RCE on the server was possible | CVSS 8.8 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-103493 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19422 stored XSS via Mermaid and LaTeX content was possible</title>
@@ -447,7 +495,7 @@
 <guid isPermaLink="false">CVE-2026-103493</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19422 stored XSS via Mermaid and LaTeX content was possible | CVSS 8.1 | EPSS 0.4%</description>
+<description>In JetBrains YouTrack before 2026.2.19422 stored XSS via Mermaid and LaTeX content was possible | CVSS 8.1 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-103488 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19422 missing authorisation allowed authenticated users to add themselves...</title>
@@ -455,7 +503,7 @@
 <guid isPermaLink="false">CVE-2026-103488</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19422 missing authorisation allowed authenticated users to add themselves to project teams and access restricted issues | CVSS 7.1 | EPSS 0.3%</description>
+<description>In JetBrains YouTrack before 2026.2.19422 missing authorisation allowed authenticated users to add themselves to project teams and access restricted issues | CVSS 7.1 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-103490 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19422 privilege escalation was possible via user group links</title>
@@ -463,7 +511,7 @@
 <guid isPermaLink="false">CVE-2026-103490</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19422 privilege escalation was possible via user group links | CVSS 7.2 | EPSS 0.5%</description>
+<description>In JetBrains YouTrack before 2026.2.19422 privilege escalation was possible via user group links | CVSS 7.2 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-100255 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 
@@ -475,7 +523,7 @@
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2, 
 2026.1.4, 
-2025.11.8 administrator account takeover was possible via password reset | CVSS 8.1 | EPSS 0.5%</description>
+2025.11.8 administrator account takeover was possible via password reset | CVSS 8.1 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-100256 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.2.3 rCE via Structural Search script constraints was possible in...</title>
@@ -483,7 +531,7 @@
 <guid isPermaLink="false">CVE-2026-100256</guid>
 <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>In JetBrains IntelliJ IDEA before 2026.2.3 rCE via Structural Search script constraints was possible in untrusted projects | CVSS 7.8 | EPSS 0.2%</description>
+<description>In JetBrains IntelliJ IDEA before 2026.2.3 rCE via Structural Search script constraints was possible in untrusted projects | CVSS 7.8 | EPSS 0.1%</description>
 </item>
 <item>
 <title>CVE-2026-100262 JetBrains youtrack: In JetBrains YouTrack before 2026.2.18991 missing authorisation allowed users with read-only project access...</title>
@@ -499,7 +547,7 @@
 <guid isPermaLink="false">CVE-2026-100266</guid>
 <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains Hub before 2026.2.52366 missing authorisation allowed authenticated users to send arbitrary emails from the server&apos;s trusted address | CVSS 7.7 | EPSS 0.3%</description>
+<description>In JetBrains Hub before 2026.2.52366 missing authorisation allowed authenticated users to send arbitrary emails from the server&apos;s trusted address | CVSS 7.7 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-100268 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19197 project administrators could read comments from other projects via...</title>
@@ -507,7 +555,7 @@
 <guid isPermaLink="false">CVE-2026-100268</guid>
 <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19197 project administrators could read comments from other projects via notification templates | CVSS 7.7 | EPSS 0.3%</description>
+<description>In JetBrains YouTrack before 2026.2.19197 project administrators could read comments from other projects via notification templates | CVSS 7.7 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-100273 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19197 authorisation bypass in the scripts debugger allowed arbitrary code...</title>
@@ -515,7 +563,7 @@
 <guid isPermaLink="false">CVE-2026-100273</guid>
 <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19197 authorisation bypass in the scripts debugger allowed arbitrary code execution | CVSS 8.2 | EPSS 0.4%</description>
+<description>In JetBrains YouTrack before 2026.2.19197 authorisation bypass in the scripts debugger allowed arbitrary code execution | CVSS 8.2 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-100277 JetBrains youtrack: In JetBrains YouTrack before 2026.2.19197 account takeover was possible by replaying a notification signature</title>
@@ -523,7 +571,7 @@
 <guid isPermaLink="false">CVE-2026-100277</guid>
 <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains YouTrack before 2026.2.19197 account takeover was possible by replaying a notification signature | CVSS 8.9 | EPSS 0.4%</description>
+<description>In JetBrains YouTrack before 2026.2.19197 account takeover was possible by replaying a notification signature | CVSS 8.9 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-100253 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 
@@ -535,7 +583,7 @@
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2, 
 2026.1.4, 
-2025.11.8 sandbox escape leading to code execution was possible via the versioned settings Kotlin DSL | CVSS 8.8 | EPSS 0.6%</description>
+2025.11.8 sandbox escape leading to code execution was possible via the versioned settings Kotlin DSL | CVSS 8.8 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-100254 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 
@@ -547,7 +595,7 @@
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2, 
 2026.1.4, 
-2025.11.8 authenticated users could execute commands on Windows servers via CRLF injection in Pipeline Git connection settings | CVSS 8.8 | EPSS 0.7%</description>
+2025.11.8 authenticated users could execute commands on Windows servers via CRLF injection in Pipeline Git connection settings | CVSS 8.8 | EPSS 0.5%</description>
 </item>
 </channel>
 </rss>

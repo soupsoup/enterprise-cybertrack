@@ -19,7 +19,7 @@
 <guid isPermaLink="false">CVE-2026-78623</guid>
 <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>The Okta Access Gateway does not sanitize SAML assertion values before interpolating them into database queries in the advanced mode datastore configuration. The unsanitized values are substituted directly into the query string prior to preparation, resulting in unintended SQL execution against the configured backend database. | CVSS 7.7 | EPSS 0.4%</description>
+<description>The Okta Access Gateway does not sanitize SAML assertion values before interpolating them into database queries in the advanced mode datastore configuration. The unsanitized values are substituted directly into the query string prior to preparation, resulting in unintended SQL execution against the configured backend database. | CVSS 7.7 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-78626 Okta access gateway: The Okta Access Gateway improperly handles input sanitization and regular expression evaluation within its...</title>
@@ -27,7 +27,7 @@
 <guid isPermaLink="false">CVE-2026-78626</guid>
 <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>The Okta Access Gateway improperly handles input sanitization and regular expression evaluation within its Protected Rule authorization check, resulting in an authorization bypass when an administrator has explicitly configured a Protected Rule policy on one or more application resources. | CVSS 8.1 | EPSS 0.4%</description>
+<description>The Okta Access Gateway improperly handles input sanitization and regular expression evaluation within its Protected Rule authorization check, resulting in an authorization bypass when an administrator has explicitly configured a Protected Rule policy on one or more application resources. | CVSS 8.1 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-78627 Okta hyperdrive: The Okta Hyperdrive Integration installer does not mask the OAuth client secret when passed as an MSI...</title>
