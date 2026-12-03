@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:57:09.385Z",
+ "generated": "2026-12-03T05:08:01.174Z",
  "cves": [
   {
    "id": "CVE-2026-133637",
@@ -31,7 +31,7 @@
      "toExcl": "7.5.0"
     }
    ],
-   "epss": 0.01257
+   "epss": 0.02057
   },
   {
    "id": "CVE-2026-50691",
@@ -12095,7 +12095,7 @@
    "title": "Use after free in Windows Filter Manager allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Filter Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00276
+   "epss": 0.0027
   },
   {
    "id": "CVE-2026-113758",
@@ -12108,7 +12108,7 @@
    "title": "Out-of-bounds read in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "summary": "Out-of-bounds read in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-113760",
@@ -12121,7 +12121,7 @@
    "title": "Heap-based buffer overflow in Windows XWizard Framework allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows XWizard Framework allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-113761",
@@ -12134,7 +12134,7 @@
    "title": "Untrusted pointer dereference in Windows Container Isolation FS Filter Driver (unionfs.sys) allows an...",
    "summary": "Untrusted pointer dereference in Windows Container Isolation FS Filter Driver (unionfs.sys) allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00236
+   "epss": 0.0023
   },
   {
    "id": "CVE-2026-113762",
@@ -12147,7 +12147,7 @@
    "title": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges...",
    "summary": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-113765",
@@ -12160,7 +12160,7 @@
    "title": "Heap-based buffer overflow in Windows File Server Resource Management Service allows an authorized attacker...",
    "summary": "Heap-based buffer overflow in Windows File Server Resource Management Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-113767",
@@ -12225,7 +12225,7 @@
    "title": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute...",
    "summary": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00949
+   "epss": 0.00929
   },
   {
    "id": "CVE-2026-113819",
@@ -12238,7 +12238,7 @@
    "title": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00335
+   "epss": 0.00327
   },
   {
    "id": "CVE-2026-113820",
@@ -12290,7 +12290,7 @@
    "title": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00286
+   "epss": 0.00279
   },
   {
    "id": "CVE-2026-116706",
@@ -12303,7 +12303,7 @@
    "title": "Use after free in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute...",
    "summary": "Use after free in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute code over an adjacent network.",
    "affects": [],
-   "epss": 0.00482
+   "epss": 0.00471
   },
   {
    "id": "CVE-2026-116707",
@@ -12316,7 +12316,7 @@
    "title": "Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate...",
    "summary": "Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-116710",
@@ -12329,7 +12329,7 @@
    "title": "Heap-based buffer overflow in Windows Message Queuing allows an unauthorized attacker to execute code over a...",
    "summary": "Heap-based buffer overflow in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00877
+   "epss": 0.00858
   },
   {
    "id": "CVE-2026-116714",
@@ -12342,7 +12342,7 @@
    "title": "Incorrect authorization in Windows AppX Deployment Service allows an authorized attacker to elevate...",
    "summary": "Incorrect authorization in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00351
+   "epss": 0.00343
   },
   {
    "id": "CVE-2026-116928",
@@ -12355,7 +12355,7 @@
    "title": "Out-of-bounds write in Microsoft Windows Search Component allows an unauthorized attacker to execute code...",
    "summary": "Out-of-bounds write in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.0846
+   "epss": 0.08959
   },
   {
    "id": "CVE-2026-118116",
@@ -12417,7 +12417,7 @@
      "toExcl": "17.0.5045.3"
     }
    ],
-   "epss": 0.0194
+   "epss": 0.00784
   },
   {
    "id": "CVE-2026-118117",
@@ -12641,7 +12641,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.00902
+   "epss": 0.00882
   },
   {
    "id": "CVE-2026-118151",
@@ -12660,7 +12660,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.0108
+   "epss": 0.01057
   },
   {
    "id": "CVE-2026-118153",
@@ -12679,7 +12679,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.013
+   "epss": 0.01272
   },
   {
    "id": "CVE-2026-118154",
@@ -12698,7 +12698,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.01035
+   "epss": 0.01036
   },
   {
    "id": "CVE-2026-118157",
@@ -12717,7 +12717,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.00999
+   "epss": 0.00978
   },
   {
    "id": "CVE-2026-118207",
@@ -12736,7 +12736,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.01175
+   "epss": 0.01176
   },
   {
    "id": "CVE-2026-118208",
@@ -12755,7 +12755,7 @@
      "toExcl": "15.02.2562.057"
     }
    ],
-   "epss": 0.00821
+   "epss": 0.00804
   },
   {
    "id": "CVE-2026-119886",
@@ -12768,7 +12768,7 @@
    "title": "Missing authentication for critical function in Windows Telephony Service allows an authorized attacker to...",
    "summary": "Missing authentication for critical function in Windows Telephony Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00655
+   "epss": 0.00641
   },
   {
    "id": "CVE-2026-119888",
@@ -12781,7 +12781,7 @@
    "title": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00277
+   "epss": 0.0027
   },
   {
    "id": "CVE-2026-119941",
@@ -12890,7 +12890,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00258
+   "epss": 0.00252
   },
   {
    "id": "CVE-2026-121349",
@@ -12903,7 +12903,7 @@
    "title": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path...",
    "summary": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to gain elevated access or control over the victim's account or session. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.0128
+   "epss": 0.01308
   },
   {
    "id": "CVE-2026-121350",
@@ -12916,7 +12916,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could lead to disclosure of sensitive memory. A low-privileged attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.00769
+   "epss": 0.00786
   },
   {
    "id": "CVE-2026-121351",
@@ -12968,7 +12968,7 @@
    "title": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path...",
    "summary": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01137
+   "epss": 0.01187
   },
   {
    "id": "CVE-2026-121355",
@@ -13046,7 +13046,7 @@
    "title": "Adobe Connect is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that...",
    "summary": "Adobe Connect is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01243
+   "epss": 0.01271
   },
   {
    "id": "CVE-2026-121894",
@@ -13059,7 +13059,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary SQL commands, potentially gaining elevated access or control over the victim's account or session. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01052
+   "epss": 0.01076
   },
   {
    "id": "CVE-2026-121896",
@@ -13072,7 +13072,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01052
+   "epss": 0.01076
   },
   {
    "id": "CVE-2026-121898",
@@ -13085,7 +13085,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01052
+   "epss": 0.01076
   },
   {
    "id": "CVE-2026-121900",
@@ -13098,7 +13098,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary SQL commands. Exploitation of this issue does not require user interaction.",
    "affects": [],
-   "epss": 0.00939
+   "epss": 0.0096
   },
   {
    "id": "CVE-2026-121902",
@@ -13124,7 +13124,7 @@
    "title": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a...",
    "summary": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim's account or session. Scope is changed.",
    "affects": [],
-   "epss": 0.00827
+   "epss": 0.00846
   },
   {
    "id": "CVE-2026-121906",
@@ -13137,7 +13137,7 @@
    "title": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path...",
    "summary": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01137
+   "epss": 0.01162
   },
   {
    "id": "CVE-2026-121908",
@@ -13150,7 +13150,7 @@
    "title": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL...",
    "summary": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
    "affects": [],
-   "epss": 0.01052
+   "epss": 0.01076
   },
   {
    "id": "CVE-2026-121913",
@@ -13164,6 +13164,2439 @@
    "summary": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive information or functionality. Exploitation of this issue does not require user interaction.",
    "affects": [],
    "epss": 0.00866
+  },
+  {
+   "id": "CVE-2026-105512",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Integer underflow (wrap or wraparound) in Microsoft QUIC allows an unauthorized attacker to deny service over...",
+   "summary": "Integer underflow (wrap or wraparound) in Microsoft QUIC allows an unauthorized attacker to deny service over a network.",
+   "affects": [],
+   "epss": 0.01359
+  },
+  {
+   "id": "CVE-2026-112801",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Insufficiently protected credentials in Windows eSCL Scanner allows an authorized attacker to elevate...",
+   "summary": "Insufficiently protected credentials in Windows eSCL Scanner allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00346
+  },
+  {
+   "id": "CVE-2026-112802",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing authorization in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "summary": "Missing authorization in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00346
+  },
+  {
+   "id": "CVE-2026-112804",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-112805",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "summary": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-112810",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Time-of-check time-of-use (toctou) race condition in Windows Cloud Files Mini Filter Driver allows an...",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00212
+  },
+  {
+   "id": "CVE-2026-112811",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Stack-based buffer overflow in Windows Print Spooler Components allows an authorized attacker to elevate...",
+   "summary": "Stack-based buffer overflow in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00771
+  },
+  {
+   "id": "CVE-2026-112812",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows SMB Client allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows SMB Client allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00277
+  },
+  {
+   "id": "CVE-2026-113825",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows SMB...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows SMB Server Network Transport Driver (srvnet.sys) allows an authorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00627
+  },
+  {
+   "id": "CVE-2026-116934",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in SQL Server allows an authorized attacker to elevate privileges over a...",
+   "summary": "Untrusted pointer dereference in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00797
+  },
+  {
+   "id": "CVE-2026-116936",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01079
+  },
+  {
+   "id": "CVE-2026-116937",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00751
+  },
+  {
+   "id": "CVE-2026-116938",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.0066
+  },
+  {
+   "id": "CVE-2026-116941",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00857
+  },
+  {
+   "id": "CVE-2026-116942",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00857
+  },
+  {
+   "id": "CVE-2026-116943",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Buffer over-read in SQL Server allows an unauthorized attacker to disclose information over a network.",
+   "summary": "Buffer over-read in SQL Server allows an unauthorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00973
+  },
+  {
+   "id": "CVE-2026-116944",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00893
+  },
+  {
+   "id": "CVE-2026-116945",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01203
+  },
+  {
+   "id": "CVE-2026-116946",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01035
+  },
+  {
+   "id": "CVE-2026-116947",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00635
+  },
+  {
+   "id": "CVE-2026-118105",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00925
+  },
+  {
+   "id": "CVE-2026-118106",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00692
+  },
+  {
+   "id": "CVE-2026-118108",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "summary": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00654
+  },
+  {
+   "id": "CVE-2026-118109",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01118
+  },
+  {
+   "id": "CVE-2026-118110",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01118
+  },
+  {
+   "id": "CVE-2026-118111",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Origin validation error in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "summary": "Origin validation error in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00426
+  },
+  {
+   "id": "CVE-2026-118112",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper control of generation of code ('code injection') in SQL Server allows an authorized attacker to...",
+   "summary": "Improper control of generation of code ('code injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00916
+  },
+  {
+   "id": "CVE-2026-118113",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00916
+  },
+  {
+   "id": "CVE-2026-118114",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00783
+  },
+  {
+   "id": "CVE-2026-118115",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00783
+  },
+  {
+   "id": "CVE-2026-118120",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1000.7",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.01118
+  },
+  {
+   "id": "CVE-2026-118123",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Point-to-Point Protocol over Ethernet (PPPoE) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00235
+  },
+  {
+   "id": "CVE-2026-118221",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
+   "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-118222",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
+   "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-118223",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-118224",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-118225",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Inclusion of functionality from untrusted control sphere in Windows Advanced Rasterization Platform allows an...",
+   "summary": "Inclusion of functionality from untrusted control sphere in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-118737",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper verification of cryptographic signature in Windows Remote Procedure Call Runtime allows an...",
+   "summary": "Improper verification of cryptographic signature in Windows Remote Procedure Call Runtime allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00738
+  },
+  {
+   "id": "CVE-2026-119382",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows TPM allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Windows TPM allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00412
+  },
+  {
+   "id": "CVE-2026-119386",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Resilient File System (ReFS) allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Resilient File System (ReFS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119387",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to...",
+   "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119388",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to...",
+   "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119389",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Storage allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Storage allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00576
+  },
+  {
+   "id": "CVE-2026-119391",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119392",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Storage Spaces Controller allows an unauthorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00949
+  },
+  {
+   "id": "CVE-2026-119393",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Stack-based buffer overflow in Windows Credential Manager allows an authorized attacker to elevate privileges...",
+   "summary": "Stack-based buffer overflow in Windows Credential Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119397",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119398",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Time-of-check time-of-use (toctou) race condition in Windows Installer allows an authorized attacker to...",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00331
+  },
+  {
+   "id": "CVE-2026-119399",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Double free in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "summary": "Double free in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00236
+  },
+  {
+   "id": "CVE-2026-119401",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119402",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119403",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119405",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Backup Engine allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Backup Engine allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119816",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Microsoft Account Sign-in Assistant allows an authorized attacker to...",
+   "summary": "Heap-based buffer overflow in Windows Microsoft Account Sign-in Assistant allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119817",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Double free in Windows Shell allows an authorized attacker to elevate privileges locally.",
+   "summary": "Double free in Windows Shell allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119818",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Incorrect authorization in Windows Text Services Framework allows an authorized attacker to elevate...",
+   "summary": "Incorrect authorization in Windows Text Services Framework allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00385
+  },
+  {
+   "id": "CVE-2026-119821",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper authorization in Windows Network Connection Broker allows an authorized attacker to elevate...",
+   "summary": "Improper authorization in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00346
+  },
+  {
+   "id": "CVE-2026-119822",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Exposure of sensitive system information to an unauthorized control sphere in Windows Overlay Filter allows...",
+   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00623
+  },
+  {
+   "id": "CVE-2026-119826",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119827",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing authorization in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+   "summary": "Missing authorization in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00274
+  },
+  {
+   "id": "CVE-2026-119831",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119833",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in Windows Message Queuing allows an authorized attacker to elevate privileges...",
+   "summary": "Untrusted pointer dereference in Windows Message Queuing allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119834",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Subsystem for Linux allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119835",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Smart Card allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Smart Card allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119837",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an authorized...",
+   "summary": "Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00618
+  },
+  {
+   "id": "CVE-2026-119844",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00277
+  },
+  {
+   "id": "CVE-2026-119846",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Out-of-bounds read in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
+   "summary": "Out-of-bounds read in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119847",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Kerberos allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Windows Kerberos allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00333
+  },
+  {
+   "id": "CVE-2026-119851",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Time-of-check time-of-use (toctou) race condition in Windows Storage Spaces Controller allows an authorized...",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Windows Storage Spaces Controller allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00236
+  },
+  {
+   "id": "CVE-2026-119853",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted search path in Windows Remote Access API allows an authorized attacker to elevate privileges...",
+   "summary": "Untrusted search path in Windows Remote Access API allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00475
+  },
+  {
+   "id": "CVE-2026-119859",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate...",
+   "summary": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119860",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate...",
+   "summary": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119861",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Internet Connection Sharing (ICS) allows an authorized attacker to...",
+   "summary": "Heap-based buffer overflow in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119862",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Out-of-bounds read in Windows Input System allows an authorized attacker to elevate privileges locally.",
+   "summary": "Out-of-bounds read in Windows Input System allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00333
+  },
+  {
+   "id": "CVE-2026-119866",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119868",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00212
+  },
+  {
+   "id": "CVE-2026-119870",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to elevate privileges...",
+   "summary": "Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00277
+  },
+  {
+   "id": "CVE-2026-119873",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119874",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119876",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows USB Scanner Driver allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows USB Scanner Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119892",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Incorrect authorization in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "summary": "Incorrect authorization in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00367
+  },
+  {
+   "id": "CVE-2026-119893",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Audio...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00212
+  },
+  {
+   "id": "CVE-2026-119894",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-119895",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00276
+  },
+  {
+   "id": "CVE-2026-119898",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Null pointer dereference in Windows PrintWorkflowUserSvc allows an authorized attacker to elevate privileges...",
+   "summary": "Null pointer dereference in Windows PrintWorkflowUserSvc allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00277
+  },
+  {
+   "id": "CVE-2026-119899",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper access control in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+   "summary": "Improper access control in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00346
+  },
+  {
+   "id": "CVE-2026-119900",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.3,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Out-of-bounds read in Windows NTFS allows an authorized attacker to elevate privileges locally.",
+   "summary": "Out-of-bounds read in Windows NTFS allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00426
+  },
+  {
+   "id": "CVE-2026-119903",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00434
+  },
+  {
+   "id": "CVE-2026-119904",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper control of generation of code ('code injection') in Microsoft Windows Speech allows an authorized...",
+   "summary": "Improper control of generation of code ('code injection') in Microsoft Windows Speech allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.01692
+  },
+  {
+   "id": "CVE-2026-119907",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in Windows Function Discovery Resource Publication allows an authorized...",
+   "summary": "Untrusted pointer dereference in Windows Function Discovery Resource Publication allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00333
+  },
+  {
+   "id": "CVE-2026-119908",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Integer underflow (wrap or wraparound) in Windows Storage Spaces Controller allows an unauthorized attacker...",
+   "summary": "Integer underflow (wrap or wraparound) in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00785
+  },
+  {
+   "id": "CVE-2026-119913",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper link resolution before file access ('link following') in Windows Print Spooler Components allows an...",
+   "summary": "Improper link resolution before file access ('link following') in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00288
+  },
+  {
+   "id": "CVE-2026-119916",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Input System allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows Input System allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-69565",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Remote Desktop Gateway Service allows an authorized attacker to execute code locally.",
+   "summary": "Use after free in Remote Desktop Gateway Service allows an authorized attacker to execute code locally.",
+   "affects": [],
+   "epss": 0.00258
+  },
+  {
+   "id": "CVE-2026-70120",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-70231",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Local Security Authority Subsystem Service (LSASS) allows an authorized attacker to...",
+   "summary": "Use after free in Windows Local Security Authority Subsystem Service (LSASS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00286
+  },
+  {
+   "id": "CVE-2026-70240",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing release of memory after effective lifetime in Windows Kerberos allows an unauthorized attacker to...",
+   "summary": "Missing release of memory after effective lifetime in Windows Kerberos allows an unauthorized attacker to deny service over a network.",
+   "affects": [],
+   "epss": 0.01077
+  },
+  {
+   "id": "CVE-2026-72998",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00671
+  },
+  {
+   "id": "CVE-2026-80094",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Remote Desktop Gateway Service allows an authorized attacker to elevate privileges over a...",
+   "summary": "Use after free in Remote Desktop Gateway Service allows an authorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00476
+  },
+  {
+   "id": "CVE-2026-81384",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in DNS Server allows an unauthorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in DNS Server allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00798
+  },
+  {
+   "id": "CVE-2026-83563",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Winlogon allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Winlogon allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00522
+  },
+  {
+   "id": "CVE-2026-83684",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Buffer over-read in Windows iSCSI Target Service allows an unauthorized attacker to disclose information over...",
+   "summary": "Buffer over-read in Windows iSCSI Target Service allows an unauthorized attacker to disclose information over a network.",
+   "affects": [],
+   "epss": 0.00973
+  },
+  {
+   "id": "CVE-2026-83894",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in RPC Runtime allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in RPC Runtime allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00258
+  },
+  {
+   "id": "CVE-2026-85801",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Windows Local Security Authority Subsystem Service (LSASS) allows an authorized attacker to...",
+   "summary": "Use after free in Windows Local Security Authority Subsystem Service (LSASS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.0031
+  },
+  {
+   "id": "CVE-2026-85862",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Double free in Windows Error Reporting allows an authorized attacker to elevate privileges locally.",
+   "summary": "Double free in Windows Error Reporting allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00198
+  },
+  {
+   "id": "CVE-2026-85929",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Incorrect permission assignment for critical resource in Windows Brokering File System allows an authorized...",
+   "summary": "Incorrect permission assignment for critical resource in Windows Brokering File System allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00277
+  },
+  {
+   "id": "CVE-2026-85942",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Windows Camera Frame Server Monitor allows an authorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Windows Camera Frame Server Monitor allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00246
   },
   {
    "id": "CVE-2026-115338",
@@ -13302,7 +15735,7 @@
      "toExcl": "2026.3"
     }
    ],
-   "epss": 0.00338
+   "epss": 0.00361
   },
   {
    "id": "CVE-2026-123302",
@@ -14633,7 +17066,7 @@
     }
    ],
    "kevAdded": "2026-11-25",
-   "epss": 0.01752
+   "epss": 0.01822
   },
   {
    "id": "CVE-2026-118310",
@@ -30007,7 +32440,7 @@
      "toExcl": "18.10.4"
     }
    ],
-   "epss": 0.00534
+   "epss": 0.0059
   },
   {
    "id": "CVE-2026-96958",
@@ -43967,7 +46400,7 @@
    "published": "2026-09-22",
    "title": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious...",
    "summary": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.\n\nImpact:\nThis vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure.\n\n \n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "epss": 0.2636,
+   "epss": 0.28048,
    "kevAdded": "2026-09-22",
    "affects": [
     {
