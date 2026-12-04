@@ -18,6 +18,30 @@ This issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 
 Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 8.8 | EPSS 2.1%</description>
 </item>
 <item>
+<title>CVE-2026-133640 Apache struts: Asymmetric resource consumption (amplification) vulnerability in Apache Struts.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133640</link>
+<guid isPermaLink="false">CVE-2026-133640</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7.4.0 does not cover all affected values. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered as text through the property tag or a form field, the framework can still produce a response many orders of magnitude larger than the request, allowing an unauthenticated remote attacker to exhaust server CPU and outbound network capacity with sustained low-volume traffic. Applications that do not bind request parameters to BigDecimal properties, or never render such a property as text through the property tag or a form field, are not affected. Properties of other numeric types are not affected.
+
+This issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
+
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 7.5 | EPSS 1.1%</description>
+</item>
+<item>
+<title>CVE-2026-133641 Apache struts: Asymmetric resource consumption (amplification) vulnerability in Apache Struts.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133641</link>
+<guid isPermaLink="false">CVE-2026-133641</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Asymmetric resource consumption (amplification) vulnerability in Apache Struts. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered through the number tag, or passed as an argument into a localized message, including the error message of a validator that rejects the value, the framework can build a string many orders of magnitude larger than the request that produced it. The string is built on the server whether or not it is sent to the client, allowing an unauthenticated remote attacker to exhaust server CPU and memory. Applications that do not bind request parameters to BigDecimal properties, or that neither render them with the number tag nor pass them into localized messages, are not affected. Properties of other numeric types are not affected.
+
+This issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
+
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 7.5 | EPSS 1.2%</description>
+</item>
+<item>
 <title>CVE-2026-129448 Apache roller: Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-129448</link>
 <guid isPermaLink="false">CVE-2026-129448</guid>
@@ -52,7 +76,7 @@ Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42. | CVSS 8.1 |
 
 
 
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 60.2%</description>
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 66.6%</description>
 </item>
 <item>
 <title>CVE-2026-109928 Apache ofbiz: Incorrect Implementation of Authentication Algorithm in the password-reset and login JWT validation in Apache...</title>
@@ -1193,30 +1217,6 @@ Users of apache-airflow-providers-keycloak are recommended to upgrade to version
 Affects deployments using the Keycloak auth manager whose realm is shared with other confidential clients. The attacker needs valid credentials for any one of those clients, not for Airflow. Resource authorization is still evaluated per subject, so the access gained is whatever that service account holds, plus any endpoint gated only on being authenticated.
 
 Users of apache-airflow-providers-keycloak are recommended to upgrade to version 0.10.0 or later, which accepts only the configured client on that grant. | CVSS 9.8 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-79993 Apache zookeeper: The `deleteContainer` opcode (0x14/20) is processed without verifying the caller&apos;s ACL permissions, allowing...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-79993</link>
-<guid isPermaLink="false">CVE-2026-79993</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Data &amp; Messaging</category>
-<description>The `deleteContainer` opcode (0x14/20) is processed without verifying the caller&apos;s ACL permissions, allowing any authenticated client to delete specific znodes in the data tree regardless of the ACL restrictions on the znode or its parent. This opcode is considered internal-only and the official client doesn&apos;t have API for it, but a client that can open a plain TCP session on the ZooKeeper client port (2181 by default) - with NO authentication and NO ACL permissions - can delete any empty persistent znode (including regular persistent nodes, container nodes, and TTL nodes) by issuing the raw protocol OpCode deleteContainer (20). The deleteContainer request path completely skips both the session check and the DELETE ACL check that are enforced by the regular delete (OpCode 2) path. This is an authorization bypass / ACL enforcement bug.
-
-This issue affects Apache ZooKeeper: from 3.9.0 through 3.9.5, from 3.8.0 through 3.8.6.
-
-Users are recommended to upgrade to version 3.9.6 or 3.8.7, which fixes the issue. | CVSS 7.5 | EPSS 0.6%</description>
-</item>
-<item>
-<title>CVE-2026-82310 Apache apache-airflow-providers-fab: Apache Airflow FAB provider: deactivating a user account does not stop tokens issued to that account before...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-82310</link>
-<guid isPermaLink="false">CVE-2026-82310</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>Apache Airflow FAB provider: deactivating a user account does not stop tokens issued to that account before deactivation. Password authentication correctly rejects the disabled account, but the Core API continues to accept an existing, unexpired token naming it, and lets that token mint a replacement — so the account keeps its role-scoped access indefinitely after an administrator has disabled it. The user replays their own legitimate credential; no signature forgery or privilege escalation is involved, and the access stays within the roles the account already held.
-
-Affects deployments using Airflow 3 with the FAB auth manager and Core API token authentication, where an administrator deactivates an account whose row remains in the database and whose previously issued token has not expired. The trigger is administrative deactivation as a containment action, which silently fails to contain.
-
-Users of apache-airflow-providers-fab are recommended to upgrade to version 3.9.0 or later, which rejects tokens naming a deactivated account. | CVSS 7.2 | EPSS 1.0%</description>
 </item>
 </channel>
 </rss>
