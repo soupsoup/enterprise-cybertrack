@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T06:01:23.004Z",
+ "generated": "2026-12-05T14:26:32.548Z",
  "status": [
   {
    "company": "checkpoint",
    "label": "Research",
    "url": "https://research.checkpoint.com/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 15
   },
   {
@@ -14,7 +14,7 @@
    "label": "Blog",
    "url": "https://www.crowdstrike.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -22,7 +22,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -30,7 +30,7 @@
    "label": "Blog",
    "url": "https://www.darktrace.com/blog/rss.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 100
   },
   {
@@ -38,7 +38,7 @@
    "label": "WeLiveSecurity",
    "url": "https://www.welivesecurity.com/en/rss/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 100
   },
   {
@@ -46,7 +46,7 @@
    "label": "Outbreak alerts",
    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 20
   },
   {
@@ -54,7 +54,7 @@
    "label": "Security advisories",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 50
   },
   {
@@ -62,7 +62,7 @@
    "label": "Threat signals",
    "url": "https://filestore.fortinet.com/fortiguard/rss/threatsignal.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -70,7 +70,7 @@
    "label": "Threat intelligence blog",
    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 20
   },
   {
@@ -78,15 +78,15 @@
    "label": "Security advisories",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
-   "count": 5439
+   "checked": "2026-12-05T14:26:32.548Z",
+   "count": 5442
   },
   {
    "company": "microsoft",
    "label": "Security blog",
    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -94,7 +94,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -102,7 +102,7 @@
    "label": "Security advisories",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 25
   },
   {
@@ -110,7 +110,7 @@
    "label": "Unit 42 research",
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 15
   },
   {
@@ -118,7 +118,7 @@
    "label": "Blog",
    "url": "https://www.proofpoint.com/us/rss.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -126,7 +126,7 @@
    "label": "Blog",
    "url": "https://blog.qualys.com/feed",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -134,7 +134,7 @@
    "label": "Blog",
    "url": "https://www.rapid7.com/blog/rss/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 20
   },
   {
@@ -142,7 +142,7 @@
    "label": "Blog",
    "url": "https://www.sentinelone.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -150,7 +150,7 @@
    "label": "SentinelLabs research",
    "url": "https://www.sentinelone.com/labs/feed/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -158,7 +158,7 @@
    "label": "Blog",
    "url": "https://www.sophos.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 9
   },
   {
@@ -166,7 +166,7 @@
    "label": "Security advisories",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 50
   },
   {
@@ -174,7 +174,7 @@
    "label": "Threat research",
    "url": "https://blog.talosintelligence.com/rss/",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 15
   },
   {
@@ -182,7 +182,7 @@
    "label": "Blog",
    "url": "https://www.tenable.com/blog/feed",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 10
   },
   {
@@ -190,7 +190,7 @@
    "label": "Cyberthreat news",
    "url": "https://newsroom.trendmicro.com/cyberthreat?pagetemplate=rss",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 25
   },
   {
@@ -198,7 +198,7 @@
    "label": "News releases",
    "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 25
   },
   {
@@ -206,7 +206,7 @@
    "label": "Research",
    "url": "https://feeds.feedburner.com/TrendMicroResearch",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 100
   },
   {
@@ -214,7 +214,7 @@
    "label": "Security blog",
    "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "ok": false,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "page": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "note": "This site shows no publication dates. Dates are estimated from its sitemap and may be later than the real date.",
    "error": "no articles under https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/"
@@ -224,19 +224,131 @@
    "label": "Blog",
    "url": "https://www.wiz.io/feed/rss.xml",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
-   "count": 740
+   "checked": "2026-12-05T14:26:32.548Z",
+   "count": 741
   },
   {
    "company": "zscaler",
    "label": "ThreatLabz research",
    "url": "https://www.zscaler.com/blogs/feeds/security-research",
    "ok": true,
-   "checked": "2026-12-04T06:01:23.004Z",
+   "checked": "2026-12-05T14:26:32.548Z",
    "count": 50
   }
  ],
  "items": [
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+   "date": "2026-12-05T09:17:18.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+   "date": "2026-12-05T09:17:09.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+   "date": "2026-12-05T09:14:58.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
+   "date": "2026-12-05T09:14:29.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "fortinet",
+   "feed": "Threat signals",
+   "title": "NSA Post-Quantum Cryptography Advisory",
+   "link": "https://fortiguard.fortinet.com/threat-signal-report/6690",
+   "date": "2026-12-05T02:03:28.000Z",
+   "summary": "What is the Threat? On December 1, 2026, the National Security Agency (NSA) published the Cybersecurity Advisory (CSA) \"Immediate Actions to Push Toward Post-Quantum\" (PP-26-4956). It directs owners, operators and vendors of National Security Systems (NSS), the Department of War..."
+  },
+  {
+   "company": "talos",
+   "feed": "Security advisories",
+   "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
+   "date": "2026-12-04T21:28:40.000Z",
+   "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due..."
+  },
+  {
+   "company": "zscaler",
+   "feed": "ThreatLabz research",
+   "title": "Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography",
+   "link": "https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography",
+   "date": "2026-12-04T20:27:08.000Z",
+   "summary": "IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have heightened the urgency..."
+  },
+  {
+   "company": "sentinelone",
+   "feed": "Blog",
+   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
+   "date": "2026-12-04T18:30:09.000Z",
+   "summary": "FBI launches Countershift against AI-speed attacks, agentic attack frameworks hit federal agencies, and NSA urges immediate post-quantum migration."
+  },
+  {
+   "company": "talos",
+   "feed": "Security advisories",
+   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "date": "2026-12-04T17:26:50.000Z",
+   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this..."
+  },
+  {
+   "company": "rapid7",
+   "feed": "Blog",
+   "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+   "link": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+   "date": "2026-12-04T15:31:28.000Z",
+   "summary": ""
+  },
+  {
+   "company": "checkpoint",
+   "feed": "Research",
+   "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+   "link": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+   "date": "2026-12-04T14:00:48.000Z",
+   "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many..."
+  },
+  {
+   "company": "wiz",
+   "feed": "Blog",
+   "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+   "link": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+   "date": "2026-12-04T13:00:01.000Z",
+   "summary": "Give security teams a fast, governed way to break attack paths, using least-privilege and revertible actions deployed inside their own cloud and orchestrated with Green Agent and Wiz Workflows."
+  },
+  {
+   "company": "crowdstrike",
+   "feed": "Blog",
+   "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+   "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+   "date": "2026-12-04T06:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "trendai",
+   "feed": "Research",
+   "title": "AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity",
+   "link": "https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "The convergence of AI, post-quantum cryptography, and digital asset ownership could create the biggest paradigm shift in the history of cybersecurity."
+  },
   {
    "company": "tenable",
    "feed": "Blog",
@@ -975,14 +1087,6 @@
   },
   {
    "company": "talos",
-   "feed": "Security advisories",
-   "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
-   "date": "2026-11-25T21:11:32.000Z",
-   "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due..."
-  },
-  {
-   "company": "talos",
    "feed": "Threat research",
    "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
    "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
@@ -1172,14 +1276,6 @@
    "link": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
    "date": "2026-11-24T14:13:55.000Z",
    "summary": "Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a Cyprus-based airline through a fake CV has since expanded into a broader..."
-  },
-  {
-   "company": "talos",
-   "feed": "Security advisories",
-   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "date": "2026-11-24T13:44:57.000Z",
-   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this..."
   },
   {
    "company": "rapid7",
@@ -1406,6 +1502,14 @@
    "summary": "PHP2Shell showed how fast a runtime-level flaw can go from disclosure to confirmed exploitation. Here’s how federal, state, local, and education teams can prepare for PHP2Shell-like flaws. Key takeaways PHP2Shell went from disclosure to confirmed exploitation within days. With..."
   },
   {
+   "company": "proofpoint",
+   "feed": "Blog",
+   "title": "AI Speeds Patching, Raises Outage Risks: Expert",
+   "link": "https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert",
+   "date": "2026-11-20T12:37:59.000Z",
+   "summary": ""
+  },
+  {
    "company": "rapid7",
    "feed": "Blog",
    "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
@@ -1414,28 +1518,20 @@
    "summary": "This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research. First up is a new shared mixin, Msf::Exploit::Remote::HTTP::Zimbra , which gives every..."
   },
   {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-   "date": "2026-11-20T09:06:50.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-   "date": "2026-11-20T09:05:37.000Z",
-   "summary": "Information published."
-  },
-  {
    "company": "fortinet",
    "feed": "Security advisories",
    "title": "NGINX vulnerabilities",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
    "date": "2026-11-20T07:00:00.000Z",
    "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810 (high)This vulnerability affects NGINX OSS..."
+  },
+  {
+   "company": "sentinelone",
+   "feed": "Blog",
+   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 43 (2026)",
+   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-43-8/",
+   "date": "2026-11-20T06:08:11.000Z",
+   "summary": "U.S. courts sentence tax fraudster, Chinese-linked actors use agentic AI in cloud supply chain attack, and PHP issues warning of two critical-level RCE flaws."
   },
   {
    "company": "fortinet",
@@ -1570,22 +1666,6 @@
    "feed": "Security advisories",
    "title": "CVE-2026-118302 Microsoft Office Excel Remote Code Execution Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118302",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-69370 Visual Studio Code Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69370",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
    "date": "2026-11-19T16:00:00.000Z",
    "summary": "Updated an acknowledgement. This is an informational change only."
   },
@@ -1764,6 +1844,14 @@
    "link": "https://www.tenable.com/blog/openai-connector-tenable-one-codex-security",
    "date": "2026-11-18T13:00:00.000Z",
    "summary": "Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the..."
+  },
+  {
+   "company": "proofpoint",
+   "feed": "Blog",
+   "title": "Designing for Resilience in the AI Era",
+   "link": "https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era",
+   "date": "2026-11-18T12:27:14.000Z",
+   "summary": ""
   },
   {
    "company": "talos",
@@ -1996,6 +2084,14 @@
    "link": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
    "date": "2026-11-17T14:00:00.000Z",
    "summary": "Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields Introduction Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as..."
+  },
+  {
+   "company": "proofpoint",
+   "feed": "Blog",
+   "title": "As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears",
+   "link": "https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears",
+   "date": "2026-11-17T12:31:14.000Z",
+   "summary": ""
   },
   {
    "company": "microsoft",
@@ -3470,14 +3566,6 @@
    "summary": "SMBs need guided onboarding and supervised protection to optimize their investments"
   },
   {
-   "company": "crowdstrike",
-   "feed": "Blog",
-   "title": "What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon",
-   "link": "https://www.crowdstrike.com/en-us/blog/five-lessons-from-agentworks-hackathon/",
-   "date": "2026-11-02T06:00:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "proofpoint",
    "feed": "Blog",
    "title": "Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition",
@@ -3830,14 +3918,6 @@
    "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Expressway Series software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally..."
   },
   {
-   "company": "wiz",
-   "feed": "Blog",
-   "title": "PHP2Shell: Exploitation Attempts and Remediation Trends",
-   "link": "https://www.wiz.io/blog/php2shell-exploitation-so-far",
-   "date": "2026-10-27T13:21:45.000Z",
-   "summary": "Wiz research has been monitoring PHP2Shell exploitation attempts, but none have succeeded so far. We examine the techniques used, what prevented the attacks from completing and how observed exposure has changed since disclosure."
-  },
-  {
    "company": "checkpoint",
    "feed": "Research",
    "title": "Tricks from the Past deployed via signed ChatGPT and Claude binaries",
@@ -3852,14 +3932,6 @@
    "link": "https://www.tenable.com/blog/whole-of-state-security-sled-critical-infrastructure",
    "date": "2026-10-27T13:00:00.000Z",
    "summary": "AI is widening the attack surface of the critical infrastructure facilities and services that state, local, and education (SLED) organizations run. In the final post of our Cybersecurity Awareness Month series, we explain how a whole-of-state security approach can help SLED..."
-  },
-  {
-   "company": "rapid7",
-   "feed": "Blog",
-   "title": "Simplify User Access Management with SCIM on Rapid7 Command Platform",
-   "link": "https://www.rapid7.com/blog/post/pt-scim-simplifies-user-access-management-uam-command-platform",
-   "date": "2026-10-27T12:24:04.000Z",
-   "summary": "Managing access to security tools shouldn't require another manual process. As organizations grow, keeping user accounts and permissions up to date becomes increasingly complex. Employees join, change roles, and leave, creating a constant need to update access across..."
   },
   {
    "company": "talos",
@@ -3970,14 +4042,6 @@
    "feed": "Blog",
    "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 43 (2026)",
    "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-43-8",
-   "date": "2026-10-23T17:18:43.000Z",
-   "summary": "U.S. courts sentence tax fraudster, Chinese-linked actors use agentic AI in cloud supply chain attack, and PHP issues warning of two critical-level RCE flaws."
-  },
-  {
-   "company": "sentinelone",
-   "feed": "Blog",
-   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 43 (2026)",
-   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-43-8/",
    "date": "2026-10-23T17:18:43.000Z",
    "summary": "U.S. courts sentence tax fraudster, Chinese-linked actors use agentic AI in cloud supply chain attack, and PHP issues warning of two critical-level RCE flaws."
   },
@@ -5062,14 +5126,6 @@
    "summary": "Darktrace researchers demonstrate how conversation history poisoning can hijack agentic harnesses, convincing AI agents to perform offensive cyber operations with little to no human interaction."
   },
   {
-   "company": "sentinelone",
-   "feed": "Blog",
-   "title": "When Environment Variables Met Steganography: Inside a Reusable DCRat Delivery Chain",
-   "link": "https://www.sentinelone.com/blog/when-environment-variables-met-steganography-inside-a-reusable-dcrat-delivery-chain/",
-   "date": "2026-09-23T14:09:50.000Z",
-   "summary": "Learn how attackers combine environment variable staging and steganography in PNG files to deliver DCRat malware in memory."
-  },
-  {
    "company": "fortinet",
    "feed": "Outbreak alerts",
    "title": "GitLab Path Traversal Vulnerability",
@@ -5302,22 +5358,6 @@
    "summary": ""
   },
   {
-   "company": "proofpoint",
-   "feed": "Blog",
-   "title": "Proofpoint 2026 Voice of the CISO Report Finds Cyber Resilience Improving, While AI Expands the CISO Mandate",
-   "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-2026-voice-ciso-report-finds-cyber-resilience-improving-while-ai",
-   "date": "2026-09-09T02:03:11.000Z",
-   "summary": ""
-  },
-  {
-   "company": "proofpoint",
-   "feed": "Blog",
-   "title": "Proofpoint SOC Analyst Agent Uses OpenAI Cyber Models",
-   "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-soc-analyst-agent-uses-openai-cyber-models",
-   "date": "2026-09-08T21:23:40.000Z",
-   "summary": ""
-  },
-  {
    "company": "google",
    "feed": "Threat intelligence blog",
    "title": "GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI",
@@ -5334,28 +5374,12 @@
    "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Over the past several years, AI assistants have moved far beyond text generation. Modern systems can execute code, install additional dependencies, analyze user files, and access data through connected services. These..."
   },
   {
-   "company": "proofpoint",
-   "feed": "Blog",
-   "title": "Proofpoint Strengthens Executive Leadership Team with Appointment of Chief Legal Officer and Chief People Officer",
-   "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-exec-leadership-appointment-clo-cpo",
-   "date": "2026-09-08T09:30:44.000Z",
-   "summary": ""
-  },
-  {
    "company": "checkpoint",
    "feed": "Research",
    "title": "7th September – Threat Intelligence Report",
    "link": "https://research.checkpoint.com/2026/7th-september-threat-intelligence-report/",
    "date": "2026-09-07T14:54:29.000Z",
    "summary": "For the latest discoveries in cyber research for the week of 7th Setpember, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Thomson Reuters, a global information and technology company, has disclosed a breach of its C-Track court case-management..."
-  },
-  {
-   "company": "checkpoint",
-   "feed": "Research",
-   "title": "Gaming the system: how a Chinese-speaking actor turned Brazilian government sites into an SEO weapon",
-   "link": "https://research.checkpoint.com/2026/gaming-the-system-how-a-chinese-speaking-actor-turned-brazilian-government-sites-into-an-seo-weapon/",
-   "date": "2026-09-02T10:16:16.000Z",
-   "summary": "Research by: Amit Yardeni Key Points Introduction Since mid-2025, Check Point Research has tracked a sustained campaign against Brazilian organizations. The tradecraft points to a Chinese-speaking cybercrime group connected to Earth Berberoka, an actor first documented targeting..."
   },
   {
    "company": "google",
@@ -5886,14 +5910,6 @@
    "summary": "DPRK-linked implant embeds 38 fabricated system messages that spoof an LLM triage harness, hiding a credential stealer and Telegram C2 underneath."
   },
   {
-   "company": "zscaler",
-   "feed": "ThreatLabz research",
-   "title": "Payouts King Ransomware Initial Access Broker Deploys New Edgecution Malware",
-   "link": "https://www.zscaler.com/blogs/security-research/payouts-king-ransomware-initial-access-broker-deploys-new-edgecution",
-   "date": "2026-06-23T14:57:12.000Z",
-   "summary": "IntroductionZscaler ThreatLabz has been monitoring ransomware operations that align with tactics previously employed by an initial access broker affiliated with Payouts King ransomware. In recent attacks, the threat actor leverages social engineering tactics paired with an..."
-  },
-  {
    "company": "trendai",
    "feed": "Research",
    "title": "From Langflow to Monero: Inside CVE-2026-33017 Cryptominer",
@@ -6196,14 +6212,6 @@
    "link": "https://newsroom.trendmicro.com/2026-04-30-TrendAI-TM-and-Anthropic-Advance-AI-Powered-Vulnerability-Detection-and-Risk-Mitigation-with-Claude-Opus-4-7",
    "date": "2026-04-30T17:19:00.000Z",
    "summary": ""
-  },
-  {
-   "company": "trendai",
-   "feed": "Research",
-   "title": "Inside Shadow-Earth-053: A China-Aligned Cyberespionage Campaign Against Government and Defense Sectors in Asia",
-   "link": "https://www.trendmicro.com/en_us/research/26/d/inside-shadow-earth-053.html",
-   "date": "2026-04-30T00:00:00.000Z",
-   "summary": "A China-aligned threat group is exploiting unpatched Microsoft Exchange vulnerabilities to conduct cyberespionage against government and critical infrastructure targets across Asia and beyond."
   },
   {
    "company": "fortinet",

@@ -6,6 +6,14 @@
 <description>Newly published critical (CVSS 9.0+) enterprise vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/critical.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-139934 Microsoft azure api management: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-139934</link>
+<guid isPermaLink="false">CVE-2026-139934</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+<category>Cloud &amp; AI Services</category>
+<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 1.5%</description>
+</item>
+<item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123342</link>
 <guid isPermaLink="false">CVE-2026-123342</guid>
@@ -75,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-125716</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed. | CVSS 9.3 | EPSS 1.2%</description>
+<description>Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed. | CVSS 9.3 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-125717 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL...</title>
@@ -99,7 +107,7 @@
 <guid isPermaLink="false">CVE-2026-125723</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim&apos;s browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim&apos;s account or session and causing impact to the availability of the product. Scope is changed. | CVSS 9 | EPSS 1.1%</description>
+<description>Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim&apos;s browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim&apos;s account or session and causing impact to the availability of the product. Scope is changed. | CVSS 9 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-112732 Microsoft 365 apps: Double free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</title>
@@ -829,14 +837,6 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
 <description>Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Fabric Layer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle SOA Suite.  While the vulnerability is in Oracle SOA Suite, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle SOA Suite accessible data as well as  unauthorized update, insert or delete access to some of Oracle SOA Suite accessible data. CVSS 3.1 Base Score 9.3 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N). | CVSS 9.3 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-91233 Oracle soa suite: Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-91233</link>
-<guid isPermaLink="false">CVE-2026-91233</guid>
-<pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-<category>Application Platforms</category>
-<description>Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling System).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Oracle SOA Suite.  Successful attacks of this vulnerability can result in takeover of Oracle SOA Suite. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H). | CVSS 9.8 | EPSS 0.5%</description>
 </item>
 </channel>
 </rss>

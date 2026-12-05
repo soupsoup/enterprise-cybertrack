@@ -6,6 +6,14 @@
 <description>High and critical Microsoft vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/microsoft.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-139934 Microsoft azure api management: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-139934</link>
+<guid isPermaLink="false">CVE-2026-139934</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+<category>Cloud &amp; AI Services</category>
+<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 1.5%</description>
+</item>
+<item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123342</link>
 <guid isPermaLink="false">CVE-2026-123342</guid>
@@ -75,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-125716</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed. | CVSS 9.3 | EPSS 1.2%</description>
+<description>Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed. | CVSS 9.3 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-125717 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL...</title>
@@ -99,7 +107,7 @@
 <guid isPermaLink="false">CVE-2026-125723</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim&apos;s browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim&apos;s account or session and causing impact to the availability of the product. Scope is changed. | CVSS 9 | EPSS 1.1%</description>
+<description>Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim&apos;s browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim&apos;s account or session and causing impact to the availability of the product. Scope is changed. | CVSS 9 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-112732 Microsoft 365 apps: Double free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</title>
@@ -163,7 +171,7 @@
 <guid isPermaLink="false">CVE-2026-120777</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Identity &amp; Directory</category>
-<description>Incorrect authorization in Azure Managed Service Identity allows an authorized attacker to elevate privileges over a network. | CVSS 7.1 | EPSS 1.3%</description>
+<description>Incorrect authorization in Azure Managed Service Identity allows an authorized attacker to elevate privileges over a network. | CVSS 7.1 | EPSS 1.4%</description>
 </item>
 <item>
 <title>CVE-2026-120787 Microsoft 365 apps: Improper certificate validation in Microsoft Office PowerPoint allows an unauthorized attacker to execute...</title>
@@ -796,14 +804,6 @@
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-111298 Microsoft 365 apps: Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-111298</link>
-<guid isPermaLink="false">CVE-2026-111298</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 0.9%</description>
 </item>
 </channel>
 </rss>
