@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T14:26:32.548Z",
+ "generated": "2026-12-06T14:29:06.043Z",
  "status": [
   {
    "company": "checkpoint",
    "label": "Research",
    "url": "https://research.checkpoint.com/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 15
   },
   {
@@ -14,7 +14,7 @@
    "label": "Blog",
    "url": "https://www.crowdstrike.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -22,7 +22,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -30,7 +30,7 @@
    "label": "Blog",
    "url": "https://www.darktrace.com/blog/rss.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 100
   },
   {
@@ -38,7 +38,7 @@
    "label": "WeLiveSecurity",
    "url": "https://www.welivesecurity.com/en/rss/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 100
   },
   {
@@ -46,7 +46,7 @@
    "label": "Outbreak alerts",
    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 20
   },
   {
@@ -54,7 +54,7 @@
    "label": "Security advisories",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 50
   },
   {
@@ -62,7 +62,7 @@
    "label": "Threat signals",
    "url": "https://filestore.fortinet.com/fortiguard/rss/threatsignal.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -70,7 +70,7 @@
    "label": "Threat intelligence blog",
    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 20
   },
   {
@@ -78,15 +78,15 @@
    "label": "Security advisories",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
-   "count": 5442
+   "checked": "2026-12-06T14:29:06.043Z",
+   "count": 5462
   },
   {
    "company": "microsoft",
    "label": "Security blog",
    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -94,7 +94,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -102,7 +102,7 @@
    "label": "Security advisories",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 25
   },
   {
@@ -110,7 +110,7 @@
    "label": "Unit 42 research",
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 15
   },
   {
@@ -118,7 +118,7 @@
    "label": "Blog",
    "url": "https://www.proofpoint.com/us/rss.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -126,7 +126,7 @@
    "label": "Blog",
    "url": "https://blog.qualys.com/feed",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -134,7 +134,7 @@
    "label": "Blog",
    "url": "https://www.rapid7.com/blog/rss/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 20
   },
   {
@@ -142,7 +142,7 @@
    "label": "Blog",
    "url": "https://www.sentinelone.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -150,7 +150,7 @@
    "label": "SentinelLabs research",
    "url": "https://www.sentinelone.com/labs/feed/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -158,7 +158,7 @@
    "label": "Blog",
    "url": "https://www.sophos.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 9
   },
   {
@@ -166,7 +166,7 @@
    "label": "Security advisories",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 50
   },
   {
@@ -174,7 +174,7 @@
    "label": "Threat research",
    "url": "https://blog.talosintelligence.com/rss/",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 15
   },
   {
@@ -182,7 +182,7 @@
    "label": "Blog",
    "url": "https://www.tenable.com/blog/feed",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 10
   },
   {
@@ -190,7 +190,7 @@
    "label": "Cyberthreat news",
    "url": "https://newsroom.trendmicro.com/cyberthreat?pagetemplate=rss",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 25
   },
   {
@@ -198,7 +198,7 @@
    "label": "News releases",
    "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 25
   },
   {
@@ -206,7 +206,7 @@
    "label": "Research",
    "url": "https://feeds.feedburner.com/TrendMicroResearch",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 100
   },
   {
@@ -214,7 +214,7 @@
    "label": "Security blog",
    "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "ok": false,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "page": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "note": "This site shows no publication dates. Dates are estimated from its sitemap and may be later than the real date.",
    "error": "no articles under https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/"
@@ -224,7 +224,7 @@
    "label": "Blog",
    "url": "https://www.wiz.io/feed/rss.xml",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 741
   },
   {
@@ -232,7 +232,7 @@
    "label": "ThreatLabz research",
    "url": "https://www.zscaler.com/blogs/feeds/security-research",
    "ok": true,
-   "checked": "2026-12-05T14:26:32.548Z",
+   "checked": "2026-12-06T14:29:06.043Z",
    "count": 50
   }
  ],
@@ -240,9 +240,161 @@
   {
    "company": "microsoft",
    "feed": "Security advisories",
+   "title": "Chromium CVE-2026-91745: Use after free",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
+   "date": "2026-12-06T09:32:02.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-91728: Integer overflow",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
+   "date": "2026-12-06T09:31:54.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87625: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
+   "date": "2026-12-06T09:28:06.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87612: Type confusion in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+   "date": "2026-12-06T09:28:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87601: Race condition in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
+   "date": "2026-12-06T09:27:55.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87587: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
+   "date": "2026-12-06T09:27:49.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87536: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
+   "date": "2026-12-06T09:27:43.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-87489: Memory corruption in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
+   "date": "2026-12-06T09:27:37.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
+   "date": "2026-12-06T09:24:38.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+   "date": "2026-12-06T09:18:01.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
    "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
-   "date": "2026-12-05T09:17:18.000Z",
+   "date": "2026-12-06T09:17:45.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+   "date": "2026-12-06T09:14:56.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+   "date": "2026-12-06T09:14:37.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+   "date": "2026-12-06T09:14:34.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium: CVE-2026-1220 Race in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+   "date": "2026-12-06T09:11:29.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+   "date": "2026-12-06T09:10:11.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+   "date": "2026-12-06T09:10:05.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+   "date": "2026-12-06T09:07:57.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
+   "date": "2026-12-06T09:07:01.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+   "date": "2026-12-06T09:06:57.000Z",
    "summary": "Information published."
   },
   {
@@ -251,22 +403,6 @@
    "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
    "date": "2026-12-05T09:17:09.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
-   "date": "2026-12-05T09:14:58.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-   "date": "2026-12-05T09:14:29.000Z",
    "summary": "Information published."
   },
   {
@@ -1318,86 +1454,6 @@
    "summary": "With contributions from Scott Whitehouse and Maor Franco. Helping Customers Move from Urgency to Action As organizations put AI agents to work, they’re giving more identities access to sensitive information, critical systems … The post Why AI Makes Identity Security Urgent..."
   },
   {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-70197 .NET and Visual Studio Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70197",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-69291 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69291",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-78462 Visual Studio Code Security Feature Bypass Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78462",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-72965 Windows WebClient Service Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72965",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-87697 .NET Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87697",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-70175 ASP.NET Core Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70175",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-96225 .NET Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96225",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-96233 ASP.NET Core Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96233",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-109481 ASP.NET Core Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109481",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-119848 Windows Message Queuing Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119848",
-   "date": "2026-11-23T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
    "company": "talos",
    "feed": "Security advisories",
    "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
@@ -1612,62 +1668,6 @@
    "link": "https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in",
    "date": "2026-11-19T16:15:00.000Z",
    "summary": "Tenable One now ingests identity findings from third-party sources, allowing you to assess and prioritize exposures related to stale and overprivileged accounts alongside your other security data, such as vulnerabilities and misconfigurations. Key takeaways Managing identity..."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-105584 Windows Inventory Backup Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105584",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-95874 Xbox Gaming Services Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95874",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-95989 vhdmp.sys Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95989",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-96082 Windows Kerberos Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96082",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-113817 Windows Devices Human Interface Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113817",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-121669 PowerShell Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121669",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-118302 Microsoft Office Excel Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118302",
-   "date": "2026-11-19T16:00:00.000Z",
-   "summary": "Updated an acknowledgement. This is an informational change only."
   },
   {
    "company": "rapid7",
