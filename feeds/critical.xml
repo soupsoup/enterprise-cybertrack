@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-139934</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 1.5%</description>
+<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 2.8%</description>
 </item>
 <item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
@@ -583,7 +583,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 
 
 
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 66.6%</description>
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 70.7%</description>
 </item>
 <item>
 <title>CVE-2026-82907 Apache ofbiz: Authentication Bypass by Capture-replay in ExternalLoginKeysManager in Apache OFBiz 24.09 before 24.09.08 on...</title>

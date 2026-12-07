@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:29:05.955Z",
+ "generated": "2026-12-07T17:08:24.280Z",
  "cves": [
   {
    "id": "CVE-2026-139934",
@@ -18,7 +18,7 @@
     }
    ],
    "kevAdded": "2026-12-04",
-   "epss": 0.01499
+   "epss": 0.02827
   },
   {
    "id": "CVE-2026-133637",
@@ -1727,7 +1727,7 @@
      "to": "5.8.0"
     }
    ],
-   "epss": 0.03788
+   "epss": 0.04478
   },
   {
    "id": "CVE-2026-121810",
@@ -18035,7 +18035,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118228",
@@ -18048,7 +18048,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118229",
@@ -18061,7 +18061,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118232",
@@ -18074,7 +18074,7 @@
    "title": "Out-of-bounds read in Windows Advanced Rasterization Platform allows an authorized attacker to elevate...",
    "summary": "Out-of-bounds read in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118277",
@@ -18087,7 +18087,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118278",
@@ -18100,7 +18100,7 @@
    "title": "Out-of-bounds read in Windows Advanced Rasterization Platform allows an authorized attacker to elevate...",
    "summary": "Out-of-bounds read in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118279",
@@ -18113,7 +18113,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-118280",
@@ -18126,7 +18126,7 @@
    "title": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-118283",
@@ -18139,7 +18139,129 @@
    "title": "Stack-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to...",
    "summary": "Stack-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
+  },
+  {
+   "id": "CVE-2026-119824",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing authentication for critical function in Remote Desktop Client allows an unauthorized attacker to...",
+   "summary": "Missing authentication for critical function in Remote Desktop Client allows an unauthorized attacker to perform tampering over a network.",
+   "affects": [],
+   "epss": 0.01047
+  },
+  {
+   "id": "CVE-2026-119839",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted search path in Remote Desktop Client allows an unauthorized attacker to elevate privileges over a...",
+   "summary": "Untrusted search path in Remote Desktop Client allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00785
+  },
+  {
+   "id": "CVE-2026-119849",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Stack-based buffer overflow in Virtual Hard Disk (VHD) Miniport Driver allows an authorized attacker to...",
+   "summary": "Stack-based buffer overflow in Virtual Hard Disk (VHD) Miniport Driver allows an authorized attacker to execute code locally.",
+   "affects": [],
+   "epss": 0.00276
+  },
+  {
+   "id": "CVE-2026-119880",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to execute...",
+   "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00704
+  },
+  {
+   "id": "CVE-2026-119881",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00785
+  },
+  {
+   "id": "CVE-2026-119906",
+   "vendor": "Microsoft",
+   "product": "windows sandbox",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in an os command ('os command injection') in Windows Sandbox...",
+   "summary": "Improper neutralization of special elements used in an os command ('os command injection') in Windows Sandbox allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "windows sandbox",
+     "toExcl": "0.8.111.0"
+    }
+   ],
+   "epss": 0.00779
+  },
+  {
+   "id": "CVE-2026-122979",
+   "vendor": "Microsoft",
+   "product": "teams",
+   "category": "Email & Collaboration",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper control of generation of code ('code injection') in Microsoft Teams for Android allows an...",
+   "summary": "Improper control of generation of code ('code injection') in Microsoft Teams for Android allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "teams",
+     "toExcl": "1.0.0.2026173602"
+    }
+   ],
+   "epss": 0.00749
+  },
+  {
+   "id": "CVE-2026-69901",
+   "vendor": "Microsoft",
+   "product": "teams",
+   "category": "Email & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Origin validation error in Microsoft Teams for Android allows an unauthorized attacker to perform spoofing...",
+   "summary": "Origin validation error in Microsoft Teams for Android allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "teams",
+     "toExcl": "1.0.0.2026202302"
+    }
+   ],
+   "epss": 0.00494
   },
   {
    "id": "CVE-2026-115338",
@@ -18615,7 +18737,7 @@
     }
    ],
    "kevAdded": "2026-11-18",
-   "epss": 0.66633
+   "epss": 0.70714
   },
   {
    "id": "CVE-2026-109928",
@@ -19857,7 +19979,7 @@
     }
    ],
    "kevAdded": "2026-10-27",
-   "epss": 0.99987
+   "epss": 0.99998
   },
   {
    "id": "CVE-2026-109618",
@@ -48943,7 +49065,7 @@
    "published": "2026-09-22",
    "title": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious...",
    "summary": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.\n\nImpact:\nThis vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure.\n\n \n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "epss": 0.28048,
+   "epss": 0.34676,
    "kevAdded": "2026-09-22",
    "affects": [
     {
