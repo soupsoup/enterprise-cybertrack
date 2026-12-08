@@ -6,6 +6,86 @@
 <description>High and critical Apache vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/apache.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-135072 Apache ofbiz: Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-135072</link>
+<guid isPermaLink="false">CVE-2026-135072</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read any content record, including unpublished content, via the content id parameter of the ViewForumMessage, ViewBlogArticle and ViewResponse requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 7.5 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-135076 Apache ofbiz: Direct Request (&apos;Forced Browsing&apos;) in the catalog image management services in Apache OFBiz 24.09 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-135076</link>
+<guid isPermaLink="false">CVE-2026-135076</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Direct Request (&apos;Forced Browsing&apos;) in the catalog image management services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with only catalog view permission to approve pending product images and make their private data resources public via the updateStatusImageManagement and setImageDetail requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 8.8 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-135077 Apache ofbiz: Direct Request (&apos;Forced Browsing&apos;) in the accounting party GL account services in Apache OFBiz 24.09 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-135077</link>
+<guid isPermaLink="false">CVE-2026-135077</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Direct Request (&apos;Forced Browsing&apos;) in the accounting party GL account services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without general ledger permissions to create, update or delete the GL account mapping of any party, redirecting that party&apos;s financial postings, via the createPartyGlAccount, updatePartyGlAccount and deletePartyGlAccount requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 8.1 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-135086 Apache ofbiz: Direct Request (&apos;Forced Browsing&apos;) in the accounting financial account role services in Apache OFBiz 24.09...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-135086</link>
+<guid isPermaLink="false">CVE-2026-135086</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Direct Request (&apos;Forced Browsing&apos;) in the accounting financial account role services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without accounting update or delete permissions to modify, expire or delete the party roles of any financial account via the updateFinAccountRole and deleteFinAccountRole requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 8.1 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-136802 Apache ofbiz: Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136802</link>
+<guid isPermaLink="false">CVE-2026-136802</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders or cancel other customers&apos; orders via forged requests to the worldPayNotify endpoint. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 7.5 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-136804 Apache ofbiz: Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136804</link>
+<guid isPermaLink="false">CVE-2026-136804</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders and record forged payments for them via forged requests to the payPalNotify endpoint. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 7.5 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-136826 Apache ofbiz: Direct Request (&apos;Forced Browsing&apos;) in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136826</link>
+<guid isPermaLink="false">CVE-2026-136826</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Direct Request (&apos;Forced Browsing&apos;) in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only order manager view access to update, approve or delete any requirement via direct requests to updateRequirement, approveRequirement and deleteRequirementAndRelated. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 8.1 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-136827 Apache ofbiz: Direct Request (&apos;Forced Browsing&apos;) in the manufacturing production run services in Apache OFBiz 24.09 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136827</link>
+<guid isPermaLink="false">CVE-2026-136827</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Direct Request (&apos;Forced Browsing&apos;) in the manufacturing production run services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only manufacturing view access to create, update, schedule, cancel and run any production run, issue materials to it and declare its output, creating inventory, via direct requests to the production run services. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 7.1 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-136828 Apache ofbiz: Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136828</link>
+<guid isPermaLink="false">CVE-2026-136828</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with the work effort role permission to associate work efforts they do not own, and so expose other users&apos; private tasks through a public iCalendar feed, via the workEffortIdFrom and workEffortIdTo parameters of the work effort association requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 8.1 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-136829 Apache ofbiz: Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136829</link>
+<guid isPermaLink="false">CVE-2026-136829</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an attacker holding a valid password-reset token for an account to render other views with that account&apos;s permissions, without changing its password, via a view name appended to the passwordChange, updatePassword or logout request path. Users are recommended to upgrade to version 24.09.09, which fixes this issue. | CVSS 7.5 | EPSS 0.3%</description>
+</item>
+<item>
 <title>CVE-2026-133637 Apache struts: Improper neutralization of special elements used in an expression language statement (&apos;Expression Language...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133637</link>
 <guid isPermaLink="false">CVE-2026-133637</guid>
@@ -42,6 +122,30 @@ This issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through
 Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 7.5 | EPSS 1.8%</description>
 </item>
 <item>
+<title>CVE-2026-133642 Apache struts: Interpretation conflict vulnerability in Apache Struts.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133642</link>
+<guid isPermaLink="false">CVE-2026-133642</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.
+
+This issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
+
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 9.1 | EPSS 1.0%</description>
+</item>
+<item>
+<title>CVE-2026-133644 Apache struts: Incorrect authorization vulnerability in Apache Struts.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133644</link>
+<guid isPermaLink="false">CVE-2026-133644</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action&apos;s default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.
+
+This issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.
+
+Users are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method. | CVSS 9.8 | EPSS 1.1%</description>
+</item>
+<item>
 <title>CVE-2026-129448 Apache roller: Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-129448</link>
 <guid isPermaLink="false">CVE-2026-129448</guid>
@@ -76,7 +180,7 @@ Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42. | CVSS 8.1 |
 
 
 
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 70.7%</description>
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 69.5%</description>
 </item>
 <item>
 <title>CVE-2026-109928 Apache ofbiz: Incorrect Implementation of Authentication Algorithm in the password-reset and login JWT validation in Apache...</title>
@@ -1081,142 +1185,6 @@ This issue affects Apache Tomcat Native: from 2.0.0 through 2.0.15, from 1.3.0 t
 
 
 Users are recommended to upgrade to version 2.0.16 or 1.3.9, which fix the issue. | CVSS 9.1 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-86247 Apache tomcat native: Race condition within a thread vulnerability in Apache Tomcat Native allowed client certificate verification...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-86247</link>
-<guid isPermaLink="false">CVE-2026-86247</guid>
-<pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-<category>Web &amp; Application Servers</category>
-<description>Race condition within a thread vulnerability in Apache Tomcat Native allowed client certificate verification requirements to be down-graded for some configurations.
-
-
-
-This issue affects Apache Tomcat Native: from 2.0.0 through 2.0.15, from 1.3.0 through 1.3.8. Unsupported versions may also be affected.
-
-
-
-Users are recommended to upgrade to version 2.0.16 or 1.3.9, which fixes the issue. | CVSS 7.4 | EPSS 0.2%</description>
-</item>
-<item>
-<title>CVE-2026-91863 Apache neethi: A specially crafted WS-Policy document with deeply nested policy elements can bypass Neethi&apos;s nesting-depth...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-91863</link>
-<guid isPermaLink="false">CVE-2026-91863</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>A specially crafted WS-Policy document with deeply nested policy elements can bypass Neethi&apos;s nesting-depth limit and exhaust the thread stack, crashing the parser (denial of service).
-Users are recommended to upgrade to version 3.2.4, which fixes this issue. | CVSS 7.5 | EPSS 0.5%</description>
-</item>
-<item>
-<title>CVE-2026-91864 Apache neethi: A specially crafted WS-Policy document can pack unlimited content inside a policy assertion, which Neethi...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-91864</link>
-<guid isPermaLink="false">CVE-2026-91864</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>A specially crafted WS-Policy document can pack unlimited content inside a policy assertion, which Neethi copies into memory without counting it against its size limits, exhausting the heap (denial of service).
-Users are recommended to upgrade to version 3.2.4, which fixes this issue. | CVSS 7.5 | EPSS 0.5%</description>
-</item>
-<item>
-<title>CVE-2026-91865 Apache neethi: A small WS-Policy document using repeated policy references can force Neethi to re-expand the same references...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-91865</link>
-<guid isPermaLink="false">CVE-2026-91865</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>A small WS-Policy document using repeated policy references can force Neethi to re-expand the same references exponentially during normalization, consuming huge amounts of CPU and memory (denial of service).
-Users are recommended to upgrade to version 3.2.4, which fixes this issue. | CVSS 7.5 | EPSS 0.6%</description>
-</item>
-<item>
-<title>CVE-2026-91866 Apache neethi: A specially crafted pair of WS-Policy documents can force Neethi&apos;s policy-intersection to do exponential...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-91866</link>
-<guid isPermaLink="false">CVE-2026-91866</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>A specially crafted pair of WS-Policy documents can force Neethi&apos;s policy-intersection to do exponential amounts of work, pinning the CPU for a long time (denial of service).
-Users are recommended to upgrade to version 3.2.4, which fixes this issue. | CVSS 7.5 | EPSS 0.6%</description>
-</item>
-<item>
-<title>CVE-2026-86473 Apache airflow: Apache Airflow: the Core API logout endpoint revokes only a session token presented as the _token cookie.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-86473</link>
-<guid isPermaLink="false">CVE-2026-86473</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-<category>Data &amp; Messaging</category>
-<description>Apache Airflow: the Core API logout endpoint revokes only a session token presented as the _token cookie. When a client logs out presenting its credential as an Authorization bearer header instead, the endpoint returns its normal logout response but revokes nothing, so the token remains valid until it expires. An attacker who already holds a copy of that token keeps the victim&apos;s access after the victim has logged out and believes the session ended; the default token lifetime is 24 hours and is configurable.
-
-Affects API clients that authenticate with a bearer token rather than the browser session cookie. The attacker must already possess a copy of a valid token; obtaining one is outside the scope of this issue, and no privileges beyond the victim&apos;s own are gained.
-
-Users of apache-airflow are recommended to upgrade to apache-airflow version 3.3.2 or later, which fixes the issue. | CVSS 9.1 | EPSS 0.6%</description>
-</item>
-<item>
-<title>CVE-2026-82311 Apache apache-airflow-providers-fab: Apache Airflow FAB provider: resetting a user&apos;s password does not delete that user&apos;s existing database-backed...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-82311</link>
-<guid isPermaLink="false">CVE-2026-82311</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>Apache Airflow FAB provider: resetting a user&apos;s password does not delete that user&apos;s existing database-backed sessions, despite documented behaviour that it does. The cleanup compares the string identifier Flask-Login stores in the session against the user&apos;s integer database identifier, so the comparison never matches and no session is removed. An attacker who already holds a copy of the victim&apos;s session cookie keeps access as that user after the password change, so the reset does not evict them.
-
-Affects deployments using the FAB auth manager with `[fab] session_backend=database`. The trigger is an administrator (or the user) running the supported password-reset command as a containment action after a session cookie has been compromised; the secure-cookie backend is out of scope, as it documents that it cannot centrally delete sessions.
-
-apache-airflow-providers-fab 3.9.0 also fixes CVE-2026-86462, a second, independent route to the same outcome via the Admin user-edit endpoint; a single upgrade closes both.
-
-Users of apache-airflow-providers-fab are recommended to upgrade to version 3.9.0 or later, which compares the identifiers consistently. | CVSS 9.8 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-86462 Apache apache-airflow-providers-fab: Apache Airflow FAB provider: changing a user&apos;s password through the Admin user-edit PATCH endpoint does not...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-86462</link>
-<guid isPermaLink="false">CVE-2026-86462</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>Apache Airflow FAB provider: changing a user&apos;s password through the Admin user-edit PATCH endpoint does not invalidate that user&apos;s existing database-backed sessions. An attacker who already holds a copy of the victim&apos;s session cookie keeps full access as that user after the password change, so the password reset does not evict them. Affects deployments using the FAB auth manager with database-backed sessions; an administrator (or the user themselves) performing a routine password change is the trigger, and no attacker interaction with the endpoint is needed.
-
-This is a second, independent route to the outcome addressed by CVE-2026-82311, which corrected an identifier comparison in the session-invalidation helper. That fix does not repair this endpoint, because the PATCH path never calls the helper at all. Deployments that applied the CVE-2026-82311 fix must also upgrade for this one.
-
-Users of apache-airflow-providers-fab are recommended to upgrade to version 3.9.0 or later, which fixes the issue. | CVSS 9.1 | EPSS 0.8%</description>
-</item>
-<item>
-<title>CVE-2026-59739 Apache zookeeper: Information disclosure via SetWatches reconnect replay in Apache ZooKeeper due to missing ACL check.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-59739</link>
-<guid isPermaLink="false">CVE-2026-59739</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Data &amp; Messaging</category>
-<description>Information disclosure via SetWatches reconnect replay in Apache ZooKeeper due to missing ACL check. An attacker can discover ACL-restricted paths by registering exists-watches on non-existent paths, then reconnecting after the paths are created with restricted ACLs. Issue is caused by incomplete fix for CVE-2024-23944 (ZOOKEEPER-4799). The fix added ACL checking to WatchManager.triggerWatch(). However, DataTree.setWatches() — the SetWatches/SetWatches2 reconnect replay handler — still calls watcher.process(event) with null ACL, bypassing the check entirely. It&apos;s important to note that only the path is exposed by this vulnerability, not the data of znode, but since znode path can contain sensitive information like user name or login ID, this issue is potentially critical.
-
-Users are recommended to upgrade to version 3.9.6, 3.8.7 which fixes the issue. | CVSS 7.5 | EPSS 0.5%</description>
-</item>
-<item>
-<title>CVE-2026-59969 Apache zookeeper: Apache ZooKeeper quorum TLS fails to enforce peer hostname verification in FIPS-mode deployments.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-59969</link>
-<guid isPermaLink="false">CVE-2026-59969</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Data &amp; Messaging</category>
-<description>Apache ZooKeeper quorum TLS fails to enforce peer hostname verification in FIPS-mode deployments. When sslQuorum=true, zookeeper.fips-mode=true, ssl.quorum.hostnameVerification=true, and ssl.quorum.clientHostnameVerification=true are enabled, the Java SSLSocket quorum path accepts a CA-trusted peer certificate whose SAN does not match the connected host. A malicious or misissued peer certificate can therefore join quorum traffic, participate in leader election, and enter replication flows.
-
-
-
-Users are recommended to upgrade to version 3.8.7 or 3.9.6, which fixes the issue. | CVSS 7.5 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-76186 Apache apache-airflow-providers-keycloak: Apache Airflow Keycloak provider: from Airflow 3.3 the Keycloak auth manager takes a user&apos;s identity from the...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-76186</link>
-<guid isPermaLink="false">CVE-2026-76186</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>Apache Airflow Keycloak provider: from Airflow 3.3 the Keycloak auth manager takes a user&apos;s identity from the signed Airflow session token but takes the Keycloak access and refresh tokens used for every authorization decision from separate, unauthenticated cookies, and never checks that the two describe the same subject. A user who holds any valid Airflow login of their own, together with another subject&apos;s Keycloak access or refresh token obtained out of band, can pair the two: Airflow then authorizes requests with the foreign token&apos;s privileges while the session identity, audit log and cache keys continue to name the attacker&apos;s own account. The refresh path re-issues an Airflow session token for the original identity carrying the foreign tokens, so the mismatched pairing survives across sessions.
-
-Affects deployments running Airflow 3.3 or later with the Keycloak auth manager. Earlier versions carried the Keycloak tokens inside the signed session token, so the binding existed and was lost when they moved into separate cookies.
-
-Users of apache-airflow-providers-keycloak are recommended to upgrade to version 0.10.0 or later, which binds the cookie-supplied tokens to the session identity. | CVSS 9.1 | EPSS 0.8%</description>
-</item>
-<item>
-<title>CVE-2026-76187 Apache apache-airflow-providers-keycloak: Apache Airflow Keycloak provider: the unauthenticated token endpoint accepts a client-credentials grant for...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-76187</link>
-<guid isPermaLink="false">CVE-2026-76187</guid>
-<pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-<category>Developer Tools &amp; Libraries</category>
-<description>Apache Airflow Keycloak provider: the unauthenticated token endpoint accepts a client-credentials grant for any confidential client registered in the Keycloak realm, not only the client configured for Airflow. No allowlist restricts which client ids may authenticate, so the credentials of an unrelated application that happens to share the realm are valid Airflow login credentials, and Airflow mints a signed session token for that application&apos;s service account. The endpoint also answers unauthenticated credential guesses against Keycloak under Airflow&apos;s identity.
-
-Affects deployments using the Keycloak auth manager whose realm is shared with other confidential clients. The attacker needs valid credentials for any one of those clients, not for Airflow. Resource authorization is still evaluated per subject, so the access gained is whatever that service account holds, plus any endpoint gated only on being authenticated.
-
-Users of apache-airflow-providers-keycloak are recommended to upgrade to version 0.10.0 or later, which accepts only the configured client on that grant. | CVSS 9.8 | EPSS 0.9%</description>
 </item>
 </channel>
 </rss>

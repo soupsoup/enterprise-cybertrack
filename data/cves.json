@@ -1,6 +1,166 @@
 {
- "generated": "2026-12-07T17:08:24.280Z",
+ "generated": "2026-12-08T16:48:43.057Z",
  "cves": [
+  {
+   "id": "CVE-2026-109792",
+   "vendor": "SAP",
+   "product": "netweaver",
+   "category": "ERP & Business Apps",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an...",
+   "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
+   "affects": [],
+   "epss": 0.00438
+  },
+  {
+   "id": "CVE-2026-120162",
+   "vendor": "SAP",
+   "product": "gateway",
+   "category": "Edge / VPN",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP Gateway does not properly initialize memory before including it in certain responses.",
+   "summary": "SAP Gateway does not properly initialize memory before including it in certain responses. An unauthenticated attacker could send a specially crafted request to receive a response containing sensitive memory contents. This results in a high impact on confidentiality. There is no impact on integrity and availability.",
+   "affects": [],
+   "epss": 0.00428
+  },
+  {
+   "id": "CVE-2026-120172",
+   "vendor": "SAP",
+   "product": "hana",
+   "category": "ERP & Business Apps",
+   "cvss": 9.1,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in...",
+   "summary": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not impacted.",
+   "affects": [],
+   "epss": 0.0108
+  },
+  {
+   "id": "CVE-2026-120179",
+   "vendor": "SAP",
+   "product": "netweaver",
+   "category": "ERP & Business Apps",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality.",
+   "summary": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality. An unauthenticated attacker could invoke the affected functionality to retrieve sensitive information. This results in a high impact on confidentiality. There is no impact on integrity and availability.",
+   "affects": [],
+   "epss": 0.00456
+  },
+  {
+   "id": "CVE-2026-135833",
+   "vendor": "SAP",
+   "product": "netweaver",
+   "category": "ERP & Business Apps",
+   "cvss": 7.4,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in...",
+   "summary": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the application.",
+   "affects": [],
+   "epss": 0.00281
+  },
+  {
+   "id": "CVE-2026-66769",
+   "vendor": "SAP",
+   "product": "commoncryptolib",
+   "category": "ERP & Business Apps",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain...",
+   "summary": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
+   "affects": [],
+   "epss": 0.00512
+  },
+  {
+   "id": "CVE-2026-89109",
+   "vendor": "SAP",
+   "product": "netweaver",
+   "category": "ERP & Business Apps",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within...",
+   "summary": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled authorizations could invoke an insufficiently protected function to inject attacker-controlled content into cached responses served to other users. Successful exploitation could affect content delivered across the system, resulting in a high impact on integrity and availability. There is no impact on confidentiality.",
+   "affects": [],
+   "epss": 0.00542
+  },
+  {
+   "id": "CVE-2026-89123",
+   "vendor": "SAP",
+   "product": "netweaver",
+   "category": "ERP & Business Apps",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an...",
+   "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
+   "affects": [],
+   "epss": 0.00383
+  },
+  {
+   "id": "CVE-2026-89132",
+   "vendor": "SAP",
+   "product": "snc",
+   "category": "ERP & Business Apps",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP SNC does not sufficiently validate incoming requests.",
+   "summary": "SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity.",
+   "affects": [],
+   "epss": 0.00291
+  },
+  {
+   "id": "CVE-2026-120164",
+   "vendor": "SAP",
+   "product": "kyma api gateway",
+   "category": "Edge / VPN",
+   "cvss": 10,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations...",
+   "summary": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
+   "affects": [],
+   "epss": 0.00543
+  },
+  {
+   "id": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "exchange server",
+   "category": "Email & Collaboration",
+   "cvss": 9.3,
+   "kev": true,
+   "published": "2026-12-07",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange...",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "exchange server",
+     "version": "2016"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "exchange server",
+     "version": "2019"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "exchange server subscription edition",
+     "to": "15.02.2562.057"
+    }
+   ],
+   "kevAdded": "2026-12-07",
+   "epss": 0.03058
+  },
   {
    "id": "CVE-2026-139934",
    "vendor": "Microsoft",
@@ -18,7 +178,197 @@
     }
    ],
    "kevAdded": "2026-12-04",
-   "epss": 0.02827
+   "epss": 0.04036
+  },
+  {
+   "id": "CVE-2026-135072",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache...",
+   "summary": "Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read any content record, including unpublished content, via the content id parameter of the ViewForumMessage, ViewBlogArticle and ViewResponse requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.0036
+  },
+  {
+   "id": "CVE-2026-135076",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Direct Request ('Forced Browsing') in the catalog image management services in Apache OFBiz 24.09 before...",
+   "summary": "Direct Request ('Forced Browsing') in the catalog image management services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with only catalog view permission to approve pending product images and make their private data resources public via the updateStatusImageManagement and setImageDetail requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00328
+  },
+  {
+   "id": "CVE-2026-135077",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Direct Request ('Forced Browsing') in the accounting party GL account services in Apache OFBiz 24.09 before...",
+   "summary": "Direct Request ('Forced Browsing') in the accounting party GL account services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without general ledger permissions to create, update or delete the GL account mapping of any party, redirecting that party's financial postings, via the createPartyGlAccount, updatePartyGlAccount and deletePartyGlAccount requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00328
+  },
+  {
+   "id": "CVE-2026-135086",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Direct Request ('Forced Browsing') in the accounting financial account role services in Apache OFBiz 24.09...",
+   "summary": "Direct Request ('Forced Browsing') in the accounting financial account role services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without accounting update or delete permissions to modify, expire or delete the party roles of any financial account via the updateFinAccountRole and deleteFinAccountRole requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00328
+  },
+  {
+   "id": "CVE-2026-136802",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz...",
+   "summary": "Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders or cancel other customers' orders via forged requests to the worldPayNotify endpoint. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00448
+  },
+  {
+   "id": "CVE-2026-136804",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09...",
+   "summary": "Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders and record forged payments for them via forged requests to the payPalNotify endpoint. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00448
+  },
+  {
+   "id": "CVE-2026-136826",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Direct Request ('Forced Browsing') in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on...",
+   "summary": "Direct Request ('Forced Browsing') in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only order manager view access to update, approve or delete any requirement via direct requests to updateRequirement, approveRequirement and deleteRequirementAndRelated. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00328
+  },
+  {
+   "id": "CVE-2026-136827",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Direct Request ('Forced Browsing') in the manufacturing production run services in Apache OFBiz 24.09 before...",
+   "summary": "Direct Request ('Forced Browsing') in the manufacturing production run services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only manufacturing view access to create, update, schedule, cancel and run any production run, issue materials to it and declare its output, creating inventory, via direct requests to the production run services. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00328
+  },
+  {
+   "id": "CVE-2026-136828",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz...",
+   "summary": "Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with the work effort role permission to associate work efforts they do not own, and so expose other users' private tasks through a public iCalendar feed, via the workEffortIdFrom and workEffortIdTo parameters of the work effort association requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00349
+  },
+  {
+   "id": "CVE-2026-136829",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache...",
+   "summary": "Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an attacker holding a valid password-reset token for an account to render other views with that account's permissions, without changing its password, via a view name appended to the passwordChange, updatePassword or logout request path. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00275
   },
   {
    "id": "CVE-2026-133637",
@@ -115,6 +465,70 @@
     }
    ],
    "epss": 0.0182
+  },
+  {
+   "id": "CVE-2026-133642",
+   "vendor": "Apache",
+   "product": "struts",
+   "category": "Application Platforms",
+   "cvss": 9.1,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Interpretation conflict vulnerability in Apache Struts.",
+   "summary": "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "2.1.2",
+     "to": "2.3.37"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "2.5.0",
+     "to": "2.5.33"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "6.0.0",
+     "toExcl": "6.13.0"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "7.0.0",
+     "toExcl": "7.5.0"
+    }
+   ],
+   "epss": 0.01013
+  },
+  {
+   "id": "CVE-2026-133644",
+   "vendor": "Apache",
+   "product": "struts",
+   "category": "Application Platforms",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Incorrect authorization vulnerability in Apache Struts.",
+   "summary": "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "6.2.0",
+     "to": "6.13.0"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "7.0.0",
+     "toExcl": "7.5.0"
+    }
+   ],
+   "epss": 0.01123
   },
   {
    "id": "CVE-2026-123342",
@@ -503,6 +917,78 @@
     }
    ],
    "epss": 0.0097
+  },
+  {
+   "id": "CVE-2026-109480",
+   "vendor": "Microsoft",
+   "product": "profile data roaming service",
+   "category": "Application Platforms",
+   "cvss": 9.6,
+   "kev": false,
+   "published": "2026-11-23",
+   "title": "Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate...",
+   "summary": "Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "profile data roaming service"
+    }
+   ],
+   "epss": 0.01114
+  },
+  {
+   "id": "CVE-2026-109490",
+   "vendor": "Microsoft",
+   "product": "entra id",
+   "category": "Identity & Directory",
+   "cvss": 9.3,
+   "kev": false,
+   "published": "2026-11-23",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Authentication...",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Authentication Methods Portal Extension allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "entra id"
+    }
+   ],
+   "epss": 0.01147
+  },
+  {
+   "id": "CVE-2026-113824",
+   "vendor": "Microsoft",
+   "product": "clarity",
+   "category": "Application Platforms",
+   "cvss": 9.1,
+   "kev": false,
+   "published": "2026-11-23",
+   "title": "Authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to...",
+   "summary": "Authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "clarity"
+    }
+   ],
+   "epss": 0.01265
+  },
+  {
+   "id": "CVE-2026-70193",
+   "vendor": "Microsoft",
+   "product": "sharepoint online",
+   "category": "Email & Collaboration",
+   "cvss": 9.9,
+   "kev": false,
+   "published": "2026-11-23",
+   "title": "Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint...",
+   "summary": "Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sharepoint online"
+    }
+   ],
+   "epss": 0.01591
   },
   {
    "id": "CVE-2026-123890",
@@ -18152,7 +18638,7 @@
    "title": "Missing authentication for critical function in Remote Desktop Client allows an unauthorized attacker to...",
    "summary": "Missing authentication for critical function in Remote Desktop Client allows an unauthorized attacker to perform tampering over a network.",
    "affects": [],
-   "epss": 0.01047
+   "epss": 0.01024
   },
   {
    "id": "CVE-2026-119839",
@@ -18165,7 +18651,7 @@
    "title": "Untrusted search path in Remote Desktop Client allows an unauthorized attacker to elevate privileges over a...",
    "summary": "Untrusted search path in Remote Desktop Client allows an unauthorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.00785
+   "epss": 0.00769
   },
   {
    "id": "CVE-2026-119849",
@@ -18178,7 +18664,7 @@
    "title": "Stack-based buffer overflow in Virtual Hard Disk (VHD) Miniport Driver allows an authorized attacker to...",
    "summary": "Stack-based buffer overflow in Virtual Hard Disk (VHD) Miniport Driver allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00276
+   "epss": 0.0027
   },
   {
    "id": "CVE-2026-119880",
@@ -18191,7 +18677,7 @@
    "title": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to execute...",
    "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00704
+   "epss": 0.00689
   },
   {
    "id": "CVE-2026-119881",
@@ -18204,7 +18690,7 @@
    "title": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to elevate...",
    "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.00785
+   "epss": 0.00768
   },
   {
    "id": "CVE-2026-119906",
@@ -18223,7 +18709,7 @@
      "toExcl": "0.8.111.0"
     }
    ],
-   "epss": 0.00779
+   "epss": 0.00314
   },
   {
    "id": "CVE-2026-122979",
@@ -18242,7 +18728,7 @@
      "toExcl": "1.0.0.2026173602"
     }
    ],
-   "epss": 0.00749
+   "epss": 0.00733
   },
   {
    "id": "CVE-2026-69901",
@@ -18261,7 +18747,367 @@
      "toExcl": "1.0.0.2026202302"
     }
    ],
-   "epss": 0.00494
+   "epss": 0.00483
+  },
+  {
+   "id": "CVE-2026-112727",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Untrusted pointer dereference in DNS Server allows an unauthorized attacker to execute code over a network.",
+   "summary": "Untrusted pointer dereference in DNS Server allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00928
+  },
+  {
+   "id": "CVE-2026-116926",
+   "vendor": "Microsoft",
+   "product": "teams",
+   "category": "Email & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Teams...",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Teams allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "teams",
+     "toExcl": "1.0.0.2026202302"
+    }
+   ],
+   "epss": 0.01138
+  },
+  {
+   "id": "CVE-2026-118745",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "8.0.0",
+     "toExcl": "8.0.34"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "9.0.0",
+     "toExcl": "9.0.23"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "10.0.0",
+     "toExcl": "10.0.15"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "version": "11.0.0"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "version": "18.12.0"
+    }
+   ],
+   "epss": 0.00929
+  },
+  {
+   "id": "CVE-2026-118747",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.",
+   "summary": "Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "8.0.0",
+     "toExcl": "8.0.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "9.0.0",
+     "toExcl": "9.0.24"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "10.0.0",
+     "toExcl": "10.0.15"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "version": "11.0.0"
+    }
+   ],
+   "epss": 0.01272
+  },
+  {
+   "id": "CVE-2026-118748",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny...",
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "version": "11.0.0"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "version": "18.12.0"
+    }
+   ],
+   "epss": 0.01053
+  },
+  {
+   "id": "CVE-2026-118749",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a...",
+   "summary": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "version": "11.0.0"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft.extensions.validation",
+     "toExcl": "11.0.0"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "version": "18.12.0"
+    }
+   ],
+   "epss": 0.01053
+  },
+  {
+   "id": "CVE-2026-118750",
+   "vendor": "Microsoft",
+   "product": "microsoft.aspnetcore.webutilities",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny...",
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft.aspnetcore.webutilities",
+     "toExcl": "2.3.14"
+    }
+   ],
+   "epss": 0.01053
+  },
+  {
+   "id": "CVE-2026-119390",
+   "vendor": "Microsoft",
+   "product": "windows app",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Remote Desktop Client allows an authorized attacker to execute code locally.",
+   "summary": "Heap-based buffer overflow in Remote Desktop Client allows an authorized attacker to execute code locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "windows app",
+     "toExcl": "2.0.1489.0"
+    }
+   ],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-119932",
+   "vendor": "Microsoft",
+   "product": "windows app",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Null pointer dereference in Windows Remote Desktop allows an unauthorized attacker to deny service over a...",
+   "summary": "Null pointer dereference in Windows Remote Desktop allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "windows app",
+     "toExcl": "2.0.1489.0"
+    }
+   ],
+   "epss": 0.0136
+  },
+  {
+   "id": "CVE-2026-119975",
+   "vendor": "Microsoft",
+   "product": "visual studio code",
+   "category": "Developer Tools & Libraries",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Visual Studio Code...",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio code",
+     "toExcl": "1.145.3"
+    }
+   ],
+   "epss": 0.00979
+  },
+  {
+   "id": "CVE-2026-119981",
+   "vendor": "Microsoft",
+   "product": "visual studio code",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing authentication for critical function in Visual Studio Code allows an authorized attacker to elevate...",
+   "summary": "Missing authentication for critical function in Visual Studio Code allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio code",
+     "toExcl": "1.145.3"
+    }
+   ],
+   "epss": 0.00268
+  },
+  {
+   "id": "CVE-2026-119989",
+   "vendor": "Microsoft",
+   "product": "azure web apps",
+   "category": "Cloud & AI Services",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Improper neutralization of special elements used in a command ('command injection') in Azure Pipelines allows...",
+   "summary": "Improper neutralization of special elements used in a command ('command injection') in Azure Pipelines allows an authorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure web apps",
+     "toExcl": "2.10.0"
+    }
+   ],
+   "epss": 0.00777
+  },
+  {
+   "id": "CVE-2026-119990",
+   "vendor": "Microsoft",
+   "product": "azure openai",
+   "category": "Cloud & AI Services",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Missing authentication for critical function in Azure OpenAI allows an unauthorized attacker to elevate...",
+   "summary": "Missing authentication for critical function in Azure OpenAI allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure openai"
+    }
+   ],
+   "epss": 0.01254
+  },
+  {
+   "id": "CVE-2026-121680",
+   "vendor": "Microsoft",
+   "product": "365 copilot",
+   "category": "Cloud & AI Services",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Exposure of sensitive information to an unauthorized actor in Windows NTLM allows an unauthorized attacker to...",
+   "summary": "Exposure of sensitive information to an unauthorized actor in Windows NTLM allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 copilot",
+     "toExcl": "16.0.20625.20014"
+    }
+   ],
+   "epss": 0.00965
+  },
+  {
+   "id": "CVE-2026-121681",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00333
+  },
+  {
+   "id": "CVE-2026-122172",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00255
+  },
+  {
+   "id": "CVE-2026-69327",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7.4,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Use after free in Remote Desktop Gateway Service allows an unauthorized attacker to execute code locally.",
+   "summary": "Use after free in Remote Desktop Gateway Service allows an unauthorized attacker to execute code locally.",
+   "affects": [],
+   "epss": 0.00275
   },
   {
    "id": "CVE-2026-115338",
@@ -18737,7 +19583,7 @@
     }
    ],
    "kevAdded": "2026-11-18",
-   "epss": 0.70714
+   "epss": 0.69493
   },
   {
    "id": "CVE-2026-109928",
@@ -47367,7 +48213,7 @@
    "published": "2026-09-27",
    "title": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
    "summary": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to an unauthenticated attacker to execute arbitrary commands.",
-   "epss": 0.83043,
+   "epss": 0.79097,
    "kevAdded": "2026-09-27",
    "affects": [
     {

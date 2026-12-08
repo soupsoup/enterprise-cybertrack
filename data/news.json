@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T17:08:24.350Z",
+ "generated": "2026-12-08T16:48:43.109Z",
  "status": [
   {
    "company": "checkpoint",
    "label": "Research",
    "url": "https://research.checkpoint.com/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 15
   },
   {
@@ -14,7 +14,7 @@
    "label": "Blog",
    "url": "https://www.crowdstrike.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -22,7 +22,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -30,23 +30,23 @@
    "label": "Blog",
    "url": "https://www.darktrace.com/blog/rss.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 100
   },
   {
    "company": "eset",
    "label": "WeLiveSecurity",
    "url": "https://www.welivesecurity.com/en/rss/feed/",
-   "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
-   "count": 100
+   "ok": false,
+   "checked": "2026-12-08T16:48:43.109Z",
+   "error": "https://www.welivesecurity.com/en/rss/feed/: not a feed"
   },
   {
    "company": "fortinet",
    "label": "Outbreak alerts",
    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 20
   },
   {
@@ -54,7 +54,7 @@
    "label": "Security advisories",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 50
   },
   {
@@ -62,7 +62,7 @@
    "label": "Threat signals",
    "url": "https://filestore.fortinet.com/fortiguard/rss/threatsignal.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -70,7 +70,7 @@
    "label": "Threat intelligence blog",
    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 20
   },
   {
@@ -78,7 +78,7 @@
    "label": "Security advisories",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 5466
   },
   {
@@ -86,7 +86,7 @@
    "label": "Security blog",
    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -94,7 +94,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -102,7 +102,7 @@
    "label": "Security advisories",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 25
   },
   {
@@ -110,7 +110,7 @@
    "label": "Unit 42 research",
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 15
   },
   {
@@ -118,7 +118,7 @@
    "label": "Blog",
    "url": "https://www.proofpoint.com/us/rss.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -126,7 +126,7 @@
    "label": "Blog",
    "url": "https://blog.qualys.com/feed",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -134,7 +134,7 @@
    "label": "Blog",
    "url": "https://www.rapid7.com/blog/rss/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 20
   },
   {
@@ -142,7 +142,7 @@
    "label": "Blog",
    "url": "https://www.sentinelone.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -150,7 +150,7 @@
    "label": "SentinelLabs research",
    "url": "https://www.sentinelone.com/labs/feed/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -158,7 +158,7 @@
    "label": "Blog",
    "url": "https://www.sophos.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 9
   },
   {
@@ -166,7 +166,7 @@
    "label": "Security advisories",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 50
   },
   {
@@ -174,7 +174,7 @@
    "label": "Threat research",
    "url": "https://blog.talosintelligence.com/rss/",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 15
   },
   {
@@ -182,7 +182,7 @@
    "label": "Blog",
    "url": "https://www.tenable.com/blog/feed",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 10
   },
   {
@@ -190,7 +190,7 @@
    "label": "Cyberthreat news",
    "url": "https://newsroom.trendmicro.com/cyberthreat?pagetemplate=rss",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 25
   },
   {
@@ -198,7 +198,7 @@
    "label": "News releases",
    "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 25
   },
   {
@@ -206,7 +206,7 @@
    "label": "Research",
    "url": "https://feeds.feedburner.com/TrendMicroResearch",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 100
   },
   {
@@ -214,7 +214,7 @@
    "label": "Security blog",
    "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "ok": false,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "page": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "note": "This site shows no publication dates. Dates are estimated from its sitemap and may be later than the real date.",
    "error": "no articles under https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/"
@@ -224,19 +224,99 @@
    "label": "Blog",
    "url": "https://www.wiz.io/feed/rss.xml",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
-   "count": 741
+   "checked": "2026-12-08T16:48:43.109Z",
+   "count": 744
   },
   {
    "company": "zscaler",
    "label": "ThreatLabz research",
    "url": "https://www.zscaler.com/blogs/feeds/security-research",
    "ok": true,
-   "checked": "2026-12-07T17:08:24.350Z",
+   "checked": "2026-12-08T16:48:43.109Z",
    "count": 50
   }
  ],
  "items": [
+  {
+   "company": "wiz",
+   "feed": "Blog",
+   "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+   "link": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+   "date": "2026-12-08T14:30:03.000Z",
+   "summary": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks."
+  },
+  {
+   "company": "crowdstrike",
+   "feed": "Blog",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+   "date": "2026-12-08T06:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "Sophos Named #1 for MDR and Firewall in G2 Winter 2027 Reports",
+   "link": "https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "Sophos ranks #1 Overall for MDR and Firewall in the G2 Winter 2027 Reports and is a Leader across EPP, EDR, XDR, MDR, and Firewall for the 18th straight period."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "The Great Patch Surge: 2026 Vulnerabilities Are Straining Cyber Defenses",
+   "link": "https://www.sophos.com/en-us/blog/the-great-patch-surge-2026-vulnerabilities-are-straining-cyber-defenses",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "Vulnerability volume has roughly doubled this year. Critical flaws are leading the climb, and Cyber Defenses are strained beyond capacity."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "Sophos Appliance Integrity Monitoring: Embedded in Sophos Firewall and now available for OEM",
+   "link": "https://www.sophos.com/en-us/blog/sophos-appliance-integrity-monitoring-embedded-in-sophos-firewall-and-now-available-for-oem",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "The unique defense technology that detects state-sponsored attacks is now available to all Linux-based appliance vendors."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "Agentic AI framework drives web application attack",
+   "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence"
+  },
+  {
+   "company": "paloalto",
+   "feed": "Unit 42 research",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "date": "2026-12-07T23:00:42.000Z",
+   "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 ."
+  },
+  {
+   "company": "qualys",
+   "feed": "Blog",
+   "title": "The Pre-Quantum Review: Seven Questions to Answer Before You Migrate",
+   "link": "https://blog.qualys.com/qualys-insights/2026/12/07/the-pre-quantum-review-seven-questions-to-answer-before-you-migrate",
+   "date": "2026-12-07T20:40:32.000Z",
+   "summary": "Post-quantum migration will take years. But you can start planning today with the evidence already in your security tools. Most post-quantum conversations start with the algorithms: which one, which key size, which vendor supports it. That is the second half of the work. The..."
+  },
+  {
+   "company": "wiz",
+   "feed": "Blog",
+   "title": "The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.",
+   "link": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
+   "date": "2026-12-07T19:27:53.000Z",
+   "summary": "Why a context-informed approach is critical across Enterprise IT, Cloud and OT - and how Wiz accelerates the transformation."
+  },
+  {
+   "company": "wiz",
+   "feed": "Blog",
+   "title": "Top AWS re:Invent Announcements for Security Teams in 2026",
+   "link": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
+   "date": "2026-12-07T17:22:10.000Z",
+   "summary": "The re:Invent announcements that are most impactful to security teams."
+  },
   {
    "company": "tenable",
    "feed": "Blog",
@@ -2694,22 +2774,6 @@
    "summary": "What is the Attack? November 9, 2026 Update – Threat Attribution: On November 9, 2026, France's CERT-FR published a threat intelligence report attributing the October 11–12 attacks against industrial refrigeration controllers to Shahid Kaveh, an Iranian cyber-offensive unit..."
   },
   {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Your training data is boring: Anomaly detection with LLMs",
-   "link": "https://www.sophos.com/en-us/blog/your-training-data-is-boring-anomaly-detection-with-llms",
-   "date": "2026-11-11T00:00:00.000Z",
-   "summary": "The Sophos AI team presents new research on anomaly detection"
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Malicious ScreenConnect deployments observed",
-   "link": "https://www.sophos.com/en-us/blog/malicious-screenconnect-deployments-observed",
-   "date": "2026-11-11T00:00:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "microsoft",
    "feed": "Security blog",
    "title": "Detecting sleeper agents hiding in AI model neurons",
@@ -3043,22 +3107,6 @@
    "title": "November 2026 Patch Tuesday: 1,252 CVEs Include One Zero-Day and 68 Critical Vulnerabilities",
    "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "date": "2026-11-10T06:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "ARTEX: Attackers apply agentic AI",
-   "link": "https://www.sophos.com/en-us/blog/artex-attackers-apply-agentic-ai",
-   "date": "2026-11-10T00:00:00.000Z",
-   "summary": "An agentic AI pentesting framework is being used in the wild by threat actors"
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "N-able issues advisory on critical vulnerabilities",
-   "link": "https://www.sophos.com/en-us/blog/n-able-issues-advisory-on-critical-vulnerabilities",
-   "date": "2026-11-10T00:00:00.000Z",
    "summary": ""
   },
   {
@@ -3470,14 +3518,6 @@
    "summary": ""
   },
   {
-   "company": "crowdstrike",
-   "feed": "Blog",
-   "title": "CrowdStrike to Acquire Fiddler to Deliver Falcon Observe for AI Agent Observability",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-fiddler/",
-   "date": "2026-11-03T08:00:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "paloalto",
    "feed": "Unit 42 research",
    "title": "Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",
@@ -3622,14 +3662,6 @@
    "summary": "Microsoft analyzes a malicious Claude Code–branded extension, its persistent SSH backdoor, and guidance to detect and remediate it. The post Inside a malicious Claude Code-branded extension and its persistent SSH backdoor appeared first on Microsoft Security Blog ."
   },
   {
-   "company": "wiz",
-   "feed": "Blog",
-   "title": "“Black October” for AI Developer Platforms",
-   "link": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms",
-   "date": "2026-10-30T22:51:44.000Z",
-   "summary": "A series of agentic attacks on AI Developer Platforms has been leading to LLMJacking at scale."
-  },
-  {
    "company": "talos",
    "feed": "Security advisories",
    "title": "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
@@ -3694,14 +3726,6 @@
    "summary": "Written by: Aurora Blum, David Mainor, Rohit Nambiar, Omar ElAhdan, Matthew McWhirt, Will Silverstone, Bhavesh Dhake, Chris Busse Introduction Recent intrusions in which threat actors have been observed weaponizing agentic frameworks to execute highly-automated intrusions has..."
   },
   {
-   "company": "wiz",
-   "feed": "Blog",
-   "title": "Key Takeaways: AI Threat Readiness Survey Report 2026",
-   "link": "https://www.wiz.io/blog/ai-threat-readiness-survey-report-2026",
-   "date": "2026-10-30T12:57:42.000Z",
-   "summary": "Key benchmark findings on shadow AI, orchestration risks, and the imperative for an AI-against-AI defensive model."
-  },
-  {
    "company": "darktrace",
    "feed": "Blog",
    "title": "CikaBika Bot: Inside a Discord RAT Campaign",
@@ -3756,14 +3780,6 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/10/29/idc-marketscape-names-microsoft-a-leader-in-the-2026-worldwide-modern-endpoint-security-for-enterprises-vendor-assessment/",
    "date": "2026-10-29T16:00:00.000Z",
    "summary": "IDC has named Microsoft a Leader in the 2026 IDC MarketScape for Worldwide Modern Endpoint Security for Enterprises. The post IDC MarketScape names Microsoft a Leader in the 2026 Worldwide Modern Endpoint Security for Enterprises Vendor Assessment appeared first on Microsoft..."
-  },
-  {
-   "company": "wiz",
-   "feed": "Blog",
-   "title": "The Rise of Agentic Attacks: What They Look Like, and Where They're Headed",
-   "link": "https://www.wiz.io/blog/the-rise-of-agentic-attacks",
-   "date": "2026-10-29T14:26:22.000Z",
-   "summary": "AI agents are changing how attackers operate. Explore real-world cases of agentic attacks, learn how to identify their fingerprints, and discover what they mean for the future of cybersecurity."
   },
   {
    "company": "checkpoint",
@@ -4028,14 +4044,6 @@
    "link": "https://blog.qualys.com/product-tech/2026/10/25/cant-patch-php2shell-yet-build-a-stopgap-with-the-controls-you-own",
    "date": "2026-10-26T04:31:11.000Z",
    "summary": "Executive Summary PHP2Shell’s fix is to update PHP, but patching at scale is slow. Only 199,000 of 156 million PHP installations were patched in the first 12 hours after disclosure. In the meantime, Qualys’s configuration-level mitigation reduces exposure to the confirmed attack..."
-  },
-  {
-   "company": "qualys",
-   "feed": "Blog",
-   "title": "How to Identify Compromised eMudhra Certificates With Qualys (CVE-2026-111943)",
-   "link": "https://blog.qualys.com/product-tech/2026/10/23/how-to-identify-compromised-emudhra-certificates-with-qualys-cve-2026-111943-and-cve-2026-111944",
-   "date": "2026-10-24T02:03:52.000Z",
-   "summary": "Executive Summary A critical certificate authority incident disclosed on October 17, 2026, impacts eight eMudhra intermediate CA certificates. A flaw in the key generation process could allow attackers to recover private keys and issue fraudulent TLS or code-signing..."
   },
   {
    "company": "fortinet",
@@ -4836,14 +4844,6 @@
    "link": "https://www.tenable.com/blog/how-to-secure-mitigate-ai-risk-vibe-coding-ai-apps-citizen-coders",
    "date": "2026-10-06T15:00:00.000Z",
    "summary": "AI tools let non-technical employees build workplace apps in minutes with natural language prompts. While these AI-generated apps boost productivity, they can create severe security and data risks. As Cybersecurity Awareness Month kicks off, we’re sharing how Tenable adopted a..."
-  },
-  {
-   "company": "paloalto",
-   "feed": "Unit 42 research",
-   "title": "Blinder Tunnel Campaign Targets Iraqi Infrastructure",
-   "link": "https://unit42.paloaltonetworks.com/blinder-tunnel-targets-critical-infrastructure/",
-   "date": "2026-10-06T10:00:33.000Z",
-   "summary": "Analysis of Blinder Tunnel, an Iran-nexus campaign using fake Dubai Airports recruitment lures and GitHub C2 malware to target critical infrastructure. The post Blinder Tunnel Campaign Targets Iraqi Infrastructure appeared first on Unit 42 ."
   },
   {
    "company": "eset",
