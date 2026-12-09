@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-109792</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.4%</description>
+<description>SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-120162 SAP gateway: SAP Gateway does not properly initialize memory before including it in certain responses.</title>
@@ -43,7 +43,7 @@
 <guid isPermaLink="false">CVE-2026-135833</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the application. | CVSS 7.4 | EPSS 0.3%</description>
+<description>SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the application. | CVSS 7.4 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-66769 SAP commoncryptolib: SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain...</title>
@@ -51,7 +51,7 @@
 <guid isPermaLink="false">CVE-2026-66769</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.5%</description>
+<description>SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.8%</description>
 </item>
 <item>
 <title>CVE-2026-89109 SAP netweaver: SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within...</title>
@@ -67,7 +67,7 @@
 <guid isPermaLink="false">CVE-2026-89123</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.4%</description>
+<description>SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-89132 SAP snc: SAP SNC does not sufficiently validate incoming requests.</title>
@@ -75,7 +75,7 @@
 <guid isPermaLink="false">CVE-2026-89132</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.3%</description>
+<description>SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity. | CVSS 7.5 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-120164 SAP kyma api gateway: SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations...</title>
@@ -83,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-120164</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability. | CVSS 10 | EPSS 0.5%</description>
+<description>SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability. | CVSS 10 | EPSS 1.2%</description>
 </item>
 <item>
 <title>CVE-2026-109793 SAP netweaver: SAP NetWeaver Application Server ABAP and SAP Web Dispatcher do not sufficiently validate certain header...</title>

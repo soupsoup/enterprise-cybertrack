@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:48:43.057Z",
+ "generated": "2026-12-09T19:03:56.474Z",
  "cves": [
   {
    "id": "CVE-2026-109792",
@@ -12,7 +12,7 @@
    "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an...",
    "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
    "affects": [],
-   "epss": 0.00438
+   "epss": 0.00569
   },
   {
    "id": "CVE-2026-120162",
@@ -64,7 +64,7 @@
    "title": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in...",
    "summary": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invoke restricted functionality. Successful exploitation could result in a low impact on the confidentiality, integrity, and availability of the application.",
    "affects": [],
-   "epss": 0.00281
+   "epss": 0.00352
   },
   {
    "id": "CVE-2026-66769",
@@ -77,7 +77,7 @@
    "title": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain...",
    "summary": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
    "affects": [],
-   "epss": 0.00512
+   "epss": 0.00847
   },
   {
    "id": "CVE-2026-89109",
@@ -103,7 +103,7 @@
    "title": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an...",
    "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity.",
    "affects": [],
-   "epss": 0.00383
+   "epss": 0.00519
   },
   {
    "id": "CVE-2026-89132",
@@ -116,7 +116,7 @@
    "title": "SAP SNC does not sufficiently validate incoming requests.",
    "summary": "SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity.",
    "affects": [],
-   "epss": 0.00291
+   "epss": 0.00509
   },
   {
    "id": "CVE-2026-120164",
@@ -129,7 +129,1983 @@
    "title": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations...",
    "summary": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
    "affects": [],
-   "epss": 0.00543
+   "epss": 0.01243
+  },
+  {
+   "id": "CVE-2026-122599",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-122613",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.01067
+  },
+  {
+   "id": "CVE-2026-122618",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over...",
+   "summary": "Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00755
+  },
+  {
+   "id": "CVE-2026-122940",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-124139",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-124208",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.01527
+  },
+  {
+   "id": "CVE-2026-125153",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00996
+  },
+  {
+   "id": "CVE-2026-125156",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-125555",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.01527
+  },
+  {
+   "id": "CVE-2026-129208",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-129209",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-129210",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-129212",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-129214",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-129216",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130096",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130101",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130102",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00704
+  },
+  {
+   "id": "CVE-2026-130116",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130117",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130119",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute...",
+   "summary": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130122",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-130123",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130124",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130125",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130127",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Untrusted pointer dereference in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Untrusted pointer dereference in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130129",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130136",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130137",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Untrusted pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over...",
+   "summary": "Untrusted pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130142",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-130145",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130146",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130181",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-130183",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Null pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a...",
+   "summary": "Null pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130185",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute...",
+   "summary": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00704
+  },
+  {
+   "id": "CVE-2026-130186",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130187",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00618
+  },
+  {
+   "id": "CVE-2026-130188",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office online server",
+     "toExcl": "16.0.10417.20251"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130189",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130202",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130207",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130222",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130225",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130227",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130232",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130238",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130240",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130244",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130245",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130246",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00607
+  },
+  {
+   "id": "CVE-2026-130252",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130253",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Integer overflow or wraparound in Microsoft Office Word allows an unauthorized attacker to execute code over...",
+   "summary": "Integer overflow or wraparound in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130257",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130271",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130274",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00621
+  },
+  {
+   "id": "CVE-2026-130279",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130286",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-130316",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00477
+  },
+  {
+   "id": "CVE-2026-131659",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00477
+  },
+  {
+   "id": "CVE-2026-141649",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-141664",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
   },
   {
    "id": "CVE-2026-145693",
@@ -178,7 +2154,7 @@
     }
    ],
    "kevAdded": "2026-12-04",
-   "epss": 0.04036
+   "epss": 0.09728
   },
   {
    "id": "CVE-2026-135072",
@@ -197,7 +2173,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.0036
+   "epss": 0.01205
   },
   {
    "id": "CVE-2026-135076",
@@ -216,7 +2192,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00328
+   "epss": 0.01106
   },
   {
    "id": "CVE-2026-135077",
@@ -235,7 +2211,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00328
+   "epss": 0.0111
   },
   {
    "id": "CVE-2026-135086",
@@ -254,7 +2230,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00328
+   "epss": 0.0111
   },
   {
    "id": "CVE-2026-136802",
@@ -273,7 +2249,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00448
+   "epss": 0.01384
   },
   {
    "id": "CVE-2026-136804",
@@ -292,7 +2268,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00448
+   "epss": 0.01389
   },
   {
    "id": "CVE-2026-136826",
@@ -311,7 +2287,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00328
+   "epss": 0.00875
   },
   {
    "id": "CVE-2026-136827",
@@ -330,7 +2306,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00328
+   "epss": 0.00828
   },
   {
    "id": "CVE-2026-136828",
@@ -349,7 +2325,7 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00349
+   "epss": 0.00985
   },
   {
    "id": "CVE-2026-136829",
@@ -368,7 +2344,227 @@
      "toExcl": "24.09.09"
     }
    ],
-   "epss": 0.00275
+   "epss": 0.00976
+  },
+  {
+   "id": "CVE-2026-129819",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Authorization Bypass Through User-Controlled Key in the timesheet and time entry services of Apache OFBiz...",
+   "summary": "Authorization Bypass Through User-Controlled Key in the timesheet and time entry services of Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with low-privilege access to the WorkEffort application, or to the Project Manager or Scrum plugins, to modify or delete other parties' timesheets and time entries, which feed invoicing, via the updateTimesheet, createTimeEntry, updateTimeEntry and deleteTimeEntry requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00918
+  },
+  {
+   "id": "CVE-2026-129841",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language...",
+   "summary": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in portal page menu rendering in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with access to an application that lists portal pages in its menu, such as the example or myportal plugins, to execute arbitrary code on the server via a crafted portal page name. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01593
+  },
+  {
+   "id": "CVE-2026-129901",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Use of Incorrect Operator in the WorkEffort delete permission check in Apache OFBiz 24.09 before 24.09.09 on...",
+   "summary": "Use of Incorrect Operator in the WorkEffort delete permission check in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with view access to the work effort application to delete arbitrary work efforts, including tasks, projects, calendar events and production runs, via the deleteWorkEffort service. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01109
+  },
+  {
+   "id": "CVE-2026-129917",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the image frame feature of...",
+   "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the image frame feature of the Catalog Manager in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with view access to the catalog application to read image files from, and write generated image files to, locations outside the configured image directory via the productId and imageName parameters. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01266
+  },
+  {
+   "id": "CVE-2026-133677",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms...",
+   "summary": "External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user who can upload a file, for example through the Content Manager, and who has view access to Order Manager or update access to Marketing, to execute arbitrary code on the server via a file: screen location passed to the order print, order email and marketing contact-list email services. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.0136
+  },
+  {
+   "id": "CVE-2026-133679",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms...",
+   "summary": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog create and content upload permissions to execute an uploaded FreeMarker template on the server, with write access to the entity layer that allows escalation to full administrator, via a file: survey template location on a product store survey that is rendered when any shopper adds the product to the cart. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.00943
+  },
+  {
+   "id": "CVE-2026-133711",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources...",
+   "summary": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training approvals form in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Human Resources view and create access to execute arbitrary code on the server via a training request whose approval status is evaluated as a Groovy condition when the training approvals list is displayed. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01276
+  },
+  {
+   "id": "CVE-2026-133731",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all...",
+   "summary": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Content Manager view access to read arbitrary local files, or with Content Manager create access to execute an uploaded FreeMarker template, via the HTML template location of a MIME type, which is used whenever any visitor, including an anonymous one, views content of that type. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01165
+  },
+  {
+   "id": "CVE-2026-133732",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language...",
+   "summary": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in the product feature services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog view access to execute arbitrary code on the server via an expression stored in a product feature description, which is evaluated when a financial account product using that feature is ordered. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01593
+  },
+  {
+   "id": "CVE-2026-133741",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all...",
+   "summary": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (security.login.tomcat.sso=true, off by default) behind a container realm, to log in to OFBiz as any other user, including an administrator, via the user name submitted to the login request. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01014
+  },
+  {
+   "id": "CVE-2026-134928",
+   "vendor": "Apache",
+   "product": "ofbiz",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-03",
+   "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the catalog URL filters in...",
+   "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the catalog URL filters in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read files under a web application's WEB-INF directory, such as its deployment descriptor and controller configuration, via path traversal sequences in the view index, view size, view sort or search string values of catalog product and category URLs. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "ofbiz",
+     "from": "24.09.03",
+     "toExcl": "24.09.09"
+    }
+   ],
+   "epss": 0.01792
   },
   {
    "id": "CVE-2026-133637",
@@ -529,6 +2725,115 @@
     }
    ],
    "epss": 0.01123
+  },
+  {
+   "id": "CVE-2026-133649",
+   "vendor": "Apache",
+   "product": "struts",
+   "category": "Application Platforms",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Incorrect authorization vulnerability in Apache Struts.",
+   "summary": "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to version 6.10.0, which fixes the issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "version": "6.9.0"
+    }
+   ],
+   "epss": 0.01123
+  },
+  {
+   "id": "CVE-2026-133638",
+   "vendor": "Apache",
+   "product": "struts",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Cross-site request forgery (CSRF) vulnerability in Apache Struts.",
+   "summary": "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "2.1.2",
+     "to": "2.3.37"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "2.5.0",
+     "to": "2.5.33"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "6.0.0",
+     "toExcl": "6.13.0"
+    },
+    {
+     "vendor": "Apache",
+     "product": "struts",
+     "from": "7.0.0",
+     "toExcl": "7.5.0"
+    }
+   ],
+   "epss": 0.00563
+  },
+  {
+   "id": "CVE-2026-105966",
+   "vendor": "Apache",
+   "product": "camel",
+   "category": "Data & Messaging",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Missing Authorization vulnerability in Apache Camel Undertow component.",
+   "summary": "Missing Authorization vulnerability in Apache Camel Undertow component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2.\n\n\n\nCamel-undertow did not enforce the configured securityProvider and allowedRoles on WebSocket endpoints, so a client could open a WebSocket consumer without passing the authentication and role checks that apply to the HTTP endpoints, reaching a route intended to be protected. The fixed releases run the security-constraint checks for WebSocket consumers as well.\n\n\n\nUsers are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "camel",
+     "from": "4.0.0",
+     "toExcl": "4.18.6"
+    },
+    {
+     "vendor": "Apache",
+     "product": "camel",
+     "from": "4.19.0",
+     "toExcl": "4.22.2"
+    }
+   ],
+   "epss": 0.02187
+  },
+  {
+   "id": "CVE-2026-105968",
+   "vendor": "Apache",
+   "product": "camel",
+   "category": "Data & Messaging",
+   "cvss": 7.1,
+   "kev": false,
+   "published": "2026-11-30",
+   "title": "Improper Authorization vulnerability in Apache Camel Netty HTTP component.",
+   "summary": "Improper Authorization vulnerability in Apache Camel Netty HTTP component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2.\n\n\n\nCamel-netty-http compared security-constraint roles using substring matching rather than exact comparison, so an authenticated user whose role name was a substring of a required role (for example a user holding \"admin\" against a constraint requiring \"superadmin\") could satisfy a constraint it should not, bypassing the intended authorization. The fixed releases match constraint roles by exact value.\n\n\n\nUsers are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.",
+   "affects": [
+    {
+     "vendor": "Apache",
+     "product": "camel",
+     "from": "4.0.0",
+     "toExcl": "4.18.6"
+    },
+    {
+     "vendor": "Apache",
+     "product": "camel",
+     "from": "4.19.0",
+     "toExcl": "4.22.2"
+    }
+   ],
+   "epss": 0.01297
   },
   {
    "id": "CVE-2026-123342",
@@ -711,6 +3016,24 @@
     }
    ],
    "epss": 0.01313
+  },
+  {
+   "id": "CVE-2026-109484",
+   "vendor": "Microsoft",
+   "product": "azure app service",
+   "category": "Cloud & AI Services",
+   "cvss": 10,
+   "kev": false,
+   "published": "2026-11-24",
+   "title": "Failure to sanitize special elements into a different plane (special element injection) in Azure App Service...",
+   "summary": "Failure to sanitize special elements into a different plane (special element injection) in Azure App Service allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure app service"
+    }
+   ],
+   "epss": 0.01753
   },
   {
    "id": "CVE-2026-50691",
@@ -2346,7 +4669,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.1637
+   "epss": 0.17334
   },
   {
    "id": "CVE-2026-123007",
@@ -2473,7 +4796,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.45977
+   "epss": 0.4884
   },
   {
    "id": "CVE-2026-123633",
@@ -2606,7 +4929,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.22445
+   "epss": 0.24259
   },
   {
    "id": "CVE-2026-123634",
@@ -17289,7 +19612,7 @@
    "title": "Incorrect authorization in Active Directory Domain Services allows an authorized attacker to elevate...",
    "summary": "Incorrect authorization in Active Directory Domain Services allows an authorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.01006
+   "epss": 0.01039
   },
   {
    "id": "CVE-2026-118215",
@@ -18779,7 +21102,7 @@
      "toExcl": "1.0.0.2026202302"
     }
    ],
-   "epss": 0.01138
+   "epss": 0.0059
   },
   {
    "id": "CVE-2026-118745",
@@ -18955,7 +21278,7 @@
      "toExcl": "2.0.1489.0"
     }
    ],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-119932",
@@ -18974,7 +21297,7 @@
      "toExcl": "2.0.1489.0"
     }
    ],
-   "epss": 0.0136
+   "epss": 0.01331
   },
   {
    "id": "CVE-2026-119975",
@@ -19049,7 +21372,7 @@
      "product": "azure openai"
     }
    ],
-   "epss": 0.01254
+   "epss": 0.01227
   },
   {
    "id": "CVE-2026-121680",
@@ -19068,7 +21391,7 @@
      "toExcl": "16.0.20625.20014"
     }
    ],
-   "epss": 0.00965
+   "epss": 0.00944
   },
   {
    "id": "CVE-2026-121681",
@@ -19081,7 +21404,7 @@
    "title": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00333
+   "epss": 0.00325
   },
   {
    "id": "CVE-2026-122172",
@@ -19094,7 +21417,7 @@
    "title": "Use after free in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Microsoft Trace Data Helper allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00255
+   "epss": 0.00209
   },
   {
    "id": "CVE-2026-69327",
@@ -19108,6 +21431,213 @@
    "summary": "Use after free in Remote Desktop Gateway Service allows an unauthorized attacker to execute code locally.",
    "affects": [],
    "epss": 0.00275
+  },
+  {
+   "id": "CVE-2026-109475",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Stack-based buffer overflow in .NET allows an unauthorized attacker to deny service over a network.",
+   "summary": "Stack-based buffer overflow in .NET allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "8.0.0",
+     "toExcl": "8.0.34"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "9.0.0",
+     "toExcl": "9.0.23"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "10.0.0",
+     "toExcl": "10.0.15"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "version": "11.0.0"
+    }
+   ],
+   "epss": 0.01279
+  },
+  {
+   "id": "CVE-2026-114154",
+   "vendor": "Microsoft",
+   "product": ".net",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a...",
+   "summary": "Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "8.0.0",
+     "toExcl": "8.0.34"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "9.0.0",
+     "toExcl": "9.0.23"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net",
+     "from": "10.0.0",
+     "toExcl": "10.0.15"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft.aspnetcore.server.httpsys",
+     "from": "2.3.10",
+     "toExcl": "2.3.14"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "to": "17.14.45"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.4"
+    }
+   ],
+   "epss": 0.01272
+  },
+  {
+   "id": "CVE-2026-118735",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Weak authentication in Active Directory Domain Services allows an authorized attacker to elevate privileges...",
+   "summary": "Weak authentication in Active Directory Domain Services allows an authorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00593
+  },
+  {
+   "id": "CVE-2026-122194",
+   "vendor": "Microsoft",
+   "product": "malware protection engine",
+   "category": "Application Platforms",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Null pointer dereference in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+   "summary": "Null pointer dereference in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "malware protection engine",
+     "toExcl": "1.1.26100.4"
+    }
+   ],
+   "epss": 0.00974
+  },
+  {
+   "id": "CVE-2026-84010",
+   "vendor": "Microsoft",
+   "product": "sql server",
+   "category": "Databases & Middleware",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Exposed dangerous method or function in SQL Server allows an authorized attacker to elevate privileges over a...",
+   "summary": "Exposed dangerous method or function in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.1000.169",
+     "toExcl": "14.0.2150.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "14.0.3006.16",
+     "toExcl": "14.0.3570.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.2000.5",
+     "toExcl": "15.0.2210.4"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "15.0.4003.23",
+     "toExcl": "15.0.4510.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.1000.6",
+     "toExcl": "16.0.1220.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "16.0.4003.1",
+     "toExcl": "16.0.4315.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.1050.2",
+     "toExcl": "17.0.1155.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "sql server",
+     "from": "17.0.4006.2",
+     "toExcl": "17.0.5045.3"
+    }
+   ],
+   "epss": 0.00618
+  },
+  {
+   "id": "CVE-2026-85838",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to...",
+   "summary": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00719
+  },
+  {
+   "id": "CVE-2026-85839",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-10",
+   "title": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to...",
+   "summary": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00719
   },
   {
    "id": "CVE-2026-115338",
@@ -32128,7 +34658,7 @@
      "version": "2019"
     }
    ],
-   "epss": 0.00497
+   "epss": 0.00419
   },
   {
    "id": "CVE-2026-97830",
