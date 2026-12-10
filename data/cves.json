@@ -1,6 +1,260 @@
 {
- "generated": "2026-12-09T19:03:56.474Z",
+ "generated": "2026-12-10T20:57:27.127Z",
  "cves": [
+  {
+   "id": "CVE-2026-148077",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 9.6,
+   "kev": false,
+   "published": "2026-12-09",
+   "title": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...",
+   "summary": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "affects": [],
+   "epss": 0.00401
+  },
+  {
+   "id": "CVE-2026-148093",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 9.6,
+   "kev": false,
+   "published": "2026-12-09",
+   "title": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...",
+   "summary": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "affects": [],
+   "epss": 0.00784
+  },
+  {
+   "id": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "big-ip access policy manager",
+   "category": "Edge / VPN",
+   "cvss": 9.8,
+   "kev": true,
+   "published": "2026-12-09",
+   "title": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed...",
+   "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+   "affects": [
+    {
+     "vendor": "F5",
+     "product": "big-ip access policy manager",
+     "from": "17.1.0",
+     "to": "17.1.3"
+    },
+    {
+     "vendor": "F5",
+     "product": "big-ip access policy manager",
+     "from": "17.5.0",
+     "to": "17.5.1"
+    },
+    {
+     "vendor": "F5",
+     "product": "big-ip access policy manager",
+     "version": "21.1.0"
+    }
+   ],
+   "kevAdded": "2026-12-09",
+   "epss": 0.04357
+  },
+  {
+   "id": "CVE-2026-122184",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-09",
+   "title": "Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00706
+  },
+  {
+   "id": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "fortianalyzer",
+   "category": "Application Platforms",
+   "cvss": 9.8,
+   "kev": true,
+   "published": "2026-12-09",
+   "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8,...",
+   "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+   "affects": [
+    {
+     "vendor": "Fortinet",
+     "product": "fortianalyzer",
+     "from": "8.0.1",
+     "toExcl": "8.0.3"
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "fortianalyzer",
+     "version": "7.6.8"
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "fortianalyzer cloud",
+     "from": "8.0.1",
+     "toExcl": "8.0.3"
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "fortianalyzer cloud",
+     "version": "7.6.8"
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "fortimanager",
+     "from": "8.0.1",
+     "toExcl": "8.0.3"
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "fortimanager",
+     "version": "7.6.8"
+    }
+   ],
+   "kevAdded": "2026-12-10",
+   "epss": 0.00991
+  },
+  {
+   "id": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "prisma access",
+   "category": "Application Platforms",
+   "cvss": 7.5,
+   "kev": true,
+   "published": "2026-12-09",
+   "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS®...",
+   "summary": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
+   "affects": [
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "prisma access"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "from": "10.2.0",
+     "toExcl": "10.2.7"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.7"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.8"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.9"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.10"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.11"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.12"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.13"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.14"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.15"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.16"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.17"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "10.2.18"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.0"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.1"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.2"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.3"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.4"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.5"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.6"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.7"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.8"
+    },
+    {
+     "vendor": "Palo Alto Networks",
+     "product": "pan-os",
+     "version": "11.1.9"
+    }
+   ],
+   "kevAdded": "2026-12-10",
+   "epss": 0.00426
+  },
   {
    "id": "CVE-2026-109792",
    "vendor": "SAP",
@@ -164,7 +418,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-122613",
@@ -199,7 +453,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.01067
+   "epss": 0.01045
   },
   {
    "id": "CVE-2026-122618",
@@ -234,7 +488,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00755
+   "epss": 0.00738
   },
   {
    "id": "CVE-2026-122940",
@@ -264,7 +518,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-124139",
@@ -299,7 +553,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-124208",
@@ -334,7 +588,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.01527
+   "epss": 0.01495
   },
   {
    "id": "CVE-2026-125153",
@@ -369,7 +623,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00996
+   "epss": 0.00974
   },
   {
    "id": "CVE-2026-125156",
@@ -404,7 +658,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-125555",
@@ -439,7 +693,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.01527
+   "epss": 0.01495
   },
   {
    "id": "CVE-2026-129208",
@@ -474,7 +728,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-129209",
@@ -509,7 +763,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-129210",
@@ -544,7 +798,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-129212",
@@ -579,7 +833,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-129214",
@@ -614,7 +868,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-129216",
@@ -649,7 +903,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130096",
@@ -684,7 +938,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130101",
@@ -714,7 +968,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130102",
@@ -749,7 +1003,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00704
+   "epss": 0.00689
   },
   {
    "id": "CVE-2026-130116",
@@ -784,7 +1038,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130117",
@@ -810,7 +1064,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130119",
@@ -845,7 +1099,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130122",
@@ -880,7 +1134,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00948
+   "epss": 0.00928
   },
   {
    "id": "CVE-2026-130123",
@@ -915,7 +1169,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130124",
@@ -950,7 +1204,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130125",
@@ -985,7 +1239,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130127",
@@ -1015,7 +1269,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130129",
@@ -1050,7 +1304,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130136",
@@ -1080,7 +1334,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130137",
@@ -1115,7 +1369,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130142",
@@ -1145,7 +1399,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00948
+   "epss": 0.00928
   },
   {
    "id": "CVE-2026-130145",
@@ -1175,7 +1429,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130146",
@@ -1210,7 +1464,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130181",
@@ -1245,7 +1499,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00948
+   "epss": 0.00928
   },
   {
    "id": "CVE-2026-130183",
@@ -1275,7 +1529,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130185",
@@ -1310,7 +1564,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00704
+   "epss": 0.00689
   },
   {
    "id": "CVE-2026-130186",
@@ -1345,7 +1599,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130187",
@@ -1380,7 +1634,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00618
+   "epss": 0.00605
   },
   {
    "id": "CVE-2026-130188",
@@ -1415,7 +1669,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130189",
@@ -1445,7 +1699,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130202",
@@ -1475,7 +1729,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130207",
@@ -1505,7 +1759,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130222",
@@ -1535,7 +1789,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130225",
@@ -1565,7 +1819,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130227",
@@ -1595,7 +1849,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130232",
@@ -1625,7 +1879,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130238",
@@ -1655,7 +1909,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130240",
@@ -1685,7 +1939,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130244",
@@ -1715,7 +1969,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130245",
@@ -1745,7 +1999,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130246",
@@ -1775,7 +2029,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00607
+   "epss": 0.00594
   },
   {
    "id": "CVE-2026-130252",
@@ -1805,7 +2059,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130253",
@@ -1835,7 +2089,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130257",
@@ -1865,7 +2119,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130271",
@@ -1895,7 +2149,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130274",
@@ -1925,7 +2179,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-130279",
@@ -1955,7 +2209,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130286",
@@ -1985,7 +2239,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-130316",
@@ -2015,7 +2269,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00477
+   "epss": 0.00466
   },
   {
    "id": "CVE-2026-131659",
@@ -2045,7 +2299,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00477
+   "epss": 0.00466
   },
   {
    "id": "CVE-2026-141649",
@@ -2075,7 +2329,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00948
+   "epss": 0.00928
   },
   {
    "id": "CVE-2026-141664",
@@ -2105,7 +2359,526 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00948
+   "epss": 0.00928
+  },
+  {
+   "id": "CVE-2026-122945",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-128272",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00282
+  },
+  {
+   "id": "CVE-2026-128276",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Servicing Stack Updates allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00341
+  },
+  {
+   "id": "CVE-2026-128280",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00361
+  },
+  {
+   "id": "CVE-2026-128282",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+   "affects": [],
+   "epss": 0.00456
+  },
+  {
+   "id": "CVE-2026-128283",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Integer overflow or wraparound in Microsoft Graphics Component allows an unauthorized attacker to execute...",
+   "summary": "Integer overflow or wraparound in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00837
+  },
+  {
+   "id": "CVE-2026-128284",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Windows Resource Manager allows an authorized attacker to elevate privileges...",
+   "summary": "Stack-based buffer overflow in Windows Resource Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.0027
+  },
+  {
+   "id": "CVE-2026-128287",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows SymCrypt allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Windows SymCrypt allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00302
+  },
+  {
+   "id": "CVE-2026-128290",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.00692
+  },
+  {
+   "id": "CVE-2026-128292",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00207
+  },
+  {
+   "id": "CVE-2026-129191",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.0111
+  },
+  {
+   "id": "CVE-2026-129205",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-129207",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130097",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00928
+  },
+  {
+   "id": "CVE-2026-130103",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130105",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130106",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130107",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130108",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130110",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-130113",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "microsoft 365"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".net framework",
+   "category": "Developer Tools & Libraries",
+   "cvss": 9.8,
+   "kev": true,
+   "published": "2026-12-08",
+   "title": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker...",
+   "summary": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "3.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.6.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.7"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.7.1"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.7.2"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.8"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": ".net framework",
+     "version": "4.8.1"
+    }
+   ],
+   "kevAdded": "2026-12-09",
+   "epss": 0.99064
   },
   {
    "id": "CVE-2026-145693",
@@ -2138,6 +2911,63 @@
    "epss": 0.03058
   },
   {
+   "id": "CVE-2026-146675",
+   "vendor": "JetBrains",
+   "product": "youtrack",
+   "category": "DevOps & Collaboration",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-12-07",
+   "title": "In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator to system...",
+   "summary": "In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator to system administrator was possible via group settings",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "youtrack",
+     "toExcl": "2026.3.21046"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-146676",
+   "vendor": "JetBrains",
+   "product": "youtrack",
+   "category": "DevOps & Collaboration",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-12-07",
+   "title": "In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user email management",
+   "summary": "In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user email management",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "youtrack",
+     "toExcl": "2026.3.21046"
+    }
+   ],
+   "epss": 0.00563
+  },
+  {
+   "id": "CVE-2026-146677",
+   "vendor": "JetBrains",
+   "product": "youtrack",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.5,
+   "kev": false,
+   "published": "2026-12-07",
+   "title": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege...",
+   "summary": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "youtrack",
+     "toExcl": "2026.3.21046"
+    }
+   ],
+   "epss": 0.0047
+  },
+  {
    "id": "CVE-2026-139934",
    "vendor": "Microsoft",
    "product": "azure api management",
@@ -2155,6 +2985,42 @@
    ],
    "kevAdded": "2026-12-04",
    "epss": 0.09728
+  },
+  {
+   "id": "CVE-2026-118743",
+   "vendor": "Microsoft",
+   "product": "copilot",
+   "category": "Cloud & AI Services",
+   "cvss": 9.6,
+   "kev": false,
+   "published": "2026-12-04",
+   "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a...",
+   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "copilot"
+    }
+   ],
+   "epss": 0.01463
+  },
+  {
+   "id": "CVE-2026-133300",
+   "vendor": "Microsoft",
+   "product": "azure center for sap solutions",
+   "category": "ERP & Business Apps",
+   "cvss": 10,
+   "kev": false,
+   "published": "2026-12-04",
+   "title": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code...",
+   "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure center for sap solutions"
+    }
+   ],
+   "epss": 0.04493
   },
   {
    "id": "CVE-2026-135072",
@@ -2565,6 +3431,32 @@
     }
    ],
    "epss": 0.01792
+  },
+  {
+   "id": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 9.1,
+   "kev": true,
+   "published": "2026-12-02",
+   "title": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration...",
+   "summary": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.7"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.3"
+    }
+   ],
+   "kevAdded": "2026-12-10",
+   "epss": 0.01662
   },
   {
    "id": "CVE-2026-133637",
@@ -3033,7 +3925,7 @@
      "product": "azure app service"
     }
    ],
-   "epss": 0.01753
+   "epss": 0.01715
   },
   {
    "id": "CVE-2026-50691",
@@ -3123,7 +4015,7 @@
      "product": "azure machine learning"
     }
    ],
-   "epss": 0.00671
+   "epss": 0.00769
   },
   {
    "id": "CVE-2026-118286",
@@ -4293,6 +5185,306 @@
    "epss": 0.00613
   },
   {
+   "id": "CVE-2026-133076",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via local repository URLs...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via local repository URLs in Subversion VCS roots",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00554
+  },
+  {
+   "id": "CVE-2026-133077",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 privilege escalation to system administrator was possible via...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 privilege escalation to system administrator was possible via Project Import",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00432
+  },
+  {
+   "id": "CVE-2026-133078",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via security context...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via security context spoofing in the Kotlin DSL sandbox",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00663
+  },
+  {
+   "id": "CVE-2026-133079",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.2,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven dependencies of...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven dependencies of Kotlin DSL settings",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00663
+  },
+  {
+   "id": "CVE-2026-133080",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven repository...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven repository settings",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00668
+  },
+  {
+   "id": "CVE-2026-133081",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Git VCS root URLs",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Git VCS root URLs",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00577
+  },
+  {
+   "id": "CVE-2026-133082",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 a DoS attack was possible via unauthenticated multipart...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 a DoS attack was possible via unauthenticated multipart requests",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.0043
+  },
+  {
+   "id": "CVE-2026-133083",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 8,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 stored XSS in Server Health reports was possible",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 stored XSS in Server Health reports was possible",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00321
+  },
+  {
+   "id": "CVE-2026-133084",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.7,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 vCS root credentials could be exposed via change viewer links",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 vCS root credentials could be exposed via change viewer links",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.0102
+  },
+  {
+   "id": "CVE-2026-133085",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.6,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 an XXE was possible in the TFS helper process",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 an XXE was possible in the TFS helper process",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00389
+  },
+  {
+   "id": "CVE-2026-133086",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a URL stream handler...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a URL stream handler in the Kotlin DSL sandbox",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00559
+  },
+  {
+   "id": "CVE-2026-133087",
+   "vendor": "JetBrains",
+   "product": "teamcity",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-11-19",
+   "title": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a time zone callback...",
+   "summary": "In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a time zone callback in the Kotlin DSL sandbox",
+   "affects": [
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "toExcl": "2026.1.6"
+    },
+    {
+     "vendor": "JetBrains",
+     "product": "teamcity",
+     "from": "2026.2",
+     "toExcl": "2026.2.2"
+    }
+   ],
+   "epss": 0.00559
+  },
+  {
    "id": "CVE-2026-113425",
    "vendor": "F5",
    "product": "dos",
@@ -5368,6 +6560,70 @@
    "summary": "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 158.0.8127.36 allowed a local attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
    "affects": [],
    "epss": 0.00172
+  },
+  {
+   "id": "CVE-2026-18241",
+   "vendor": "GitLab",
+   "product": "gitlab",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-11-17",
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before...",
+   "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization.",
+   "affects": [
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "9.3.0",
+     "toExcl": "19.3.9"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.4.0",
+     "toExcl": "19.4.8"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.5.0",
+     "toExcl": "19.5.6"
+    }
+   ],
+   "epss": 0.00442
+  },
+  {
+   "id": "CVE-2026-97187",
+   "vendor": "GitLab",
+   "product": "gitlab",
+   "category": "DevOps & Collaboration",
+   "cvss": 7.6,
+   "kev": false,
+   "published": "2026-11-17",
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before...",
+   "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces.",
+   "affects": [
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "17.6.0",
+     "toExcl": "19.3.9"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.4.0",
+     "toExcl": "19.4.8"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.5.0",
+     "toExcl": "19.5.6"
+    }
+   ],
+   "epss": 0.0031
   },
   {
    "id": "CVE-2026-126526",
@@ -19896,7 +21152,7 @@
      "toExcl": "1.145.3"
     }
    ],
-   "epss": 0.00617
+   "epss": 0.00315
   },
   {
    "id": "CVE-2026-120782",
@@ -21467,7 +22723,7 @@
      "version": "11.0.0"
     }
    ],
-   "epss": 0.01279
+   "epss": 0.01251
   },
   {
    "id": "CVE-2026-114154",
@@ -21624,7 +22880,7 @@
    "title": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to...",
    "summary": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00719
+   "epss": 0.00703
   },
   {
    "id": "CVE-2026-85839",
@@ -21637,7 +22893,7 @@
    "title": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to...",
    "summary": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00719
+   "epss": 0.00703
   },
   {
    "id": "CVE-2026-115338",
@@ -50743,7 +51999,7 @@
    "published": "2026-09-27",
    "title": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
    "summary": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to an unauthenticated attacker to execute arbitrary commands.",
-   "epss": 0.79097,
+   "epss": 0.83116,
    "kevAdded": "2026-09-27",
    "affects": [
     {

@@ -6,6 +6,38 @@
 <description>High and critical JetBrains vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/jetbrains.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-146675 JetBrains youtrack: In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator to system...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-146675</link>
+<guid isPermaLink="false">CVE-2026-146675</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains YouTrack before 2026.3.21046, privilege escalation from project administrator to system administrator was possible via group settings | CVSS 8 | EPSS 0.5%</description>
+</item>
+<item>
+<title>CVE-2026-146676 JetBrains youtrack: In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user email management</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-146676</link>
+<guid isPermaLink="false">CVE-2026-146676</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains YouTrack before 2026.3.21046, privilege escalation was possible via user email management | CVSS 8 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-146677 JetBrains youtrack: In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-146677</link>
+<guid isPermaLink="false">CVE-2026-146677</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator | CVSS 8.5 | EPSS 0.5%</description>
+</item>
+<item>
+<title>CVE-2026-136858 JetBrains teamcity: In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-136858</link>
+<guid isPermaLink="false">CVE-2026-136858</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 1.7%</description>
+</item>
+<item>
 <title>CVE-2026-132891 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-132891</link>
 <guid isPermaLink="false">CVE-2026-132891</guid>
@@ -300,6 +332,102 @@
 <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
 <description>In JetBrains TeamCity before 2026.2.1, 2026.1.5 remote code execution was possible via a context parameters callback in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133076 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via local repository URLs...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133076</link>
+<guid isPermaLink="false">CVE-2026-133076</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via local repository URLs in Subversion VCS roots | CVSS 7.5 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133077 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 privilege escalation to system administrator was possible via...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133077</link>
+<guid isPermaLink="false">CVE-2026-133077</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 privilege escalation to system administrator was possible via Project Import | CVSS 7.2 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-133078 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via security context...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133078</link>
+<guid isPermaLink="false">CVE-2026-133078</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via security context spoofing in the Kotlin DSL sandbox | CVSS 7.2 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-133079 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven dependencies of...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133079</link>
+<guid isPermaLink="false">CVE-2026-133079</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven dependencies of Kotlin DSL settings | CVSS 7.2 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-133080 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven repository...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133080</link>
+<guid isPermaLink="false">CVE-2026-133080</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Maven repository settings | CVSS 8.8 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-133081 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Git VCS root URLs</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133081</link>
+<guid isPermaLink="false">CVE-2026-133081</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via Git VCS root URLs | CVSS 7.5 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133082 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 a DoS attack was possible via unauthenticated multipart...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133082</link>
+<guid isPermaLink="false">CVE-2026-133082</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 a DoS attack was possible via unauthenticated multipart requests | CVSS 7.5 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-133083 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 stored XSS in Server Health reports was possible</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133083</link>
+<guid isPermaLink="false">CVE-2026-133083</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 stored XSS in Server Health reports was possible | CVSS 8 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-133084 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 vCS root credentials could be exposed via change viewer links</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133084</link>
+<guid isPermaLink="false">CVE-2026-133084</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 vCS root credentials could be exposed via change viewer links | CVSS 7.7 | EPSS 1.0%</description>
+</item>
+<item>
+<title>CVE-2026-133085 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 an XXE was possible in the TFS helper process</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133085</link>
+<guid isPermaLink="false">CVE-2026-133085</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 an XXE was possible in the TFS helper process | CVSS 7.6 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-133086 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a URL stream handler...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133086</link>
+<guid isPermaLink="false">CVE-2026-133086</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a URL stream handler in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
+</item>
+<item>
+<title>CVE-2026-133087 JetBrains teamcity: In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a time zone callback...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-133087</link>
+<guid isPermaLink="false">CVE-2026-133087</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>In JetBrains TeamCity before 2026.2.2, 2026.1.6 remote code execution was possible via a time zone callback in the Kotlin DSL sandbox | CVSS 8.8 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-123293 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.3, 

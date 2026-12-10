@@ -6,6 +6,22 @@
 <description>High and critical GitLab vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/gitlab.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-18241 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-18241</link>
+<guid isPermaLink="false">CVE-2026-18241</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization. | CVSS 8.2 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-97187 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-97187</link>
+<guid isPermaLink="false">CVE-2026-97187</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces. | CVSS 7.6 | EPSS 0.3%</description>
+</item>
+<item>
 <title>CVE-2026-110264 GitLab gitlab: An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-110264</link>
 <guid isPermaLink="false">CVE-2026-110264</guid>

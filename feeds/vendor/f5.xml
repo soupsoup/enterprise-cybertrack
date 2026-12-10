@@ -6,6 +6,22 @@
 <description>High and critical F5 vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/f5.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-145717 F5 big-ip access policy manager: When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145717</link>
+<guid isPermaLink="false">CVE-2026-145717</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Edge / VPN</category>
+<description>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). 
+
+Impact:
+An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 4.4%</description>
+</item>
+<item>
 <title>CVE-2026-113425 F5 dos: When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-113425</link>
 <guid isPermaLink="false">CVE-2026-113425</guid>
