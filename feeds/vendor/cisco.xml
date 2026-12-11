@@ -42,7 +42,7 @@ This vulnerability is due to improper handling of email attachments when the fil
 <category>Network Infrastructure</category>
 <description>A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user.
 
-This vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-30) | EPSS 64.0%</description>
+This vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-30) | EPSS 60.8%</description>
 </item>
 <item>
 <title>CVE-2026-20234 Cisco identity services engine: As part of Cisco&apos;s ongoing commitment to proactive security and product quality, the Cisco Identity Services...</title>
@@ -112,7 +112,7 @@ This vulnerability is due to insufficient authentication control on an API endpo
 <category>Email &amp; Collaboration</category>
 <description>A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system.
 
-This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-14) | EPSS 40.2%</description>
+This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-14) | EPSS 38.6%</description>
 </item>
 </channel>
 </rss>

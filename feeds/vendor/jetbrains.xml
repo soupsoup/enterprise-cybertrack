@@ -35,7 +35,7 @@
 <guid isPermaLink="false">CVE-2026-136858</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 1.7%</description>
+<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 10.8%</description>
 </item>
 <item>
 <title>CVE-2026-132891 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull...</title>
@@ -445,7 +445,7 @@
 <guid isPermaLink="false">CVE-2026-123301</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>In JetBrains IntelliJ IDEA before 2026.3 dOM-based XSS in the OpenAPI preview error view was possible | CVSS 8.2 | EPSS 0.4%</description>
+<description>In JetBrains IntelliJ IDEA before 2026.3 dOM-based XSS in the OpenAPI preview error view was possible | CVSS 8.2 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-123302 JetBrains intellij idea: In JetBrains IntelliJ IDEA before 2026.3, 

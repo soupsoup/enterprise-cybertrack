@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-10T20:57:27.127Z",
+ "generated": "2026-12-11T22:02:07.998Z",
  "cves": [
+  {
+   "id": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": true,
+   "published": "2026-12-10",
+   "title": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized...",
+   "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "kevAdded": "2026-12-10",
+   "epss": 0.09476
+  },
   {
    "id": "CVE-2026-148077",
    "vendor": "Microsoft",
@@ -12,7 +26,7 @@
    "title": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...",
    "summary": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
    "affects": [],
-   "epss": 0.00401
+   "epss": 0.00689
   },
   {
    "id": "CVE-2026-148093",
@@ -57,7 +71,7 @@
     }
    ],
    "kevAdded": "2026-12-09",
-   "epss": 0.04357
+   "epss": 0.1246
   },
   {
    "id": "CVE-2026-122184",
@@ -70,7 +84,7 @@
    "title": "Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00706
+   "epss": 0.00689
   },
   {
    "id": "CVE-2026-147577",
@@ -118,7 +132,7 @@
     }
    ],
    "kevAdded": "2026-12-10",
-   "epss": 0.00991
+   "epss": 0.04002
   },
   {
    "id": "CVE-2026-0342",
@@ -253,7 +267,20 @@
     }
    ],
    "kevAdded": "2026-12-10",
-   "epss": 0.00426
+   "epss": 0.01611
+  },
+  {
+   "id": "CVE-2026-147965",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 9.6,
+   "kev": false,
+   "published": "2026-12-09",
+   "title": "Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...",
+   "summary": "Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "affects": [],
+   "epss": 0.00401
   },
   {
    "id": "CVE-2026-109792",
@@ -453,7 +480,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.01045
+   "epss": 0.01067
   },
   {
    "id": "CVE-2026-122618",
@@ -488,7 +515,7 @@
      "toExcl": "16.0.10417.20251"
     }
    ],
-   "epss": 0.00738
+   "epss": 0.00755
   },
   {
    "id": "CVE-2026-122940",
@@ -2398,7 +2425,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00282
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-128276",
@@ -2411,7 +2438,7 @@
    "title": "Heap-based buffer overflow in Servicing Stack Updates allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-128280",
@@ -2424,7 +2451,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00361
+   "epss": 0.00353
   },
   {
    "id": "CVE-2026-128282",
@@ -2437,7 +2464,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00456
+   "epss": 0.00446
   },
   {
    "id": "CVE-2026-128283",
@@ -2450,7 +2477,7 @@
    "title": "Integer overflow or wraparound in Microsoft Graphics Component allows an unauthorized attacker to execute...",
    "summary": "Integer overflow or wraparound in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-128284",
@@ -2463,7 +2490,7 @@
    "title": "Stack-based buffer overflow in Windows Resource Manager allows an authorized attacker to elevate privileges...",
    "summary": "Stack-based buffer overflow in Windows Resource Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-128287",
@@ -2476,7 +2503,7 @@
    "title": "Heap-based buffer overflow in Windows SymCrypt allows an authorized attacker to elevate privileges locally.",
    "summary": "Heap-based buffer overflow in Windows SymCrypt allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00302
+   "epss": 0.00295
   },
   {
    "id": "CVE-2026-128290",
@@ -2489,7 +2516,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.00692
+   "epss": 0.00677
   },
   {
    "id": "CVE-2026-128292",
@@ -2502,7 +2529,7 @@
    "title": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Kernel Transaction Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00207
+   "epss": 0.00202
   },
   {
    "id": "CVE-2026-129191",
@@ -2878,7 +2905,98 @@
     }
    ],
    "kevAdded": "2026-12-09",
-   "epss": 0.99064
+   "epss": 0.9999
+  },
+  {
+   "id": "CVE-2026-128303",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an...",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00444
+  },
+  {
+   "id": "CVE-2026-128304",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code...",
+   "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00819
+  },
+  {
+   "id": "CVE-2026-128307",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00341
+  },
+  {
+   "id": "CVE-2026-128311",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00341
+  },
+  {
+   "id": "CVE-2026-128314",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-128315",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.",
+   "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.",
+   "affects": [],
+   "epss": 0.0027
+  },
+  {
+   "id": "CVE-2026-145263",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00253
   },
   {
    "id": "CVE-2026-145693",
@@ -2908,7 +3026,7 @@
     }
    ],
    "kevAdded": "2026-12-07",
-   "epss": 0.03058
+   "epss": 0.23785
   },
   {
    "id": "CVE-2026-146675",
@@ -2927,7 +3045,7 @@
      "toExcl": "2026.3.21046"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00542
   },
   {
    "id": "CVE-2026-146676",
@@ -2946,7 +3064,7 @@
      "toExcl": "2026.3.21046"
     }
    ],
-   "epss": 0.00563
+   "epss": 0.00586
   },
   {
    "id": "CVE-2026-146677",
@@ -2965,7 +3083,7 @@
      "toExcl": "2026.3.21046"
     }
    ],
-   "epss": 0.0047
+   "epss": 0.0049
   },
   {
    "id": "CVE-2026-139934",
@@ -3002,7 +3120,7 @@
      "product": "copilot"
     }
    ],
-   "epss": 0.01463
+   "epss": 0.01716
   },
   {
    "id": "CVE-2026-133300",
@@ -3456,7 +3574,7 @@
     }
    ],
    "kevAdded": "2026-12-10",
-   "epss": 0.01662
+   "epss": 0.10789
   },
   {
    "id": "CVE-2026-133637",
@@ -4015,7 +4133,7 @@
      "product": "azure machine learning"
     }
    ],
-   "epss": 0.00769
+   "epss": 0.00671
   },
   {
    "id": "CVE-2026-118286",
@@ -5207,7 +5325,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00554
+   "epss": 0.00566
   },
   {
    "id": "CVE-2026-133077",
@@ -5307,7 +5425,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00668
+   "epss": 0.00683
   },
   {
    "id": "CVE-2026-133081",
@@ -5332,7 +5450,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00577
+   "epss": 0.0059
   },
   {
    "id": "CVE-2026-133082",
@@ -5382,7 +5500,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00321
+   "epss": 0.00294
   },
   {
    "id": "CVE-2026-133084",
@@ -5407,7 +5525,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.0102
+   "epss": 0.01043
   },
   {
    "id": "CVE-2026-133085",
@@ -5432,7 +5550,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00389
+   "epss": 0.00432
   },
   {
    "id": "CVE-2026-133086",
@@ -5457,7 +5575,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00559
+   "epss": 0.00572
   },
   {
    "id": "CVE-2026-133087",
@@ -5482,7 +5600,7 @@
      "toExcl": "2026.2.2"
     }
    ],
-   "epss": 0.00559
+   "epss": 0.00572
   },
   {
    "id": "CVE-2026-113425",
@@ -5615,7 +5733,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.14872
+   "epss": 0.1348
   },
   {
    "id": "CVE-2026-118899",
@@ -5861,7 +5979,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.17334
+   "epss": 0.15727
   },
   {
    "id": "CVE-2026-123007",
@@ -5988,7 +6106,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.4884
+   "epss": 0.31089
   },
   {
    "id": "CVE-2026-123633",
@@ -6121,7 +6239,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.24259
+   "epss": 0.19274
   },
   {
    "id": "CVE-2026-123634",
@@ -6266,7 +6384,7 @@
      "toExcl": "5.16.2"
     }
    ],
-   "epss": 0.18333
+   "epss": 0.1664
   },
   {
    "id": "CVE-2026-130938",
@@ -6473,7 +6591,7 @@
      "to": "27.0.1.0.3"
     }
    ],
-   "epss": 0.72539
+   "epss": 0.63296
   },
   {
    "id": "CVE-2026-129448",
@@ -6591,7 +6709,7 @@
      "toExcl": "19.5.6"
     }
    ],
-   "epss": 0.00442
+   "epss": 0.0035
   },
   {
    "id": "CVE-2026-97187",
@@ -6624,6 +6742,70 @@
     }
    ],
    "epss": 0.0031
+  },
+  {
+   "id": "CVE-2026-105739",
+   "vendor": "GitLab",
+   "product": "gitlab",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.7,
+   "kev": false,
+   "published": "2026-11-17",
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.2 before 19.3.9, 19.4 before...",
+   "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.2 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing a wiki page due to improper sanitization of user input.",
+   "affects": [
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "17.2.0",
+     "toExcl": "19.3.9"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.4.0",
+     "toExcl": "19.4.8"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.5.0",
+     "toExcl": "19.5.6"
+    }
+   ],
+   "epss": 0.00299
+  },
+  {
+   "id": "CVE-2026-108153",
+   "vendor": "GitLab",
+   "product": "gitlab",
+   "category": "DevOps & Collaboration",
+   "cvss": 8.7,
+   "kev": false,
+   "published": "2026-11-17",
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.1 before 19.3.9, 19.4 before...",
+   "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing Error Tracking pages due to improper sanitization of user input.",
+   "affects": [
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "16.1.0",
+     "toExcl": "19.3.9"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.4.0",
+     "toExcl": "19.4.8"
+    },
+    {
+     "vendor": "GitLab",
+     "product": "gitlab",
+     "from": "19.5.0",
+     "toExcl": "19.5.6"
+    }
+   ],
+   "epss": 0.00299
   },
   {
    "id": "CVE-2026-126526",
@@ -6785,7 +6967,7 @@
      "toExcl": "2.4.71"
     }
    ],
-   "epss": 0.28224
+   "epss": 0.24851
   },
   {
    "id": "CVE-2026-126867",
@@ -23032,7 +23214,7 @@
      "toExcl": "2026.3"
     }
    ],
-   "epss": 0.00361
+   "epss": 0.00338
   },
   {
    "id": "CVE-2026-123302",
@@ -23369,7 +23551,7 @@
     }
    ],
    "kevAdded": "2026-11-18",
-   "epss": 0.69493
+   "epss": 0.6795
   },
   {
    "id": "CVE-2026-109928",
@@ -24501,7 +24683,7 @@
      "version": "19.5.0"
     }
    ],
-   "epss": 0.54049
+   "epss": 0.41007
   },
   {
    "id": "CVE-2026-112212",
@@ -24532,7 +24714,7 @@
      "version": "19.5.0"
     }
    ],
-   "epss": 0.00318
+   "epss": 0.00293
   },
   {
    "id": "CVE-2026-15723",
@@ -24563,7 +24745,7 @@
      "version": "19.5.0"
     }
    ],
-   "epss": 0.00649
+   "epss": 0.00533
   },
   {
    "id": "CVE-2026-111497",
@@ -24611,7 +24793,7 @@
     }
    ],
    "kevAdded": "2026-10-27",
-   "epss": 0.99998
+   "epss": 0.99987
   },
   {
    "id": "CVE-2026-109618",
@@ -33159,7 +33341,7 @@
      "toExcl": "19.4.2"
     }
    ],
-   "epss": 0.00484
+   "epss": 0.00386
   },
   {
    "id": "CVE-2026-16301",
@@ -33191,7 +33373,7 @@
      "toExcl": "19.4.2"
     }
    ],
-   "epss": 0.00391
+   "epss": 0.00335
   },
   {
    "id": "CVE-2026-81839",
@@ -33223,7 +33405,7 @@
      "toExcl": "19.4.2"
     }
    ],
-   "epss": 0.00279
+   "epss": 0.00229
   },
   {
    "id": "CVE-2026-92883",
@@ -33319,7 +33501,7 @@
      "toExcl": "19.4.2"
     }
    ],
-   "epss": 0.76447,
+   "epss": 0.73405,
    "kevAdded": "2026-10-29"
   },
   {
@@ -38597,7 +38779,7 @@
      "toExcl": "18.10.4"
     }
    ],
-   "epss": 0.01045
+   "epss": 0.00934
   },
   {
    "id": "CVE-2026-88093",
@@ -50827,7 +51009,7 @@
     }
    ],
    "kevAdded": "2026-10-15",
-   "epss": 0.90952
+   "epss": 0.87758
   },
   {
    "id": "CVE-2026-88779",
@@ -51367,7 +51549,7 @@
    "title": "A missing authentication vulnerability in the Kernel Memory Access Driver (PSKMAD) used by WatchGuard...",
    "summary": "A missing authentication vulnerability in the Kernel Memory Access Driver (PSKMAD) used by WatchGuard endpoint security products allows a local, authenticated attacker to bypass the driver's access-control handshake and issue arbitrary privileged commands to the driver, resulting in disclosure of kernel and process memory.",
    "affects": [],
-   "epss": 0.002
+   "epss": 0.00194
   },
   {
    "id": "CVE-2026-85532",
@@ -51441,7 +51623,7 @@
    "published": "2026-09-30",
    "title": "A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could...",
    "summary": "A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user.\r\n\r\nThis vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user.",
-   "epss": 0.63987,
+   "epss": 0.60827,
    "kevAdded": "2026-09-30",
    "affects": [
     {
@@ -51572,7 +51754,7 @@
    "published": "2026-09-30",
    "title": "In JetBrains YouTrack before 2026.2.19197 project administrators could read comments from other projects via...",
    "summary": "In JetBrains YouTrack before 2026.2.19197 project administrators could read comments from other projects via notification templates",
-   "epss": 0.00244,
+   "epss": 0.00238,
    "affects": [
     {
      "vendor": "JetBrains",
@@ -51835,7 +52017,7 @@
      "version": "19.4.0"
     }
    ],
-   "epss": 0.00356
+   "epss": 0.00282
   },
   {
    "id": "CVE-2026-102495",
@@ -51999,7 +52181,7 @@
    "published": "2026-09-27",
    "title": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
    "summary": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to an unauthenticated attacker to execute arbitrary commands.",
-   "epss": 0.83116,
+   "epss": 0.81846,
    "kevAdded": "2026-09-27",
    "affects": [
     {
@@ -52833,7 +53015,7 @@
    "published": "2026-09-24",
    "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before...",
    "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to a double free issue when parsing a specially crafted regular expression in a CI/CD configuration.",
-   "epss": 0.01187,
+   "epss": 0.01002,
    "affects": [
     {
      "vendor": "GitLab",
@@ -52895,7 +53077,7 @@
    "published": "2026-09-24",
    "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before...",
    "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to an integer overflow issue when compiling a specially crafted regular expression in a CI/CD configuration.",
-   "epss": 0.00932,
+   "epss": 0.00737,
    "affects": [
     {
      "vendor": "GitLab",
@@ -53697,7 +53879,7 @@
    "published": "2026-09-22",
    "title": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious...",
    "summary": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.\n\nImpact:\nThis vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure.\n\n \n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "epss": 0.34676,
+   "epss": 0.32917,
    "kevAdded": "2026-09-22",
    "affects": [
     {
@@ -54597,7 +54779,7 @@
    "published": "2026-09-16",
    "title": "GitLab has remediated an issue in GitLab EE affecting all versions from 19.0 before 19.1.8, 19.2 before...",
    "summary": "GitLab has remediated an issue in GitLab EE affecting all versions from 19.0 before 19.1.8, 19.2 before 19.2.6, and 19.3 before 19.3.2 that, under certain conditions could have allowed an authenticated user with developer permissions to execute a policy test pipeline on projects within their group and access protected CI/CD variables restricted to higher-privileged roles, due to insufficient scope validation.",
-   "epss": 0.00305,
+   "epss": 0.00259,
    "affects": [
     {
      "vendor": "GitLab",
@@ -61136,7 +61318,7 @@
    "published": "2026-09-14",
    "title": "A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an...",
    "summary": "A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system.",
-   "epss": 0.4016,
+   "epss": 0.38589,
    "kevAdded": "2026-09-14",
    "affects": [
     {
@@ -61200,7 +61382,7 @@
    "published": "2026-09-12",
    "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 18.11.12, 19.0 before...",
    "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 18.11.12, 19.0 before 19.0.9, 19.1 before 19.1.8, 19.2 before 19.2.6, and 19.3 before 19.3.2 that, under certain conditions, an unauthenticated user could have read arbitrary files from the GitLab server due to improper path confinement and missing authentication enforcement in the repository commits API.",
-   "epss": 0.97355,
+   "epss": 0.95495,
    "kevAdded": "2026-09-11",
    "affects": [
     {
@@ -62668,7 +62850,7 @@
    "published": "2026-09-08",
    "title": "Improper authorization in XBox Gaming Services allows an authorized attacker to elevate privileges locally.",
    "summary": "Improper authorization in XBox Gaming Services allows an authorized attacker to elevate privileges locally.",
-   "epss": 0.00352,
+   "epss": 0.0034,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -70096,7 +70278,7 @@
    "published": "2026-09-08",
    "title": "Incomplete list of disallowed inputs in Visual Studio Code allows an unauthorized attacker to bypass a...",
    "summary": "Incomplete list of disallowed inputs in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.",
-   "epss": 0.00413,
+   "epss": 0.00394,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -73630,7 +73812,7 @@
    "published": "2026-09-08",
    "title": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a...",
    "summary": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.",
-   "epss": 0.00739,
+   "epss": 0.00672,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -75911,7 +76093,7 @@
    "published": "2026-09-04",
    "title": "IBM Langflow OSS 1.0.0 through 1.11.2 could allow a remote authenticated attacker to execute arbitrary code...",
    "summary": "IBM Langflow OSS 1.0.0 through 1.11.2 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass in the flow build process.",
-   "epss": 0.00501,
+   "epss": 0.00462,
    "affects": []
   },
   {

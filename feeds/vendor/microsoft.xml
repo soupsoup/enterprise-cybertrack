@@ -6,12 +6,20 @@
 <description>High and critical Microsoft vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/microsoft.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-105519 Microsoft windows: Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-105519</link>
+<guid isPermaLink="false">CVE-2026-105519</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 9.5%</description>
+</item>
+<item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-148077</link>
 <guid isPermaLink="false">CVE-2026-148077</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-148093 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -30,6 +38,14 @@
 <description>Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.7%</description>
 </item>
 <item>
+<title>CVE-2026-147965 Microsoft windows: Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-147965</link>
+<guid isPermaLink="false">CVE-2026-147965</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+</item>
+<item>
 <title>CVE-2026-122599 Microsoft 365 apps: Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-122599</link>
 <guid isPermaLink="false">CVE-2026-122599</guid>
@@ -43,7 +59,7 @@
 <guid isPermaLink="false">CVE-2026-122613</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 1.0%</description>
+<description>Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 1.1%</description>
 </item>
 <item>
 <title>CVE-2026-122618 Microsoft 365 apps: Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over...</title>
@@ -51,7 +67,7 @@
 <guid isPermaLink="false">CVE-2026-122618</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 0.7%</description>
+<description>Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. | CVSS 8.8 | EPSS 0.8%</description>
 </item>
 <item>
 <title>CVE-2026-122940 Microsoft 365 apps: Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a...</title>
@@ -555,7 +571,7 @@
 <guid isPermaLink="false">CVE-2026-128282</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. | CVSS 7.7 | EPSS 0.5%</description>
+<description>Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. | CVSS 7.7 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-128283 Microsoft windows: Integer overflow or wraparound in Microsoft Graphics Component allows an unauthorized attacker to execute...</title>
@@ -691,7 +707,63 @@
 <guid isPermaLink="false">CVE-2026-142748</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 99.1%</description>
+<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 100.0%</description>
+</item>
+<item>
+<title>CVE-2026-128303 Microsoft windows: Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128303</link>
+<guid isPermaLink="false">CVE-2026-128303</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-128304 Microsoft windows: Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128304</link>
+<guid isPermaLink="false">CVE-2026-128304</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | EPSS 0.8%</description>
+</item>
+<item>
+<title>CVE-2026-128307 Microsoft windows: Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128307</link>
+<guid isPermaLink="false">CVE-2026-128307</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-128311 Microsoft windows: Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128311</link>
+<guid isPermaLink="false">CVE-2026-128311</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-128314 Microsoft windows: Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128314</link>
+<guid isPermaLink="false">CVE-2026-128314</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-128315 Microsoft windows: Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128315</link>
+<guid isPermaLink="false">CVE-2026-128315</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally. | CVSS 7 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-145263 Microsoft windows: Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145263</link>
+<guid isPermaLink="false">CVE-2026-145263</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
@@ -699,7 +771,7 @@
 <guid isPermaLink="false">CVE-2026-145693</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 3.1%</description>
+<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 23.8%</description>
 </item>
 <item>
 <title>CVE-2026-139934 Microsoft azure api management: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a...</title>
@@ -715,7 +787,7 @@
 <guid isPermaLink="false">CVE-2026-118743</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.5%</description>
+<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.7%</description>
 </item>
 <item>
 <title>CVE-2026-133300 Microsoft azure center for sap solutions: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code...</title>
@@ -732,78 +804,6 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-123721 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123721</link>
-<guid isPermaLink="false">CVE-2026-123721</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive resources. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.6 | EPSS 0.7%</description>
-</item>
-<item>
-<title>CVE-2026-123722 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123722</link>
-<guid isPermaLink="false">CVE-2026-123722</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-123723 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123723</link>
-<guid isPermaLink="false">CVE-2026-123723</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-123986 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123986</link>
-<guid isPermaLink="false">CVE-2026-123986</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-123987 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123987</link>
-<guid isPermaLink="false">CVE-2026-123987</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-125675 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-125675</link>
-<guid isPermaLink="false">CVE-2026-125675</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-125676 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-125676</link>
-<guid isPermaLink="false">CVE-2026-125676</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-125716 Microsoft windows: Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-125716</link>
-<guid isPermaLink="false">CVE-2026-125716</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed. | CVSS 9.3 | EPSS 0.7%</description>
-</item>
-<item>
-<title>CVE-2026-125717 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-125717</link>
-<guid isPermaLink="false">CVE-2026-125717</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command (&apos;SQL Injection&apos;) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive data or functionality. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.6 | EPSS 0.6%</description>
 </item>
 </channel>
 </rss>

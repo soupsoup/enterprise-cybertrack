@@ -22,12 +22,28 @@
 <description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces. | CVSS 7.6 | EPSS 0.3%</description>
 </item>
 <item>
+<title>CVE-2026-105739 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.2 before 19.3.9, 19.4 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-105739</link>
+<guid isPermaLink="false">CVE-2026-105739</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.2 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing a wiki page due to improper sanitization of user input. | CVSS 8.7 | EPSS 0.3%</description>
+</item>
+<item>
+<title>CVE-2026-108153 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.1 before 19.3.9, 19.4 before...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-108153</link>
+<guid isPermaLink="false">CVE-2026-108153</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+<category>DevOps &amp; Collaboration</category>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing Error Tracking pages due to improper sanitization of user input. | CVSS 8.7 | EPSS 0.3%</description>
+</item>
+<item>
 <title>CVE-2026-110264 GitLab gitlab: An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-110264</link>
 <guid isPermaLink="false">CVE-2026-110264</guid>
 <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server due to integer overflow when compiling a specially crafted regular expression. | CVSS 10 | EPSS 54.0%</description>
+<description>An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server due to integer overflow when compiling a specially crafted regular expression. | CVSS 10 | EPSS 41.0%</description>
 </item>
 <item>
 <title>CVE-2026-112212 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.3 before 19.3.6, 19.4 before...</title>
@@ -43,7 +59,7 @@
 <guid isPermaLink="false">CVE-2026-15723</guid>
 <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.1 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, when OmniAuth SAML and LDAP auto-linking were both enabled, an authenticated user could have taken over an existing LDAP-backed account without any interaction from the targeted user, due to improper input sanitization in the LDAP email lookup path used during OmniAuth identity linking. | CVSS 8.2 | EPSS 0.6%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.1 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, when OmniAuth SAML and LDAP auto-linking were both enabled, an authenticated user could have taken over an existing LDAP-backed account without any interaction from the targeted user, due to improper input sanitization in the LDAP email lookup path used during OmniAuth identity linking. | CVSS 8.2 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-14814 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions before 19.2.8, 19.3 before 19.3.5, and...</title>
@@ -51,7 +67,7 @@
 <guid isPermaLink="false">CVE-2026-14814</guid>
 <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed a user to poison cached responses for raw repository files, causing targeted users&apos; CI/CD pipelines to execute specially crafted content and potentially exposing protected environment variables, due to improper validation of repository references. | CVSS 8.2 | EPSS 0.5%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed a user to poison cached responses for raw repository files, causing targeted users&apos; CI/CD pipelines to execute specially crafted content and potentially exposing protected environment variables, due to improper validation of repository references. | CVSS 8.2 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-16301 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 19.2.8, 19.3 before...</title>
@@ -59,7 +75,7 @@
 <guid isPermaLink="false">CVE-2026-16301</guid>
 <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an authenticated user with Developer role to execute CI/CD pipelines on protected branches without authorization due to improper authorization checks in the downstream pipeline creation service. | CVSS 8.5 | EPSS 0.4%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an authenticated user with Developer role to execute CI/CD pipelines on protected branches without authorization due to improper authorization checks in the downstream pipeline creation service. | CVSS 8.5 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-81839 GitLab gitlab: GitLab has remediated an issue in GitLab EE affecting all versions from 18.1 before 19.2.8, 19.3 before...</title>
@@ -67,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-81839</guid>
 <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab EE affecting all versions from 18.1 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an authenticated user to execute arbitrary CI/CD pipelines in a transferred project with the new group&apos;s privileges due to improper cleanup of scheduled pipeline execution policy records. | CVSS 7.7 | EPSS 0.3%</description>
+<description>GitLab has remediated an issue in GitLab EE affecting all versions from 18.1 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an authenticated user to execute arbitrary CI/CD pipelines in a transferred project with the new group&apos;s privileges due to improper cleanup of scheduled pipeline execution policy records. | CVSS 7.7 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-92883 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.1 before 19.2.8, 19.3 before...</title>
@@ -91,7 +107,7 @@
 <guid isPermaLink="false">CVE-2026-97229</guid>
 <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation. | CVSS 10 | Known exploited (CISA KEV, added 2026-10-29) | EPSS 76.4%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.8, 19.3 before 19.3.5, and 19.4 before 19.4.2 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation. | CVSS 10 | Known exploited (CISA KEV, added 2026-10-29) | EPSS 73.4%</description>
 </item>
 <item>
 <title>CVE-2026-84739 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 13.11 before 19.2.7, 19.3 before...</title>
@@ -99,7 +115,7 @@
 <guid isPermaLink="false">CVE-2026-84739</guid>
 <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 13.11 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the context of another user&apos;s browser session due to improper sanitization of path components in the merge request diff viewer. | CVSS 8.7 | EPSS 0.4%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 13.11 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the context of another user&apos;s browser session due to improper sanitization of path components in the merge request diff viewer. | CVSS 8.7 | EPSS 0.3%</description>
 </item>
 <item>
 <title>CVE-2026-89078 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before...</title>
@@ -107,7 +123,7 @@
 <guid isPermaLink="false">CVE-2026-89078</guid>
 <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to a double free issue when parsing a specially crafted regular expression in a CI/CD configuration. | CVSS 9.9 | EPSS 1.2%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to a double free issue when parsing a specially crafted regular expression in a CI/CD configuration. | CVSS 9.9 | EPSS 1.0%</description>
 </item>
 <item>
 <title>CVE-2026-92470 GitLab gitlab: GitLab has remediated an issue in GitLab EE affecting all versions from 18.7 before 19.2.7, 19.3 before...</title>
@@ -123,7 +139,7 @@
 <guid isPermaLink="false">CVE-2026-93577</guid>
 <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to an integer overflow issue when compiling a specially crafted regular expression in a CI/CD configuration. | CVSS 9.9 | EPSS 0.9%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.2.7, 19.3 before 19.3.3, and 19.4 before 19.4.1 that under certain conditions could have allowed an authenticated user to execute arbitrary code on the GitLab server due to an integer overflow issue when compiling a specially crafted regular expression in a CI/CD configuration. | CVSS 9.9 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2025-14871 GitLab gitlab: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4.6 before 19.1.8, 19.2 before...</title>
@@ -179,7 +195,7 @@
 <guid isPermaLink="false">CVE-2026-85706</guid>
 <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 18.11.12, 19.0 before 19.0.9, 19.1 before 19.1.8, 19.2 before 19.2.6, and 19.3 before 19.3.2 that, under certain conditions, an unauthenticated user could have read arbitrary files from the GitLab server due to improper path confinement and missing authentication enforcement in the repository commits API. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-11) | EPSS 97.4%</description>
+<description>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7 before 18.11.12, 19.0 before 19.0.9, 19.1 before 19.1.8, 19.2 before 19.2.6, and 19.3 before 19.3.2 that, under certain conditions, an unauthenticated user could have read arbitrary files from the GitLab server due to improper path confinement and missing authentication enforcement in the repository commits API. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-11) | EPSS 95.5%</description>
 </item>
 <item>
 <title>CVE-2026-87719 GitLab gitlab: GitLab has remediated an issue in GitLab EE affecting all versions from 18.3 before 18.11.12, 19.0 before...</title>

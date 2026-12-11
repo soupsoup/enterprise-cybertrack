@@ -19,7 +19,7 @@ An unauthenticated remote attacker can make the Traffic Management Microkernel (
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 4.4%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 12.5%</description>
 </item>
 <item>
 <title>CVE-2026-113425 F5 dos: When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a...</title>
@@ -34,7 +34,7 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 14.9%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 13.5%</description>
 </item>
 <item>
 <title>CVE-2026-118899 F5 dos: When using the listen directive with the ssl parameter in the http block with TLSv1.3 enabled, an attacker...</title>
@@ -65,7 +65,7 @@ This vulnerability may allow remote attackers to cause a denial-of-service (DoS)
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 17.3%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 15.7%</description>
 </item>
 <item>
 <title>CVE-2026-123007 F5 dos: This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2.</title>
@@ -79,7 +79,7 @@ Impact: An attacker could leverage this vulnerability to crash the NGINX worker 
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 48.8%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 31.1%</description>
 </item>
 <item>
 <title>CVE-2026-123633 F5 dos: When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client...</title>
@@ -100,7 +100,7 @@ This vulnerability may allow remote attackers to cause a denial-of-service (DoS)
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 24.3%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 19.3%</description>
 </item>
 <item>
 <title>CVE-2026-123634 F5 dos: This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name...</title>
@@ -115,7 +115,7 @@ An attacker could leverage this vulnerability to crash the NGINX worker process,
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 18.3%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 8.1 | EPSS 16.6%</description>
 </item>
 <item>
 <title>CVE-2026-94127 F5 big-ip access policy manager: When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious...</title>
@@ -131,7 +131,7 @@ This vulnerability allows an unauthenticated attacker to perform remote code exe
  
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-22) | EPSS 34.7%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-09-22) | EPSS 32.9%</description>
 </item>
 </channel>
 </rss>

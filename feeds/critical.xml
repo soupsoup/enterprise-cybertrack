@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-148077</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-148093 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -35,7 +35,7 @@ An unauthenticated remote attacker can make the Traffic Management Microkernel (
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 4.4%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 12.5%</description>
 </item>
 <item>
 <title>CVE-2026-147577 Fortinet fortianalyzer: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8,...</title>
@@ -43,7 +43,15 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-147577</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 1.0%</description>
+<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 4.0%</description>
+</item>
+<item>
+<title>CVE-2026-147965 Microsoft windows: Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-147965</link>
+<guid isPermaLink="false">CVE-2026-147965</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-120172 SAP hana: SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in...</title>
@@ -67,7 +75,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-142748</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 99.1%</description>
+<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 100.0%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
@@ -75,7 +83,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-145693</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 3.1%</description>
+<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 23.8%</description>
 </item>
 <item>
 <title>CVE-2026-139934 Microsoft azure api management: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a...</title>
@@ -91,7 +99,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-118743</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.5%</description>
+<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.7%</description>
 </item>
 <item>
 <title>CVE-2026-133300 Microsoft azure center for sap solutions: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code...</title>
@@ -107,7 +115,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-136858</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 1.7%</description>
+<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 10.8%</description>
 </item>
 <item>
 <title>CVE-2026-133642 Apache struts: Interpretation conflict vulnerability in Apache Struts.</title>
@@ -279,7 +287,7 @@ Users are recommended to upgrade to version 6.10.0, which fixes the issue. | CVS
 <guid isPermaLink="false">CVE-2026-118285</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 0.8%</description>
+<description>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-118286 Microsoft azure site recovery: Improper access control in Azure Site Recovery allows an unauthorized attacker to elevate privileges over a...</title>
@@ -763,7 +771,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 
 
 
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 69.5%</description>
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 68.0%</description>
 </item>
 <item>
 <title>CVE-2026-82907 Apache ofbiz: Authentication Bypass by Capture-replay in ExternalLoginKeysManager in Apache OFBiz 24.09 before 24.09.08 on...</title>
@@ -843,14 +851,6 @@ Users are recommended to upgrade to version 24.09.08, which fixes this issue. | 
 <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Use after free in Views in Google Chrome on on Windows prior to 156.0.8078.73 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
-</item>
-<item>
-<title>CVE-2026-110264 GitLab gitlab: An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-110264</link>
-<guid isPermaLink="false">CVE-2026-110264</guid>
-<pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-<category>DevOps &amp; Collaboration</category>
-<description>An issue has been discovered in GitLab CE/EE affecting all versions from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, under certain conditions, could have allowed an unauthenticated user to execute arbitrary code on the GitLab server due to integer overflow when compiling a specially crafted regular expression. | CVSS 10 | EPSS 54.0%</description>
 </item>
 </channel>
 </rss>
