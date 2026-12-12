@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-105519</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 9.5%</description>
+<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 55.5%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -763,7 +763,7 @@
 <guid isPermaLink="false">CVE-2026-145263</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.3%</description>
+<description>Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.2%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
@@ -787,7 +787,7 @@
 <guid isPermaLink="false">CVE-2026-118743</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.7%</description>
+<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.5%</description>
 </item>
 <item>
 <title>CVE-2026-133300 Microsoft azure center for sap solutions: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code...</title>

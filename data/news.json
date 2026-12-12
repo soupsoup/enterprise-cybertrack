@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T22:02:08.059Z",
+ "generated": "2026-12-12T20:49:09.540Z",
  "status": [
   {
    "company": "checkpoint",
    "label": "Research",
    "url": "https://research.checkpoint.com/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 15
   },
   {
@@ -14,7 +14,7 @@
    "label": "Blog",
    "url": "https://www.crowdstrike.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -22,7 +22,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -30,7 +30,7 @@
    "label": "Blog",
    "url": "https://www.darktrace.com/blog/rss.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 100
   },
   {
@@ -38,7 +38,7 @@
    "label": "WeLiveSecurity",
    "url": "https://www.welivesecurity.com/en/rss/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 100
   },
   {
@@ -46,7 +46,7 @@
    "label": "Outbreak alerts",
    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 20
   },
   {
@@ -54,7 +54,7 @@
    "label": "Security advisories",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 50
   },
   {
@@ -62,7 +62,7 @@
    "label": "Threat signals",
    "url": "https://filestore.fortinet.com/fortiguard/rss/threatsignal.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -70,7 +70,7 @@
    "label": "Threat intelligence blog",
    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 20
   },
   {
@@ -78,15 +78,15 @@
    "label": "Security advisories",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
-   "count": 5950
+   "checked": "2026-12-12T20:49:09.540Z",
+   "count": 5944
   },
   {
    "company": "microsoft",
    "label": "Security blog",
    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -94,7 +94,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -102,7 +102,7 @@
    "label": "Security advisories",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 25
   },
   {
@@ -110,7 +110,7 @@
    "label": "Unit 42 research",
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 15
   },
   {
@@ -118,7 +118,7 @@
    "label": "Blog",
    "url": "https://www.proofpoint.com/us/rss.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -126,7 +126,7 @@
    "label": "Blog",
    "url": "https://blog.qualys.com/feed",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -134,7 +134,7 @@
    "label": "Blog",
    "url": "https://www.rapid7.com/blog/rss/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 20
   },
   {
@@ -142,7 +142,7 @@
    "label": "Blog",
    "url": "https://www.sentinelone.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -150,7 +150,7 @@
    "label": "SentinelLabs research",
    "url": "https://www.sentinelone.com/labs/feed/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -158,7 +158,7 @@
    "label": "Blog",
    "url": "https://www.sophos.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 9
   },
   {
@@ -166,7 +166,7 @@
    "label": "Security advisories",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 50
   },
   {
@@ -174,7 +174,7 @@
    "label": "Threat research",
    "url": "https://blog.talosintelligence.com/rss/",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 15
   },
   {
@@ -182,7 +182,7 @@
    "label": "Blog",
    "url": "https://www.tenable.com/blog/feed",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 10
   },
   {
@@ -190,7 +190,7 @@
    "label": "Cyberthreat news",
    "url": "https://newsroom.trendmicro.com/cyberthreat?pagetemplate=rss",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 25
   },
   {
@@ -198,7 +198,7 @@
    "label": "News releases",
    "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 25
   },
   {
@@ -206,7 +206,7 @@
    "label": "Research",
    "url": "https://feeds.feedburner.com/TrendMicroResearch",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 100
   },
   {
@@ -214,7 +214,7 @@
    "label": "Security blog",
    "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "ok": false,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "page": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "note": "This site shows no publication dates. Dates are estimated from its sitemap and may be later than the real date.",
    "error": "no articles under https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/"
@@ -224,7 +224,7 @@
    "label": "Blog",
    "url": "https://www.wiz.io/feed/rss.xml",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 749
   },
   {
@@ -232,11 +232,27 @@
    "label": "ThreatLabz research",
    "url": "https://www.zscaler.com/blogs/feeds/security-research",
    "ok": true,
-   "checked": "2026-12-11T22:02:08.059Z",
+   "checked": "2026-12-12T20:49:09.540Z",
    "count": 50
   }
  ],
  "items": [
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "date": "2026-12-12T16:00:00.000Z",
+   "summary": "Updated FAQ information. This is an informational change only."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security blog",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "date": "2026-12-12T03:20:24.000Z",
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI..."
+  },
   {
    "company": "fortinet",
    "feed": "Threat signals",
@@ -244,6 +260,30 @@
    "link": "https://fortiguard.fortinet.com/threat-signal-report/6713",
    "date": "2026-12-12T01:59:12.000Z",
    "summary": "What is the Vulnerability? CVE-2026-105519 is a Microsoft Internet Information Services (IIS) remote code execution vulnerability caused by improper resolution of path equivalence (CWE-41). An unauthenticated remote attacker can bypass application access restrictions, and..."
+  },
+  {
+   "company": "paloalto",
+   "feed": "Security advisories",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "date": "2026-12-11T23:45:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "paloalto",
+   "feed": "Security advisories",
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "date": "2026-12-11T23:45:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security blog",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "date": "2026-12-11T21:40:18.000Z",
+   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation,..."
   },
   {
    "company": "paloalto",
@@ -260,22 +300,6 @@
    "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/",
    "date": "2026-12-11T18:21:50.000Z",
    "summary": "EU backs sanctions and police disrupt Chaos and LeakBase, Labour Party takes member systems offline, and attackers exploit NemesIIS flaw on IIS servers."
-  },
-  {
-   "company": "paloalto",
-   "feed": "Security advisories",
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "date": "2026-12-11T17:30:00.000Z",
-   "summary": ""
-  },
-  {
-   "company": "paloalto",
-   "feed": "Security advisories",
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "date": "2026-12-11T17:30:00.000Z",
-   "summary": ""
   },
   {
    "company": "microsoft",
@@ -300,14 +324,6 @@
    "link": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
    "date": "2026-12-11T16:13:38.000Z",
    "summary": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-   "date": "2026-12-11T16:00:00.000Z",
-   "summary": "In the Security Updates table, added Microsoft Visual Studio 2017 version 15.9, Microsoft Visual Studio 2019 version 16.11, Microsoft Visual Studio 2022 version 17.14, and Microsoft Visual Studio 2026 versions 18.11 and 18.13 because these products are also affected by this..."
   },
   {
    "company": "microsoft",
@@ -412,6 +428,54 @@
    "link": "https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it",
    "date": "2026-12-11T00:00:00.000Z",
    "summary": "ARTEX highlights the emerging risks of agentic AI-powered cyberattacks. Learn how Sophos MDR hunts, detects, and responds to these threats, and five practical steps to strengthen your defences."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS (CVE-2026-142748) – Sophos MDR Guidance",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "NemesIIS - Check your servers with Sophos AI Threat Hunter",
+   "link": "https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don't need to wait for an analyst."
   },
   {
    "company": "talos",
@@ -846,14 +910,6 @@
    "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 ."
   },
   {
-   "company": "talos",
-   "feed": "Security advisories",
-   "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
-   "date": "2026-12-09T16:00:00.000Z",
-   "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is..."
-  },
-  {
    "company": "microsoft",
    "feed": "Security advisories",
    "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
@@ -876,6 +932,14 @@
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
    "date": "2026-12-09T16:00:00.000Z",
    "summary": "Added FAQ information. This is an informational change only."
+  },
+  {
+   "company": "talos",
+   "feed": "Security advisories",
+   "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+   "date": "2026-12-09T16:00:00.000Z",
+   "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is..."
   },
   {
    "company": "wiz",
@@ -2334,14 +2398,6 @@
    "summary": ""
   },
   {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
-   "link": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell",
-   "date": "2026-11-23T00:00:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "fortinet",
    "feed": "Threat signals",
    "title": "Armory Castle Attack",
@@ -2460,30 +2516,6 @@
    "link": "https://fortiguard.fortinet.com/threat-signal-report/6668",
    "date": "2026-11-20T00:34:15.000Z",
    "summary": "What is the Vulnerability? CVE-2026-114938, known as Java4Shell, is a critical heap-based buffer overflow vulnerability in the Base64 implementation of the Java standard library. The vulnerability affects Java runtimes on systems using x86-64 processors that support AVX-512..."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "No Straight Lines: The value of a different career journey",
-   "link": "https://www.sophos.com/en-us/blog/no-straight-lines-rebecca-taylor",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "There’s no single path to a successful career. Career changes, breaks and experience in different industries can build valuable qualities such as resilience, curiosity and perspective. By creating supportive communities, offering encouragement and recognising transferable..."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Empowering Employees to Make a Difference: The Digital Café",
-   "link": "https://www.sophos.com/en-us/blog/digital-cafe",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "The Digital Café helps people in the Nauheim community build confidence with technology, stay independent and remain connected with friends and family. Supported by Sophos’ 40 hours of paid volunteering leave, the initiative has grown into a team of volunteers making a..."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Introducing the new Sophos NDR",
-   "link": "https://www.sophos.com/en-us/blog/introducing-sophos-ndr",
-   "date": "2026-11-20T00:00:00.000Z",
-   "summary": "Sophos NDR brings behavioral detection and active prevention together to identify known and unknown threats across the AI-era network."
   },
   {
    "company": "wiz",
@@ -2620,14 +2652,6 @@
    "link": "https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx",
    "date": "2026-11-19T00:18:05.000Z",
    "summary": "Frequently asked questions about five critical NGINX remote code execution vulnerabilities and five additional flaws fixed in F5’s November 18 out-of-band release. Change log Update November 19: Added the Censys exposure data, test and lab reproductions and refined..."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Physical Penetration Testing: When Physical Access Became Network Access",
-   "link": "https://www.sophos.com/en-us/blog/physical-penetration-testing-when-physical-access-became-network-access",
-   "date": "2026-11-19T00:00:00.000Z",
-   "summary": "A Sophos physical penetration test shows how public information, badge weaknesses, workplace trust, and internal control gaps can combine into a path from the front door to the network."
   },
   {
    "company": "qualys",
@@ -2788,14 +2812,6 @@
    "link": "https://blog.talosintelligence.com/java4shell/",
    "date": "2026-11-18T01:53:03.000Z",
    "summary": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE)."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Every Detail Matters: From DFIR Intake to Investigative Context",
-   "link": "https://www.sophos.com/en-us/blog/every-detail-matters-from-dfir-intake-to-investigative-context",
-   "date": "2026-11-18T00:00:00.000Z",
-   "summary": "The first conversation with a DFIR first responder team may feel like an initial scoping exercise. In reality, the details captured during those first minutes can become valuable context for the investigation that follows."
   },
   {
    "company": "trendai",
@@ -4062,14 +4078,6 @@
    "summary": "Following attacks on refrigeration systems in France, Darktrace researchers found exposed industrial control systems, PLCs, and OT devices online. Learn the risks of weak credentials and public-facing management interfaces."
   },
   {
-   "company": "microsoft",
-   "feed": "Security blog",
-   "title": "Inside a malicious Claude Code-branded extension and its persistent SSH backdoor",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/",
-   "date": "2026-10-31T01:02:57.000Z",
-   "summary": "Microsoft analyzes a malicious Claude Code–branded extension, its persistent SSH backdoor, and guidance to detect and remediate it. The post Inside a malicious Claude Code-branded extension and its persistent SSH backdoor appeared first on Microsoft Security Blog ."
-  },
-  {
    "company": "talos",
    "feed": "Security advisories",
    "title": "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
@@ -4084,14 +4092,6 @@
    "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-44-8",
    "date": "2026-10-30T17:29:33.000Z",
    "summary": "PHP2SHELL’s complexity stalls mass exploitation, attackers chain it with Fragnesia to root firewalls, and a silent Brotli fix leaves Node2Shell exposed."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security blog",
-   "title": "From help desk impersonation to AD CS abuse: Investigating ESC1 and ESC8 intrusion paths",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/10/30/help-desk-impersonation-ad-cs-abuse-investigating-esc1-esc8-intrusion-paths/",
-   "date": "2026-10-30T16:11:44.000Z",
-   "summary": "Teams support impersonation led to remote access, malicious runtime execution, and Certificate Services abuse through authentication relay and Kerberos. The post From help desk impersonation to AD CS abuse: Investigating ESC1 and ESC8 intrusion paths appeared first on Microsoft..."
   },
   {
    "company": "eset",

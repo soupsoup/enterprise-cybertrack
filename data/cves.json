@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:02:07.998Z",
+ "generated": "2026-12-12T20:49:09.452Z",
  "cves": [
   {
    "id": "CVE-2026-105519",
@@ -13,7 +13,7 @@
    "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
    "affects": [],
    "kevAdded": "2026-12-10",
-   "epss": 0.09476
+   "epss": 0.55467
   },
   {
    "id": "CVE-2026-148077",
@@ -280,7 +280,7 @@
    "title": "Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...",
    "summary": "Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
    "affects": [],
-   "epss": 0.00401
+   "epss": 0.00441
   },
   {
    "id": "CVE-2026-109792",
@@ -2918,7 +2918,7 @@
    "title": "Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an...",
    "summary": "Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00444
+   "epss": 0.00434
   },
   {
    "id": "CVE-2026-128304",
@@ -2931,7 +2931,7 @@
    "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code...",
    "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00819
+   "epss": 0.00801
   },
   {
    "id": "CVE-2026-128307",
@@ -2944,7 +2944,7 @@
    "title": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate...",
    "summary": "Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-128311",
@@ -2957,7 +2957,7 @@
    "title": "Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.",
    "summary": "Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-128314",
@@ -2970,7 +2970,7 @@
    "title": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-128315",
@@ -2983,7 +2983,7 @@
    "title": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.",
    "summary": "Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-145263",
@@ -2996,7 +2996,7 @@
    "title": "Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00253
+   "epss": 0.00247
   },
   {
    "id": "CVE-2026-145693",
@@ -3120,7 +3120,7 @@
      "product": "copilot"
     }
    ],
-   "epss": 0.01716
+   "epss": 0.01463
   },
   {
    "id": "CVE-2026-133300",
@@ -4375,7 +4375,7 @@
     }
    ],
    "kevAdded": "2026-11-20",
-   "epss": 0.0493
+   "epss": 0.13788
   },
   {
    "id": "CVE-2026-132891",

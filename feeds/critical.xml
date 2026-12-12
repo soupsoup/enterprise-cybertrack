@@ -99,7 +99,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-118743</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.7%</description>
+<description>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.5%</description>
 </item>
 <item>
 <title>CVE-2026-133300 Microsoft azure center for sap solutions: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code...</title>
@@ -353,7 +353,7 @@ Users are recommended to upgrade to version 6.10.0, which fixes the issue. | CVS
 <category>Application Platforms</category>
 <description>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
 Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).
-Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116). | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 4.9%</description>
+Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116). | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 13.8%</description>
 </item>
 <item>
 <title>CVE-2026-132891 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull...</title>
