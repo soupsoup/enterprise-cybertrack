@@ -67,7 +67,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-147929</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.7%</description>
+<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.8%</description>
 </item>
 <item>
 <title>CVE-2026-147938 Microsoft windows: Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to...</title>
@@ -75,7 +75,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-147938</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-120172 SAP hana: SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in...</title>
@@ -102,6 +102,14 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 100.0%</description>
 </item>
 <item>
+<title>CVE-2026-130196 Microsoft sharepoint server: Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-130196</link>
+<guid isPermaLink="false">CVE-2026-130196</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Email &amp; Collaboration</category>
+<description>Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 10.8%</description>
+</item>
+<item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145693</link>
 <guid isPermaLink="false">CVE-2026-145693</guid>
@@ -115,7 +123,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-139934</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 9.7%</description>
+<description>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-04) | EPSS 11.7%</description>
 </item>
 <item>
 <title>CVE-2026-118743 Microsoft copilot: Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a...</title>
@@ -139,7 +147,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-136858</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
 <category>DevOps &amp; Collaboration</category>
-<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 10.8%</description>
+<description>In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents | CVSS 9.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 68.5%</description>
 </item>
 <item>
 <title>CVE-2026-133642 Apache struts: Interpretation conflict vulnerability in Apache Struts.</title>
@@ -176,6 +184,25 @@ Users are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.
 This issue affects Apache Struts: 6.9.0.
 
 Users are recommended to upgrade to version 6.10.0, which fixes the issue. | CVSS 9.8 | EPSS 1.1%</description>
+</item>
+<item>
+<title>CVE-2026-123903 VMware cloud foundation: VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123903</link>
+<guid isPermaLink="false">CVE-2026-123903</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-15) | EPSS 20.7%</description>
 </item>
 <item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
@@ -795,7 +822,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 
 
 
-As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 68.0%</description>
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-18) | EPSS 71.9%</description>
 </item>
 <item>
 <title>CVE-2026-82907 Apache ofbiz: Authentication Bypass by Capture-replay in ExternalLoginKeysManager in Apache OFBiz 24.09 before 24.09.08 on...</title>
@@ -835,22 +862,6 @@ Users are recommended to upgrade to version 24.09.08, which fixes this issue. | 
 <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Out of bounds write in ANGLE in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
-</item>
-<item>
-<title>CVE-2026-121034 Microsoft windows: Use after free in Views in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121034</link>
-<guid isPermaLink="false">CVE-2026-121034</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Use after free in Views in Google Chrome on on Windows prior to 157.0.8103.38 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
-</item>
-<item>
-<title>CVE-2026-116606 Barracuda email security gateway 300 firmware: An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-116606</link>
-<guid isPermaLink="false">CVE-2026-116606</guid>
-<pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-<category>Email &amp; Collaboration</category>
-<description>An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-10) | EPSS 77.1%</description>
 </item>
 </channel>
 </rss>

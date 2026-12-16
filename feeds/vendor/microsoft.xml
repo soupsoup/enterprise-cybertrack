@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-105519</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 55.5%</description>
+<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 87.9%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -59,7 +59,7 @@
 <guid isPermaLink="false">CVE-2026-147906</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium) | CVSS 8.3 | EPSS 0.3%</description>
+<description>Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium) | CVSS 8.3 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-147927 Microsoft windows: Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote...</title>
@@ -67,7 +67,7 @@
 <guid isPermaLink="false">CVE-2026-147927</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 8.3 | EPSS 0.3%</description>
+<description>Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 8.3 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-147929 Microsoft windows: Improper neutralization of special elements in output used by a downstream component in Printing in Google...</title>
@@ -75,7 +75,7 @@
 <guid isPermaLink="false">CVE-2026-147929</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.7%</description>
+<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.8%</description>
 </item>
 <item>
 <title>CVE-2026-147938 Microsoft windows: Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to...</title>
@@ -83,7 +83,7 @@
 <guid isPermaLink="false">CVE-2026-147938</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-122599 Microsoft 365 apps: Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.</title>
