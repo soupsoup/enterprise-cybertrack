@@ -6,12 +6,12 @@
 <description>High and critical F5 vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/f5.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>CVE-2026-145717 F5 big-ip access policy manager: When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed...</title>
+<title>CVE-2026-145717 F5 big-ip access policy manager: When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145717</link>
 <guid isPermaLink="false">CVE-2026-145717</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). 
+<description>When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). 
 
 Impact:
 An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.

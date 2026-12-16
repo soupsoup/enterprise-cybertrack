@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:18:08.464Z",
+ "generated": "2026-12-16T16:02:13.854Z",
  "cves": [
   {
    "id": "CVE-2026-105519",
@@ -13,7 +13,7 @@
    "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
    "affects": [],
    "kevAdded": "2026-12-10",
-   "epss": 0.87938
+   "epss": 0.95761
   },
   {
    "id": "CVE-2026-148077",
@@ -49,8 +49,8 @@
    "cvss": 9.8,
    "kev": true,
    "published": "2026-12-09",
-   "title": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed...",
-   "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+   "title": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual...",
+   "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
    "affects": [
     {
      "vendor": "F5",
@@ -267,7 +267,7 @@
     }
    ],
    "kevAdded": "2026-12-10",
-   "epss": 0.01611
+   "epss": 0.04324
   },
   {
    "id": "CVE-2026-147965",
@@ -293,7 +293,7 @@
    "title": "Use after free in Views in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to...",
    "summary": "Use after free in Views in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
    "affects": [],
-   "epss": 0.007
+   "epss": 0.00726
   },
   {
    "id": "CVE-2026-147906",
@@ -306,7 +306,7 @@
    "title": "Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote...",
    "summary": "Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
    "affects": [],
-   "epss": 0.00364
+   "epss": 0.00383
   },
   {
    "id": "CVE-2026-147927",
@@ -319,7 +319,7 @@
    "title": "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote...",
    "summary": "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
    "affects": [],
-   "epss": 0.00384
+   "epss": 0.00414
   },
   {
    "id": "CVE-2026-147929",
@@ -2970,7 +2970,7 @@
     }
    ],
    "kevAdded": "2026-12-09",
-   "epss": 0.99992
+   "epss": 0.99986
   },
   {
    "id": "CVE-2026-128303",
@@ -3726,7 +3726,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.00709
+   "epss": 0.00736
   },
   {
    "id": "CVE-2026-145283",
@@ -3921,7 +3921,7 @@
    "title": "Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code...",
    "summary": "Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00642
+   "epss": 0.00628
   },
   {
    "id": "CVE-2026-122212",
@@ -3934,7 +3934,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00282
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-122214",
@@ -3947,7 +3947,7 @@
    "title": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00282
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-122215",
@@ -3960,7 +3960,7 @@
    "title": "Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally.",
    "summary": "Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.0071
+   "epss": 0.00695
   },
   {
    "id": "CVE-2026-122216",
@@ -3973,7 +3973,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00216
+   "epss": 0.00211
   },
   {
    "id": "CVE-2026-122217",
@@ -3986,7 +3986,7 @@
    "title": "Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a...",
    "summary": "Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-122218",
@@ -3999,7 +3999,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00642
+   "epss": 0.00628
   },
   {
    "id": "CVE-2026-122219",
@@ -4012,7 +4012,7 @@
    "title": "Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.",
    "summary": "Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-122272",
@@ -4025,7 +4025,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.00207
+   "epss": 0.00202
   },
   {
    "id": "CVE-2026-122273",
@@ -4044,7 +4044,7 @@
      "toExcl": "2.0.1750.0"
     }
    ],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-122295",
@@ -4057,7 +4057,7 @@
    "title": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate...",
    "summary": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122490",
@@ -4070,7 +4070,7 @@
    "title": "Use after free in Windows Filtering Platform (WFP) allows an authorized attacker to elevate privileges...",
    "summary": "Use after free in Windows Filtering Platform (WFP) allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00207
+   "epss": 0.00202
   },
   {
    "id": "CVE-2026-122547",
@@ -4083,7 +4083,7 @@
    "title": "Use after free in Windows Management Instrumentation allows an authorized attacker to elevate privileges...",
    "summary": "Use after free in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122549",
@@ -4096,7 +4096,7 @@
    "title": "Integer overflow or wraparound in Microsoft Graphics Component allows an authorized attacker to elevate...",
    "summary": "Integer overflow or wraparound in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122553",
@@ -4119,7 +4119,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.0032
+   "epss": 0.00313
   },
   {
    "id": "CVE-2026-122594",
@@ -4132,7 +4132,7 @@
    "title": "Stack-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate...",
    "summary": "Stack-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122614",
@@ -4145,7 +4145,7 @@
    "title": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "summary": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122615",
@@ -4158,7 +4158,7 @@
    "title": "Use after free in Windows Portable Device File System Driver allows an authorized attacker to elevate...",
    "summary": "Use after free in Windows Portable Device File System Driver allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122616",
@@ -4171,7 +4171,7 @@
    "title": "Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
    "summary": "Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122649",
@@ -4184,7 +4184,7 @@
    "title": "Heap-based buffer overflow in Windows Wired AutoConfig Service allows an authorized attacker to execute code...",
    "summary": "Heap-based buffer overflow in Windows Wired AutoConfig Service allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122677",
@@ -4210,7 +4210,7 @@
    "title": "Use after free in Windows Web Platform Storage allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Web Platform Storage allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00266
+   "epss": 0.0026
   },
   {
    "id": "CVE-2026-122683",
@@ -4223,7 +4223,7 @@
    "title": "Improper null termination in Windows COM+ Event System Service allows an authorized attacker to disclose...",
    "summary": "Improper null termination in Windows COM+ Event System Service allows an authorized attacker to disclose information locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122687",
@@ -4249,7 +4249,7 @@
    "title": "Stack-based buffer overflow in Windows NTFS allows an authorized attacker to elevate privileges locally.",
    "summary": "Stack-based buffer overflow in Windows NTFS allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0032
+   "epss": 0.00313
   },
   {
    "id": "CVE-2026-122694",
@@ -4262,7 +4262,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00207
+   "epss": 0.00202
   },
   {
    "id": "CVE-2026-122704",
@@ -4288,7 +4288,7 @@
    "title": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges...",
    "summary": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122706",
@@ -4301,7 +4301,7 @@
    "title": "Heap-based buffer overflow in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
    "summary": "Heap-based buffer overflow in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122709",
@@ -4314,7 +4314,7 @@
    "title": "Use after free in Windows Media allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Media allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00373
+   "epss": 0.00364
   },
   {
    "id": "CVE-2026-122711",
@@ -4392,7 +4392,7 @@
    "title": "Out-of-bounds read in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "summary": "Out-of-bounds read in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122756",
@@ -4405,7 +4405,7 @@
    "title": "Integer underflow (wrap or wraparound) in Windows Kernel allows an authorized attacker to elevate privileges...",
    "summary": "Integer underflow (wrap or wraparound) in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122771",
@@ -4418,7 +4418,7 @@
    "title": "Untrusted pointer dereference in Windows DHCP Client allows an authorized attacker to elevate privileges...",
    "summary": "Untrusted pointer dereference in Windows DHCP Client allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122777",
@@ -4431,7 +4431,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows DHCP...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows DHCP Server allows an unauthorized attacker to execute code over an adjacent network.",
    "affects": [],
-   "epss": 0.0029
+   "epss": 0.00284
   },
   {
    "id": "CVE-2026-122781",
@@ -4444,7 +4444,7 @@
    "title": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
    "summary": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00723
+   "epss": 0.00707
   },
   {
    "id": "CVE-2026-122786",
@@ -4457,7 +4457,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122787",
@@ -4470,7 +4470,7 @@
    "title": "Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate...",
    "summary": "Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00244
   },
   {
    "id": "CVE-2026-122791",
@@ -4483,7 +4483,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122793",
@@ -4496,7 +4496,7 @@
    "title": "Access of resource using incompatible type ('type confusion') in Windows DNS allows an unauthorized attacker...",
    "summary": "Access of resource using incompatible type ('type confusion') in Windows DNS allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00621
+   "epss": 0.00608
   },
   {
    "id": "CVE-2026-122798",
@@ -4509,7 +4509,7 @@
    "title": "No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122805",
@@ -4522,7 +4522,7 @@
    "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122837",
@@ -4535,7 +4535,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122858",
@@ -4548,7 +4548,7 @@
    "title": "Stack-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Stack-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122874",
@@ -4561,7 +4561,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00284
   },
   {
    "id": "CVE-2026-122878",
@@ -4574,7 +4574,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00248
+   "epss": 0.00244
   },
   {
    "id": "CVE-2026-122894",
@@ -4587,7 +4587,7 @@
    "title": "Use after free in Application Virtualization allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Application Virtualization allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122897",
@@ -4600,7 +4600,7 @@
    "title": "Integer overflow or wraparound in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "summary": "Integer overflow or wraparound in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-122898",
@@ -4613,7 +4613,7 @@
    "title": "Off-by-one error in Application Information Services allows an authorized attacker to elevate privileges...",
    "summary": "Off-by-one error in Application Information Services allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-122899",
@@ -4626,7 +4626,7 @@
    "title": "Untrusted pointer dereference in Microsoft Windows Search Component allows an unauthorized attacker to...",
    "summary": "Untrusted pointer dereference in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00837
+   "epss": 0.00819
   },
   {
    "id": "CVE-2026-122910",
@@ -4639,7 +4639,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00244
   },
   {
    "id": "CVE-2026-122947",
@@ -4652,7 +4652,7 @@
    "title": "Use after free in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00279
   },
   {
    "id": "CVE-2026-122949",
@@ -4665,7 +4665,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00244
   },
   {
    "id": "CVE-2026-122970",
@@ -4678,7 +4678,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00244
   },
   {
    "id": "CVE-2026-122972",
@@ -4691,7 +4691,7 @@
    "title": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00284
   },
   {
    "id": "CVE-2026-124129",
@@ -4704,7 +4704,7 @@
    "title": "Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate...",
    "summary": "Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00348
+   "epss": 0.0034
   },
   {
    "id": "CVE-2026-124234",
@@ -4845,7 +4845,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.01166
+   "epss": 0.01141
   },
   {
    "id": "CVE-2026-124240",
@@ -4922,7 +4922,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.00673
+   "epss": 0.00617
   },
   {
    "id": "CVE-2026-124242",
@@ -4980,7 +4980,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.009
+   "epss": 0.00881
   },
   {
    "id": "CVE-2026-124243",
@@ -5038,7 +5038,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.00783
+   "epss": 0.00847
   },
   {
    "id": "CVE-2026-124246",
@@ -5096,7 +5096,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.00673
+   "epss": 0.00617
   },
   {
    "id": "CVE-2026-124247",
@@ -5154,7 +5154,7 @@
      "toExcl": "17.0.5075.4"
     }
    ],
-   "epss": 0.01166
+   "epss": 0.01141
   },
   {
    "id": "CVE-2026-125471",
@@ -5167,7 +5167,7 @@
    "title": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate...",
    "summary": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-125473",
@@ -5180,7 +5180,7 @@
    "title": "Untrusted pointer dereference in Microsoft Windows Search Component allows an authorized attacker to elevate...",
    "summary": "Untrusted pointer dereference in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00341
+   "epss": 0.00333
   },
   {
    "id": "CVE-2026-130141",
@@ -5199,7 +5199,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.00708
+   "epss": 0.00709
   },
   {
    "id": "CVE-2026-130147",
@@ -5218,7 +5218,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.01392
+   "epss": 0.01393
   },
   {
    "id": "CVE-2026-130191",
@@ -5237,7 +5237,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.00708
+   "epss": 0.00736
   },
   {
    "id": "CVE-2026-130195",
@@ -5256,7 +5256,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.009
+   "epss": 0.00881
   },
   {
    "id": "CVE-2026-130196",
@@ -5275,7 +5275,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.10783
+   "epss": 0.1056
   },
   {
    "id": "CVE-2026-130197",
@@ -5294,7 +5294,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.009
+   "epss": 0.00881
   },
   {
    "id": "CVE-2026-130199",
@@ -5313,7 +5313,7 @@
      "toExcl": "16.0.20326.20440"
     }
    ],
-   "epss": 0.00654
+   "epss": 0.0064
   },
   {
    "id": "CVE-2026-145328",
@@ -5326,7 +5326,7 @@
    "title": "Heap-based buffer overflow in Windows Secure Kernel Mode allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Secure Kernel Mode allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00218
+   "epss": 0.00261
   },
   {
    "id": "CVE-2026-145702",
@@ -5339,7 +5339,7 @@
    "title": "Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate...",
    "summary": "Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00156
+   "epss": 0.00153
   },
   {
    "id": "CVE-2026-145706",
@@ -5369,7 +5369,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00664
+   "epss": 0.0065
   },
   {
    "id": "CVE-2026-145707",
@@ -5382,7 +5382,7 @@
    "title": "Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00157
+   "epss": 0.00153
   },
   {
    "id": "CVE-2026-145709",
@@ -5395,7 +5395,7 @@
    "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code...",
    "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.",
    "affects": [],
-   "epss": 0.00408
+   "epss": 0.00431
   },
   {
    "id": "CVE-2026-70002",
@@ -5408,7 +5408,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00326
+   "epss": 0.00319
   },
   {
    "id": "CVE-2026-70061",
@@ -5421,7 +5421,7 @@
    "title": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
    "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00585
+   "epss": 0.00572
   },
   {
    "id": "CVE-2026-81965",
@@ -5434,7 +5434,7 @@
    "title": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate...",
    "summary": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00465
+   "epss": 0.00454
   },
   {
    "id": "CVE-2026-81966",
@@ -5447,7 +5447,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00368
+   "epss": 0.00359
   },
   {
    "id": "CVE-2026-81967",
@@ -5460,7 +5460,7 @@
    "title": "Heap-based buffer overflow in Windows Standards-Based Storage Management Service allows an authorized...",
    "summary": "Heap-based buffer overflow in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00465
+   "epss": 0.00454
   },
   {
    "id": "CVE-2026-81968",
@@ -5473,7 +5473,7 @@
    "title": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate...",
    "summary": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00465
+   "epss": 0.00454
   },
   {
    "id": "CVE-2026-81970",
@@ -5486,7 +5486,7 @@
    "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00252
+   "epss": 0.00246
   },
   {
    "id": "CVE-2026-84002",
@@ -5518,7 +5518,7 @@
    "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00293
+   "epss": 0.00286
   },
   {
    "id": "CVE-2026-85944",
@@ -5531,7 +5531,7 @@
    "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-87703",
@@ -5544,7 +5544,7 @@
    "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00264
+   "epss": 0.00258
   },
   {
    "id": "CVE-2026-95967",
@@ -5557,7 +5557,7 @@
    "title": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
   },
   {
    "id": "CVE-2026-96221",
@@ -5570,7 +5570,337 @@
    "title": "Use after free in Windows Assigned Access allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Assigned Access allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0027
+   "epss": 0.00264
+  },
+  {
+   "id": "CVE-2026-122612",
+   "vendor": "Microsoft",
+   "product": "windows app",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Remote Desktop Licensing Service allows an authorized attacker to...",
+   "summary": "Heap-based buffer overflow in Windows Remote Desktop Licensing Service allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "windows app",
+     "toExcl": "2.0.1750.0"
+    }
+   ],
+   "epss": 0.00913
+  },
+  {
+   "id": "CVE-2026-122630",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Remote Assistance allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Windows Remote Assistance allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00691
+  },
+  {
+   "id": "CVE-2026-122632",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper authorization in Console Window Host allows an authorized attacker to elevate privileges locally.",
+   "summary": "Improper authorization in Console Window Host allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.0039
+  },
+  {
+   "id": "CVE-2026-139931",
+   "vendor": "Microsoft",
+   "product": "visual studio code",
+   "category": "Developer Tools & Libraries",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized...",
+   "summary": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio code",
+     "toExcl": "1.149.1"
+    }
+   ],
+   "epss": 0.01455
+  },
+  {
+   "id": "CVE-2026-139932",
+   "vendor": "Microsoft",
+   "product": "visual studio code",
+   "category": "Developer Tools & Libraries",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a...",
+   "summary": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio code",
+     "toExcl": "1.149.1"
+    }
+   ],
+   "epss": 0.01103
+  },
+  {
+   "id": "CVE-2026-141581",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00785
+  },
+  {
+   "id": "CVE-2026-141583",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00618
+  },
+  {
+   "id": "CVE-2026-141650",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-141652",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-141653",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over...",
+   "summary": "Stack-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00785
+  },
+  {
+   "id": "CVE-2026-141654",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds read in Microsoft Office Outlook allows an unauthorized attacker to disclose information over a...",
+   "summary": "Out-of-bounds read in Microsoft Office Outlook allows an unauthorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.01188
+  },
+  {
+   "id": "CVE-2026-141655",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00704
+  },
+  {
+   "id": "CVE-2026-141656",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Integer overflow or wraparound in Microsoft Office Outlook allows an unauthorized attacker to execute code...",
+   "summary": "Integer overflow or wraparound in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-141657",
+   "vendor": "Microsoft",
+   "product": "365 apps",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a...",
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 apps"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2021"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "office 2024"
+    }
+   ],
+   "epss": 0.00948
+  },
+  {
+   "id": "CVE-2026-145320",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Untrusted pointer dereference in Windows Portable Device MTP Driver allows an authorized attacker to elevate...",
+   "summary": "Untrusted pointer dereference in Windows Portable Device MTP Driver allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00246
   },
   {
    "id": "CVE-2026-145693",
@@ -5600,7 +5930,7 @@
     }
    ],
    "kevAdded": "2026-12-07",
-   "epss": 0.23785
+   "epss": 0.30282
   },
   {
    "id": "CVE-2026-146675",
@@ -6471,7 +6801,7 @@
     }
    ],
    "kevAdded": "2026-12-15",
-   "epss": 0.20709
+   "epss": 0.8524
   },
   {
    "id": "CVE-2026-123342",
@@ -9219,7 +9549,7 @@
      "to": "27.0.1.0.3"
     }
    ],
-   "epss": 0.72539
+   "epss": 0.71965
   },
   {
    "id": "CVE-2026-129448",
@@ -46495,7 +46825,7 @@
      "toExcl": "15.02.2562.056"
     }
    ],
-   "epss": 0.00292
+   "epss": 0.00358
   },
   {
    "id": "CVE-2026-87696",
@@ -46524,7 +46854,7 @@
      "toExcl": "15.02.2562.056"
     }
    ],
-   "epss": 0.0042
+   "epss": 0.00507
   },
   {
    "id": "CVE-2026-87699",
@@ -51104,7 +51434,7 @@
      "toExcl": "15.02.2562.056"
     }
    ],
-   "epss": 0.02311
+   "epss": 0.02835
   },
   {
    "id": "CVE-2026-95943",
@@ -53743,7 +54073,7 @@
      "toExcl": "15.02.2562.053"
     }
    ],
-   "epss": 0.0279
+   "epss": 0.03364
   },
   {
    "id": "CVE-2026-103493",
@@ -68138,7 +68468,7 @@
    "published": "2026-09-08",
    "title": "External control of file name or path in Microsoft Exchange Server allows an authorized attacker to execute...",
    "summary": "External control of file name or path in Microsoft Exchange Server allows an authorized attacker to execute code over a network.",
-   "epss": 0.0104,
+   "epss": 0.01255,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -68167,7 +68497,7 @@
    "published": "2026-09-08",
    "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange...",
    "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-   "epss": 0.00868,
+   "epss": 0.01158,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -68339,7 +68669,7 @@
    "published": "2026-09-08",
    "title": "Uncontrolled recursion in Microsoft Exchange Server allows an unauthorized attacker to deny service over a...",
    "summary": "Uncontrolled recursion in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.",
-   "epss": 0.01336,
+   "epss": 0.01351,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -68381,7 +68711,7 @@
    "published": "2026-09-08",
    "title": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a...",
    "summary": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-   "epss": 0.00784,
+   "epss": 0.00947,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -70905,7 +71235,7 @@
    "published": "2026-09-08",
    "title": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a...",
    "summary": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-   "epss": 0.0094,
+   "epss": 0.01135,
    "affects": [
     {
      "vendor": "Microsoft",
@@ -78618,7 +78948,7 @@
      "toExcl": "15.02.2562.049"
     }
    ],
-   "epss": 0.0113
+   "epss": 0.01364
   },
   {
    "id": "CVE-2026-57099",
