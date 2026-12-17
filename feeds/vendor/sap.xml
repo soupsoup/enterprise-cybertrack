@@ -203,7 +203,7 @@
 <guid isPermaLink="false">CVE-2026-120017</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application. | CVSS 10 | EPSS 0.4%</description>
+<description>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application. | CVSS 10 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-76964 SAP netweaver: SAP NetWeaver Application Server ABAP does not sufficiently validate certain network input processed by an...</title>
