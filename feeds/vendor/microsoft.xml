@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-105519</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 95.8%</description>
+<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 98.6%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -747,7 +747,7 @@
 <guid isPermaLink="false">CVE-2026-142748</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
-<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 100.0%</description>
+<description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 99.8%</description>
 </item>
 <item>
 <title>CVE-2026-128303 Microsoft windows: Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an...</title>
