@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-105519</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 98.6%</description>
+<description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 99.2%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -84,6 +84,14 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
+</item>
+<item>
+<title>CVE-2026-141710 Microsoft windows: Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-141710</link>
+<guid isPermaLink="false">CVE-2026-141710</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-122599 Microsoft 365 apps: Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.</title>
@@ -796,14 +804,6 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally. | CVSS 7 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-145263 Microsoft windows: Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145263</link>
-<guid isPermaLink="false">CVE-2026-145263</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Use after free in Windows USB Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.2%</description>
 </item>
 </channel>
 </rss>
