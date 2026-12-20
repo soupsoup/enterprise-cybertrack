@@ -21,7 +21,7 @@ This vulnerability is due to improper handling of an internal buffer. An attacke
 <guid isPermaLink="false">CVE-2026-151754</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-17) | EPSS 2.3%</description>
+<description>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-17) | EPSS 2.8%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -53,7 +53,7 @@ An unauthenticated remote attacker can make the Traffic Management Microkernel (
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 12.5%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 13.9%</description>
 </item>
 <item>
 <title>CVE-2026-147577 Fortinet fortianalyzer: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8,...</title>
@@ -61,7 +61,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-147577</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 4.0%</description>
+<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 10.6%</description>
 </item>
 <item>
 <title>CVE-2026-147965 Microsoft windows: Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -101,7 +101,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-142383</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 58.1%</description>
+<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 75.9%</description>
 </item>
 <item>
 <title>CVE-2026-141710 Microsoft windows: Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote...</title>
@@ -109,7 +109,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-141710</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-120172 SAP hana: SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in...</title>
@@ -157,7 +157,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-136562</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 5.3%</description>
+<description>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 5.2%</description>
 </item>
 <item>
 <title>CVE-2026-122851 Microsoft windows server: Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a...</title>
@@ -564,7 +564,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <guid isPermaLink="false">CVE-2026-120017</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application. | CVSS 10 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 1.1%</description>
+<description>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application. | CVSS 10 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 1.3%</description>
 </item>
 <item>
 <title>CVE-2026-76964 SAP netweaver: SAP NetWeaver Application Server ABAP does not sufficiently validate certain network input processed by an...</title>

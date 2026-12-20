@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-151754</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-17) | EPSS 2.3%</description>
+<description>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-17) | EPSS 2.8%</description>
 </item>
 <item>
 <title>CVE-2026-111560 Barracuda email security gateway 300 firmware: Improper neutralization of shell metacharacters in the timezone configuration field in certain Barracuda...</title>
