@@ -43,7 +43,7 @@
 <guid isPermaLink="false">CVE-2026-147965</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+<description>Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-147905 Microsoft windows: Use after free in Views in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to...</title>
@@ -75,7 +75,7 @@
 <guid isPermaLink="false">CVE-2026-147929</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.8%</description>
+<description>Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low) | CVSS 9.6 | EPSS 0.9%</description>
 </item>
 <item>
 <title>CVE-2026-147938 Microsoft windows: Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to...</title>
@@ -92,6 +92,30 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-141777 Microsoft windows: Out of bounds write in Dawn in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-141777</link>
+<guid isPermaLink="false">CVE-2026-141777</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out of bounds write in Dawn in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.7%</description>
+</item>
+<item>
+<title>CVE-2026-141874 Microsoft windows: Use after free in Views in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-141874</link>
+<guid isPermaLink="false">CVE-2026-141874</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Use after free in Views in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 9.6 | EPSS 0.4%</description>
+</item>
+<item>
+<title>CVE-2026-147881 Microsoft windows: Buffer overflow in GPU in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-147881</link>
+<guid isPermaLink="false">CVE-2026-147881</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Buffer overflow in GPU in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High) | CVSS 8.3 | EPSS 0.4%</description>
 </item>
 <item>
 <title>CVE-2026-122599 Microsoft 365 apps: Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.</title>
@@ -780,30 +804,6 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-128311 Microsoft windows: Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128311</link>
-<guid isPermaLink="false">CVE-2026-128311</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in BranchCache allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-128314 Microsoft windows: Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128314</link>
-<guid isPermaLink="false">CVE-2026-128314</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.3%</description>
-</item>
-<item>
-<title>CVE-2026-128315 Microsoft windows: Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally.</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128315</link>
-<guid isPermaLink="false">CVE-2026-128315</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Windows Failover Cluster allows an authorized attacker to execute code locally. | CVSS 7 | EPSS 0.3%</description>
 </item>
 </channel>
 </rss>
