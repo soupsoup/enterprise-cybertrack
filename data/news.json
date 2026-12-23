@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T12:46:19.391Z",
+ "generated": "2026-12-23T12:24:10.384Z",
  "status": [
   {
    "company": "checkpoint",
    "label": "Research",
    "url": "https://research.checkpoint.com/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 15
   },
   {
@@ -14,7 +14,7 @@
    "label": "Blog",
    "url": "https://www.crowdstrike.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -22,7 +22,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -30,7 +30,7 @@
    "label": "Blog",
    "url": "https://www.darktrace.com/blog/rss.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 100
   },
   {
@@ -38,7 +38,7 @@
    "label": "WeLiveSecurity",
    "url": "https://www.welivesecurity.com/en/rss/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 100
   },
   {
@@ -46,7 +46,7 @@
    "label": "Outbreak alerts",
    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 20
   },
   {
@@ -54,7 +54,7 @@
    "label": "Security advisories",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 50
   },
   {
@@ -62,7 +62,7 @@
    "label": "Threat signals",
    "url": "https://filestore.fortinet.com/fortiguard/rss/threatsignal.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -70,7 +70,7 @@
    "label": "Threat intelligence blog",
    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 20
   },
   {
@@ -78,15 +78,15 @@
    "label": "Security advisories",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
-   "count": 6122
+   "checked": "2026-12-23T12:24:10.384Z",
+   "count": 6143
   },
   {
    "company": "microsoft",
    "label": "Security blog",
    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -94,7 +94,7 @@
    "label": "Blog",
    "url": "https://www.paloaltonetworks.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -102,7 +102,7 @@
    "label": "Security advisories",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 25
   },
   {
@@ -110,7 +110,7 @@
    "label": "Unit 42 research",
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 15
   },
   {
@@ -118,7 +118,7 @@
    "label": "Blog",
    "url": "https://www.proofpoint.com/us/rss.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -126,7 +126,7 @@
    "label": "Blog",
    "url": "https://blog.qualys.com/feed",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -134,7 +134,7 @@
    "label": "Blog",
    "url": "https://www.rapid7.com/blog/rss/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 20
   },
   {
@@ -142,7 +142,7 @@
    "label": "Blog",
    "url": "https://www.sentinelone.com/blog/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -150,7 +150,7 @@
    "label": "SentinelLabs research",
    "url": "https://www.sentinelone.com/labs/feed/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -158,7 +158,7 @@
    "label": "Blog",
    "url": "https://www.sophos.com/en-us/blog/feed",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 9
   },
   {
@@ -166,7 +166,7 @@
    "label": "Security advisories",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 50
   },
   {
@@ -174,7 +174,7 @@
    "label": "Threat research",
    "url": "https://blog.talosintelligence.com/rss/",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 15
   },
   {
@@ -182,7 +182,7 @@
    "label": "Blog",
    "url": "https://www.tenable.com/blog/feed",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 10
   },
   {
@@ -190,7 +190,7 @@
    "label": "Cyberthreat news",
    "url": "https://newsroom.trendmicro.com/cyberthreat?pagetemplate=rss",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 25
   },
   {
@@ -198,7 +198,7 @@
    "label": "News releases",
    "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 25
   },
   {
@@ -206,7 +206,7 @@
    "label": "Research",
    "url": "https://feeds.feedburner.com/TrendMicroResearch",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 100
   },
   {
@@ -214,7 +214,7 @@
    "label": "Security blog",
    "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "ok": false,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "page": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog",
    "note": "This site shows no publication dates. Dates are estimated from its sitemap and may be later than the real date.",
    "error": "no articles under https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/"
@@ -224,7 +224,7 @@
    "label": "Blog",
    "url": "https://www.wiz.io/feed/rss.xml",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 756
   },
   {
@@ -232,11 +232,235 @@
    "label": "ThreatLabz research",
    "url": "https://www.zscaler.com/blogs/feeds/security-research",
    "ok": true,
-   "checked": "2026-12-22T12:46:19.391Z",
+   "checked": "2026-12-23T12:24:10.384Z",
    "count": 50
   }
  ],
  "items": [
+  {
+   "company": "microsoft",
+   "feed": "Security blog",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "date": "2026-12-23T03:35:12.000Z",
+   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox..."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security blog",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "date": "2026-12-23T02:43:08.000Z",
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog ."
+  },
+  {
+   "company": "paloalto",
+   "feed": "Security advisories",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "paloalto",
+   "feed": "Security advisories",
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "paloalto",
+   "feed": "Unit 42 research",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "date": "2026-12-22T23:00:48.000Z",
+   "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 ."
+  },
+  {
+   "company": "rapid7",
+   "feed": "Blog",
+   "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+   "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+   "date": "2026-12-22T17:17:56.000Z",
+   "summary": "Overview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated..."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Updated an acknowledgement. This is an informational change only."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Updated an acknowledgement. This is an informational change only."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141762: Incorrect authorization in Input in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
+   "date": "2026-12-22T16:00:00.000Z",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
+  },
   {
    "company": "qualys",
    "feed": "Blog",
@@ -244,6 +468,78 @@
    "link": "https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis",
    "date": "2026-12-22T10:22:53.000Z",
    "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the breadth of cyber exposure..."
+  },
+  {
+   "company": "eset",
+   "feed": "WeLiveSecurity",
+   "title": "What is attack surface management (ASM)?",
+   "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
+   "date": "2026-12-22T09:51:35.000Z",
+   "summary": "Your attack surface never stands still, and neither should your defenses."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
+   "date": "2026-12-22T08:30:02.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
+   "date": "2026-12-22T08:29:53.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
+   "date": "2026-12-22T08:29:46.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
+   "date": "2026-12-22T08:29:39.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
+   "date": "2026-12-22T08:29:33.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
+   "date": "2026-12-22T08:29:27.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
+   "date": "2026-12-22T08:29:21.000Z",
+   "summary": "Information published."
+  },
+  {
+   "company": "microsoft",
+   "feed": "Security advisories",
+   "title": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
+   "date": "2026-12-22T08:29:16.000Z",
+   "summary": "Information published."
   },
   {
    "company": "microsoft",
@@ -260,6 +556,14 @@
    "link": "https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks",
    "date": "2026-12-22T00:00:00.000Z",
    "summary": "Zero trust replaces the idea of a trusted internal network with continuous verification of every user, device and request. It is strongest when combined with three supporting layers: phishing-resistant MFA, conditional access policies and identity threat detection and response..."
+  },
+  {
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy",
+   "link": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy",
+   "date": "2026-12-22T00:00:00.000Z",
+   "summary": "Sophos X-Ops presents several updates to our taxonomy, based on casework and developments in the threat landscape"
   },
   {
    "company": "paloalto",
@@ -326,68 +630,12 @@
    "summary": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?"
   },
   {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
-   "date": "2026-12-19T05:53:15.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
-   "date": "2026-12-19T05:53:11.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
-   "date": "2026-12-19T05:53:06.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-148081: Incorrect authorization in Paint in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148081",
-   "date": "2026-12-19T05:44:18.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-148009: Incorrect authorization in Paint in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148009",
-   "date": "2026-12-19T05:44:11.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-147986: Information leak in Paint in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147986",
-   "date": "2026-12-19T05:44:05.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
-   "date": "2026-12-19T05:43:59.000Z",
-   "summary": "Information published."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
-   "date": "2026-12-19T05:43:51.000Z",
-   "summary": "Information published."
+   "company": "sophos",
+   "feed": "Blog",
+   "title": "Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27",
+   "link": "https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "Independent evaluation recognizes Sophos for its detection and response capabilities, global security operations, and service delivery."
   },
   {
    "company": "paloalto",
@@ -411,6 +659,14 @@
    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "date": "2026-12-19T00:20:00.000Z",
+   "summary": ""
+  },
+  {
+   "company": "paloalto",
+   "feed": "Security advisories",
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "date": "2026-12-18T23:35:00.000Z",
    "summary": ""
   },
   {
@@ -444,182 +700,6 @@
    "link": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
    "date": "2026-12-18T16:08:45.000Z",
    "summary": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153219: Use after free in Frames in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security advisories",
-   "title": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
-   "date": "2026-12-18T16:00:00.000Z",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information."
   },
   {
    "company": "paloalto",
@@ -667,14 +747,6 @@
    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
    "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
    "date": "2026-12-18T06:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "company": "paloalto",
-   "feed": "Security advisories",
-   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-   "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   "date": "2026-12-18T02:00:00.000Z",
    "summary": ""
   },
   {
@@ -910,20 +982,20 @@
    "summary": ""
   },
   {
-   "company": "rapid7",
-   "feed": "Blog",
-   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
-   "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
-   "date": "2026-12-16T14:00:00.000Z",
-   "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes..."
-  },
-  {
    "company": "tenable",
    "feed": "Blog",
    "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
    "link": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
    "date": "2026-12-16T14:00:00.000Z",
    "summary": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now..."
+  },
+  {
+   "company": "rapid7",
+   "feed": "Blog",
+   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+   "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+   "date": "2026-12-16T14:00:00.000Z",
+   "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes..."
   },
   {
    "company": "sentinelone",
@@ -1326,20 +1398,20 @@
    "summary": "AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence."
   },
   {
-   "company": "rapid7",
-   "feed": "Blog",
-   "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
-   "link": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
-   "date": "2026-12-11T14:00:00.000Z",
-   "summary": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access,..."
-  },
-  {
    "company": "tenable",
    "feed": "Blog",
    "title": "How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",
    "link": "https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa",
    "date": "2026-12-11T14:00:00.000Z",
    "summary": "CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure management strategy..."
+  },
+  {
+   "company": "rapid7",
+   "feed": "Blog",
+   "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+   "link": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+   "date": "2026-12-11T14:00:00.000Z",
+   "summary": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access,..."
   },
   {
    "company": "eset",
@@ -1510,20 +1582,20 @@
    "summary": "SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries."
   },
   {
-   "company": "rapid7",
-   "feed": "Blog",
-   "title": "Put Your Security Data to Work in the AI Tools You Choose",
-   "link": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
-   "date": "2026-12-10T14:00:00.000Z",
-   "summary": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be..."
-  },
-  {
    "company": "tenable",
    "feed": "Blog",
    "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
    "link": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
    "date": "2026-12-10T14:00:00.000Z",
    "summary": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the..."
+  },
+  {
+   "company": "rapid7",
+   "feed": "Blog",
+   "title": "Put Your Security Data to Work in the AI Tools You Choose",
+   "link": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
+   "date": "2026-12-10T14:00:00.000Z",
+   "summary": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be..."
   },
   {
    "company": "eset",
@@ -1550,20 +1622,20 @@
    "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox..."
   },
   {
-   "company": "google",
-   "feed": "Threat intelligence blog",
-   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
-   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
-   "date": "2026-12-10T10:00:00.000Z",
-   "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long..."
-  },
-  {
    "company": "eset",
    "feed": "WeLiveSecurity",
    "title": "Shadow AI: When employees become the IT department",
    "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
    "date": "2026-12-10T10:00:00.000Z",
    "summary": "Your next data leak could start with a helpful AI prompt."
+  },
+  {
+   "company": "google",
+   "feed": "Threat intelligence blog",
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+   "date": "2026-12-10T10:00:00.000Z",
+   "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long..."
   },
   {
    "company": "eset",
@@ -2550,22 +2622,6 @@
    "summary": "A system built for the AI era."
   },
   {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Access Used Against You: How to Stop Identity-Based Attacks",
-   "link": "https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Attackers no longer need to break in when they can log in. A stolen username and password, a hijacked session or a compromised admin account gives them the access of a legitimate user, and from there ransomware, data theft and fraud are far easier to carry out. This is why..."
-  },
-  {
-   "company": "sophos",
-   "feed": "Blog",
-   "title": "Access granted: Backstage at an ARTEX financial campaign",
-   "link": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Agentic offensive framework used to compromise more than 100 targeted organizations within approximately one month"
-  },
-  {
    "company": "paloalto",
    "feed": "Unit 42 research",
    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
@@ -3486,14 +3542,6 @@
    "summary": "Executive Summary Security teams have never had better visibility into their assets, vulnerabilities, and threats. What they lack is the speed to act on it. Frontier AI models are surfacing vulnerabilities faster than ever, attackers are using the same models to exploit them..."
   },
   {
-   "company": "rapid7",
-   "feed": "Blog",
-   "title": "Open by Default, Already Occupied: Threat Actors are Renting your Compute",
-   "link": "https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers",
-   "date": "2026-11-18T14:38:55.000Z",
-   "summary": ""
-  },
-  {
    "company": "eset",
    "feed": "WeLiveSecurity",
    "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
@@ -3562,14 +3610,6 @@
    "feed": "WeLiveSecurity",
    "title": "Who was that trying to phone me just now? How one-ring phone scams work",
    "link": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
-   "date": "2026-11-18T10:00:00.000Z",
-   "summary": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay"
-  },
-  {
-   "company": "eset",
-   "feed": "WeLiveSecurity",
-   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
-   "link": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
    "date": "2026-11-18T10:00:00.000Z",
    "summary": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay"
   },
@@ -4238,14 +4278,6 @@
    "summary": "CVSSv3 Score: 7.2 A Server-Side Template Injection vulnerability [CWE-1336] in FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud may allow an authenticated attacker with restricted privileges to execute unauthorized code or commands via a specially crafted..."
   },
   {
-   "company": "paloalto",
-   "feed": "Security advisories",
-   "title": "CVE-2026-0250 GlobalProtect App: Buffer Overflow Vulnerability during connection to Portal or Gateway (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0250",
-   "date": "2026-11-10T07:15:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "fortinet",
    "feed": "Security advisories",
    "title": "Allocation of resources without limits or throttling in fastapi",
@@ -4286,28 +4318,12 @@
    "summary": "Following recent cyber attacks on French blood banks and European supermarkets, U.S. federal agencies are urging critical infrastructure organizations to immediately secure industrial refrigeration systems against remote tampering and temperature manipulation. Key takeaways..."
   },
   {
-   "company": "paloalto",
-   "feed": "Security advisories",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "date": "2026-11-09T21:00:00.000Z",
-   "summary": ""
-  },
-  {
    "company": "proofpoint",
    "feed": "Blog",
    "title": "French officials blame Iran for refrigerator hacks, vow retaliation",
    "link": "https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation",
    "date": "2026-11-09T20:49:53.000Z",
    "summary": ""
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security blog",
-   "title": "FORGE Lab uses agentic tools to identify memory safety issues in Rust",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/09/forge-lab-uses-agentic-tools-to-identify-memory-safety-issues-in-rust/",
-   "date": "2026-11-09T20:17:31.000Z",
-   "summary": "Microsoft FORGE Lab researchers found memory-safety bugs in Rust's core and std libraries, including cases where safe Rust code can trigger undefined behavior. Using Hyenas, FORGE's frontier research version of codename MDASH, the team investigated three patterns of misplaced..."
   },
   {
    "company": "talos",
@@ -4332,14 +4348,6 @@
    "link": "https://www.paloaltonetworks.com/blog/2026/11/digital-contagion-how-ai-is-transforming-supply-chain-cyber-risk/",
    "date": "2026-11-09T15:19:01.000Z",
    "summary": "Six hours of total operational paralysis. Over 700 supermarket stores in France plunged into chaos. Tonnes of fresh produce discarded, yielding estimated losses in the hundreds of millions of Euros. Beyond the … The post Digital Contagion: How AI Is Transforming Supply Chain..."
-  },
-  {
-   "company": "microsoft",
-   "feed": "Security blog",
-   "title": "ARTEX abuse expands as cybercriminals target financial sector",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-   "date": "2026-11-07T02:44:34.000Z",
-   "summary": "In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX. The post ARTEX abuse expands as cybercriminals target financial sector appeared first on Microsoft Security..."
   },
   {
    "company": "paloalto",
@@ -4868,14 +4876,6 @@
    "link": "https://unit42.paloaltonetworks.com/emudhra-certificate-compromise/",
    "date": "2026-10-22T17:15:32.000Z",
    "summary": "Eight compromised eMudhra intermediate CA private keys risk unauthorized TLS signing and MitM interception. Read our analysis and containment guide. The post EMudhra Intermediate CA Certificates Compromised appeared first on Unit 42 ."
-  },
-  {
-   "company": "paloalto",
-   "feed": "Unit 42 research",
-   "title": "The Current Landscape of OAuth Attacks",
-   "link": "https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/",
-   "date": "2026-10-22T17:00:25.000Z",
-   "summary": "Unit 42 explores modern OAuth threats and actionable steps organizations can take to protect their environments. The post The Current Landscape of OAuth Attacks appeared first on Unit 42 ."
   },
   {
    "company": "zscaler",
