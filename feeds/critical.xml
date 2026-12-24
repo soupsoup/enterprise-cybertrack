@@ -24,6 +24,14 @@ This vulnerability is due to improper handling of an internal buffer. An attacke
 <description>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-17) | EPSS 2.8%</description>
 </item>
 <item>
+<title>CVE-2026-139933 Microsoft teams software development kit: Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-139933</link>
+<guid isPermaLink="false">CVE-2026-139933</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+<category>Email &amp; Collaboration</category>
+<description>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.1 | EPSS 1.0%</description>
+</item>
+<item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-148077</link>
 <guid isPermaLink="false">CVE-2026-148077</guid>
@@ -837,14 +845,6 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to gain elevated access to sensitive information or functionality. Exploitation of this issue does not require user interaction. | CVSS 9.1 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-121356 Microsoft windows: Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121356</link>
-<guid isPermaLink="false">CVE-2026-121356</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 10 | EPSS 0.9%</description>
 </item>
 </channel>
 </rss>

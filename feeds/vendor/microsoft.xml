@@ -6,12 +6,36 @@
 <description>High and critical Microsoft vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/microsoft.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-145711 Microsoft windows admin center: Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145711</link>
+<guid isPermaLink="false">CVE-2026-145711</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network. | CVSS 8.8 | EPSS 1.8%</description>
+</item>
+<item>
+<title>CVE-2026-145712 Microsoft windows: Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-145712</link>
+<guid isPermaLink="false">CVE-2026-145712</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.7%</description>
+</item>
+<item>
 <title>CVE-2026-105519 Microsoft windows: Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-105519</link>
 <guid isPermaLink="false">CVE-2026-105519</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 99.2%</description>
+</item>
+<item>
+<title>CVE-2026-139933 Microsoft teams software development kit: Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-139933</link>
+<guid isPermaLink="false">CVE-2026-139933</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+<category>Email &amp; Collaboration</category>
+<description>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.1 | EPSS 1.0%</description>
 </item>
 <item>
 <title>CVE-2026-148077 Microsoft windows: Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -780,30 +804,6 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Developer Tools &amp; Libraries</category>
 <description>Improper control of generation of code (&apos;code injection&apos;) in .NET Framework allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 99.8%</description>
-</item>
-<item>
-<title>CVE-2026-128303 Microsoft windows: Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128303</link>
-<guid isPermaLink="false">CVE-2026-128303</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Time-of-check time-of-use (toctou) race condition in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally. | CVSS 7 | EPSS 0.4%</description>
-</item>
-<item>
-<title>CVE-2026-128304 Microsoft windows: Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128304</link>
-<guid isPermaLink="false">CVE-2026-128304</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over a network. | CVSS 8.1 | EPSS 0.8%</description>
-</item>
-<item>
-<title>CVE-2026-128307 Microsoft windows: Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-128307</link>
-<guid isPermaLink="false">CVE-2026-128307</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.3%</description>
 </item>
 </channel>
 </rss>
