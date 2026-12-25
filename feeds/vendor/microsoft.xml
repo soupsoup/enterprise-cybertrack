@@ -19,7 +19,7 @@
 <guid isPermaLink="false">CVE-2026-145712</guid>
 <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.7%</description>
+<description>Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally. | CVSS 7.8 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-105519 Microsoft windows: Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized...</title>

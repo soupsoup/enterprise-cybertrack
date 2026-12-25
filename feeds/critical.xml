@@ -109,7 +109,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-142383</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 75.9%</description>
+<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 71.9%</description>
 </item>
 <item>
 <title>CVE-2026-141710 Microsoft windows: Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote...</title>
@@ -364,7 +364,7 @@ VMware Telco Cloud Platform 4.x: fixed in KB463501
 VMware Telco Cloud Platform 5.0.x: fixed in KB463501
 VMware Telco Cloud Platform 5.1.x: fixed in KB463501
 VMware Telco Cloud Platform 5.2: fixed in KB463501
-VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-15) | EPSS 86.0%</description>
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-15) | EPSS 83.6%</description>
 </item>
 <item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
