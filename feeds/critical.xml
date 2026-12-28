@@ -61,7 +61,7 @@ An unauthenticated remote attacker can make the Traffic Management Microkernel (
 
 
 
-Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 13.9%</description>
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-09) | EPSS 21.5%</description>
 </item>
 <item>
 <title>CVE-2026-147577 Fortinet fortianalyzer: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8,...</title>
@@ -69,7 +69,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-147577</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 10.6%</description>
+<description>An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-10) | EPSS 12.4%</description>
 </item>
 <item>
 <title>CVE-2026-147965 Microsoft windows: Out of bounds write in Tint in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker...</title>
@@ -109,7 +109,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-142383</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>Edge / VPN</category>
-<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 71.9%</description>
+<description>An improper limitation of a pathname to a restricted directory (&apos;path traversal&apos;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-16) | EPSS 78.2%</description>
 </item>
 <item>
 <title>CVE-2026-141710 Microsoft windows: Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote...</title>
@@ -141,7 +141,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-120172</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not impacted. | CVSS 9.1 | EPSS 1.1%</description>
+<description>SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not impacted. | CVSS 9.1 | EPSS 1.2%</description>
 </item>
 <item>
 <title>CVE-2026-120164 SAP kyma api gateway: SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations...</title>
@@ -173,7 +173,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-136561</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.7%</description>
+<description>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 3.5%</description>
 </item>
 <item>
 <title>CVE-2026-136562 Microsoft sharepoint server: Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code...</title>
@@ -189,7 +189,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-122851</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | EPSS 1.0%</description>
+<description>Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | EPSS 1.5%</description>
 </item>
 <item>
 <title>CVE-2026-136558 Microsoft azure kubernetes service: Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate...</title>
@@ -213,7 +213,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-145700</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.6%</description>
+<description>Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.8%</description>
 </item>
 <item>
 <title>CVE-2026-130095 Microsoft 365 apps: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</title>
@@ -221,7 +221,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-130095</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.0%</description>
+<description>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.2%</description>
 </item>
 <item>
 <title>CVE-2026-130098 Microsoft 365 apps: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</title>
@@ -229,7 +229,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-130098</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.0%</description>
+<description>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.2%</description>
 </item>
 <item>
 <title>CVE-2026-135332 Microsoft windows defender engine: Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a...</title>
@@ -245,7 +245,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-44816</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Identity &amp; Directory</category>
-<description>Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 0.8%</description>
+<description>Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 1.5%</description>
 </item>
 <item>
 <title>CVE-2026-96240 Microsoft identity manager: Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate...</title>
@@ -253,7 +253,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-96240</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Identity &amp; Directory</category>
-<description>Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 1.5%</description>
+<description>Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 1.6%</description>
 </item>
 <item>
 <title>CVE-2026-125570 Microsoft windows: Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a...</title>
@@ -261,7 +261,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-125570</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.0%</description>
+<description>Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.2%</description>
 </item>
 <item>
 <title>CVE-2026-45493 Microsoft identity manager: Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to...</title>
@@ -269,7 +269,15 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-45493</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Identity &amp; Directory</category>
-<description>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network. | CVSS 9.9 | EPSS 2.8%</description>
+<description>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network. | CVSS 9.9 | EPSS 3.2%</description>
+</item>
+<item>
+<title>CVE-2026-141666 Microsoft 365 copilot: Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-141666</link>
+<guid isPermaLink="false">CVE-2026-141666</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Cloud &amp; AI Services</category>
+<description>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.8%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
@@ -277,7 +285,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-145693</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 <category>Email &amp; Collaboration</category>
-<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 30.3%</description>
+<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.3 | Known exploited (CISA KEV, added 2026-12-07) | EPSS 37.4%</description>
 </item>
 <item>
 <title>CVE-2026-139934 Microsoft azure api management: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a...</title>
@@ -301,7 +309,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-133300</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network. | CVSS 10 | EPSS 4.5%</description>
+<description>Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network. | CVSS 10 | EPSS 4.1%</description>
 </item>
 <item>
 <title>CVE-2026-136858 JetBrains teamcity: In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration...</title>
@@ -364,7 +372,7 @@ VMware Telco Cloud Platform 4.x: fixed in KB463501
 VMware Telco Cloud Platform 5.0.x: fixed in KB463501
 VMware Telco Cloud Platform 5.1.x: fixed in KB463501
 VMware Telco Cloud Platform 5.2: fixed in KB463501
-VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-15) | EPSS 83.6%</description>
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-15) | EPSS 83.1%</description>
 </item>
 <item>
 <title>CVE-2026-123342 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
@@ -372,7 +380,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-123342</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
+<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
 </item>
 <item>
 <title>CVE-2026-123721 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in...</title>
@@ -404,7 +412,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-123986</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
+<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
 </item>
 <item>
 <title>CVE-2026-123987 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
@@ -412,7 +420,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-123987</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 0.9%</description>
+<description>Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.1%</description>
 </item>
 <item>
 <title>CVE-2026-125675 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code (&apos;Code Injection&apos;)...</title>
@@ -444,7 +452,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-125717</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command (&apos;SQL Injection&apos;) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive data or functionality. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.6 | EPSS 0.6%</description>
+<description>Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command (&apos;SQL Injection&apos;) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive data or functionality. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.6 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-125718 Microsoft windows: Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL...</title>
@@ -484,7 +492,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-50691</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 0.8%</description>
+<description>Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network. | CVSS 9.9 | EPSS 1.6%</description>
 </item>
 <item>
 <title>CVE-2026-62841 Microsoft azure event grid: Improper authentication in Azure Event Grid allows an unauthorized attacker to elevate privileges over a...</title>
@@ -500,7 +508,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-118285</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 0.7%</description>
+<description>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. | CVSS 9.6 | EPSS 1.1%</description>
 </item>
 <item>
 <title>CVE-2026-118286 Microsoft azure site recovery: Improper access control in Azure Site Recovery allows an unauthorized attacker to elevate privileges over a...</title>
@@ -516,7 +524,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-69899</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Authentication bypass by spoofing in Azure DevTest Labs allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.1 | EPSS 1.1%</description>
+<description>Authentication bypass by spoofing in Azure DevTest Labs allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.1 | EPSS 1.2%</description>
 </item>
 <item>
 <title>CVE-2026-70305 Microsoft azure portal: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Azure Portal allows...</title>
@@ -524,7 +532,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <guid isPermaLink="false">CVE-2026-70305</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Azure Portal allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.6 | EPSS 0.8%</description>
+<description>Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Azure Portal allows an unauthorized attacker to perform spoofing over a network. | CVSS 9.6 | EPSS 1.2%</description>
 </item>
 <item>
 <title>CVE-2026-109480 Microsoft profile data roaming service: Server-side request forgery in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate...</title>
@@ -566,7 +574,7 @@ VMware Telco Cloud Infrastructure 3.0: fixed in KB463501 | CVSS 9.8 | Known expl
 <category>Application Platforms</category>
 <description>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
 Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).
-Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116). | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 13.8%</description>
+Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116). | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 74.6%</description>
 </item>
 <item>
 <title>CVE-2026-132891 JetBrains teamcity: In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution was possible via external pull...</title>
@@ -588,7 +596,7 @@ This is the same vulnerability as CVE-2026-82384, which listed only Apache Rolle
 
 Users are recommended to upgrade to Apache Roller 6.1.6 or later, which disables the extension types and rejects XML-RPC requests when the XML-RPC feature is disabled.
 
-Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; to &quot;false&quot; in WEB-INF/web.xml, or remove the &quot;/roller-services/xmlrpc&quot; servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 51.8%</description>
+Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; to &quot;false&quot; in WEB-INF/web.xml, or remove the &quot;/roller-services/xmlrpc&quot; servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 62.2%</description>
 </item>
 <item>
 <title>CVE-2026-130968 Microsoft windows: Use after free in Views in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker...</title>
@@ -604,7 +612,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <guid isPermaLink="false">CVE-2026-109795</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver does not perform necessary authorization checks and lacks sufficient input validation in certain remote-enabled functionality. An attacker with low privileges could send specially crafted input through a remote interface to inject and execute arbitrary code within the affected system. Successful exploitation could extend the attacker&apos;s reach beyond the vulnerable component, resulting in a high impact on confidentiality, integrity and availability. | CVSS 9.9 | EPSS 0.5%</description>
+<description>SAP NetWeaver does not perform necessary authorization checks and lacks sufficient input validation in certain remote-enabled functionality. An attacker with low privileges could send specially crafted input through a remote interface to inject and execute arbitrary code within the affected system. Successful exploitation could extend the attacker&apos;s reach beyond the vulnerable component, resulting in a high impact on confidentiality, integrity and availability. | CVSS 9.9 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-109798 SAP businessobjects: SAP BusinessObjects Business Intelligence Platform (Web Intelligence) does not properly restrict external...</title>
@@ -636,7 +644,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <guid isPermaLink="false">CVE-2026-76964</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>ERP &amp; Business Apps</category>
-<description>SAP NetWeaver Application Server ABAP does not sufficiently validate certain network input processed by an internal component. An unauthenticated attacker could send specially crafted network traffic to trigger a memory corruption condition in the affected functionality. Successful exploitation could allow the attacker to execute arbitrary code and fully compromise the system, resulting in a high impact on confidentiality, integrity and availability of the system. | CVSS 10 | EPSS 1.0%</description>
+<description>SAP NetWeaver Application Server ABAP does not sufficiently validate certain network input processed by an internal component. An unauthenticated attacker could send specially crafted network traffic to trigger a memory corruption condition in the affected functionality. Successful exploitation could allow the attacker to execute arbitrary code and fully compromise the system, resulting in a high impact on confidentiality, integrity and availability of the system. | CVSS 10 | EPSS 1.7%</description>
 </item>
 <item>
 <title>CVE-2026-76965 SAP netweaver: SAP NetWeaver Application Server ABAP and ABAP Platform does not perform necessary authorization checks for...</title>
@@ -748,7 +756,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <guid isPermaLink="false">CVE-2026-95962</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Use after free in Windows Virtual Filtering Platform (VFP) allows an unauthorized attacker to execute code over a network. | CVSS 9 | EPSS 0.7%</description>
+<description>Use after free in Windows Virtual Filtering Platform (VFP) allows an unauthorized attacker to execute code over a network. | CVSS 9 | EPSS 0.8%</description>
 </item>
 <item>
 <title>CVE-2026-112967 Microsoft windows: Heap-based buffer overflow in Windows Xbox Live Networking Service allows an unauthorized attacker to execute...</title>
@@ -780,7 +788,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <guid isPermaLink="false">CVE-2026-119958</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out-of-bounds write in Windows LDAP - Lightweight Directory Access Protocol allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 1.6%</description>
+<description>Out-of-bounds write in Windows LDAP - Lightweight Directory Access Protocol allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.4%</description>
 </item>
 <item>
 <title>CVE-2026-116928 Microsoft windows: Out-of-bounds write in Microsoft Windows Search Component allows an unauthorized attacker to execute code...</title>
@@ -837,14 +845,6 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.2%</description>
-</item>
-<item>
-<title>CVE-2026-121355 Microsoft windows: Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121355</link>
-<guid isPermaLink="false">CVE-2026-121355</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to gain elevated access to sensitive information or functionality. Exploitation of this issue does not require user interaction. | CVSS 9.1 | EPSS 0.9%</description>
 </item>
 </channel>
 </rss>

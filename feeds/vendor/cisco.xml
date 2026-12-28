@@ -42,7 +42,7 @@ Cisco has released software updates that address this vulnerability There are no
 <category>Email &amp; Collaboration</category>
 <description>A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.
 
-This vulnerability is due to improper handling of email attachments when the file reputation service is enabled. An attacker could exploit this vulnerability by sending an email that contains a crafted attachment through an affected device. A successful exploit could allow the attacker to write arbitrary files and execute commands with&amp;nbsp;root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-10-14) | EPSS 6.6%</description>
+This vulnerability is due to improper handling of email attachments when the file reputation service is enabled. An attacker could exploit this vulnerability by sending an email that contains a crafted attachment through an affected device. A successful exploit could allow the attacker to write arbitrary files and execute commands with&amp;nbsp;root privileges on the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-10-14) | EPSS 6.5%</description>
 </item>
 <item>
 <title>CVE-2026-76504 Cisco catalyst sd-wan manager: A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could...</title>
@@ -112,7 +112,7 @@ This vulnerability is due to insufficient validation of certain parameters that 
 <category>Identity &amp; Directory</category>
 <description>A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote attacker to bypass authentication.
 
-This vulnerability is due to insufficient authentication control on an API endpoint. An attacker could exploit this vulnerability by sending a crafted request to an affected API endpoint. A successful exploit could allow the attacker to gain unauthorized access to the affected device by bypassing the web-based management interface. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-16) | EPSS 76.0%</description>
+This vulnerability is due to insufficient authentication control on an API endpoint. An attacker could exploit this vulnerability by sending a crafted request to an affected API endpoint. A successful exploit could allow the attacker to gain unauthorized access to the affected device by bypassing the web-based management interface. | CVSS 10 | Known exploited (CISA KEV, added 2026-09-16) | EPSS 78.7%</description>
 </item>
 <item>
 <title>CVE-2026-76461 Cisco asyncos: A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an...</title>

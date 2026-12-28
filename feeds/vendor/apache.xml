@@ -183,7 +183,7 @@
 
 This issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
 
-Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 8.8 | EPSS 2.1%</description>
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 8.8 | EPSS 2.2%</description>
 </item>
 <item>
 <title>CVE-2026-133640 Apache struts: Asymmetric resource consumption (amplification) vulnerability in Apache Struts.</title>
@@ -195,7 +195,7 @@ Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the iss
 
 This issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
 
-Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 7.5 | EPSS 1.6%</description>
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 7.5 | EPSS 1.5%</description>
 </item>
 <item>
 <title>CVE-2026-133641 Apache struts: Asymmetric resource consumption (amplification) vulnerability in Apache Struts.</title>
@@ -255,7 +255,7 @@ Users are recommended to upgrade to version 6.10.0, which fixes the issue. | CVS
 
 This issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.
 
-Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 8.8 | EPSS 0.6%</description>
+Users are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue. | CVSS 8.8 | EPSS 0.5%</description>
 </item>
 <item>
 <title>CVE-2026-105966 Apache camel: Missing Authorization vulnerability in Apache Camel Undertow component.</title>
@@ -309,7 +309,7 @@ This is the same vulnerability as CVE-2026-82384, which listed only Apache Rolle
 
 Users are recommended to upgrade to Apache Roller 6.1.6 or later, which disables the extension types and rejects XML-RPC requests when the XML-RPC feature is disabled.
 
-Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; to &quot;false&quot; in WEB-INF/web.xml, or remove the &quot;/roller-services/xmlrpc&quot; servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 51.8%</description>
+Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; to &quot;false&quot; in WEB-INF/web.xml, or remove the &quot;/roller-services/xmlrpc&quot; servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-20) | EPSS 62.2%</description>
 </item>
 <item>
 <title>CVE-2026-119618 Apache http server: Concurrent Execution using Shared Resource with Improper Synchronization vulnerability in Apache HTTP...</title>
@@ -320,7 +320,7 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <description>Concurrent Execution using Shared Resource with Improper Synchronization vulnerability in Apache HTTP Server&apos;s mod_http2 in assign_headers() can lead to RCE.
 
 This issue affects Apache HTTP Server: from 2.4.55 through 2.4.70.
-Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42. | CVSS 8.1 | EPSS 28.2%</description>
+Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42. | CVSS 8.1 | EPSS 33.5%</description>
 </item>
 <item>
 <title>CVE-2026-90436 Apache axis: ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows...</title>
@@ -388,7 +388,7 @@ As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such
 <guid isPermaLink="false">CVE-2026-82916</guid>
 <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>Missing Authorization in XmlDsDump in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated attacker holding only the webtools base permissions (OFBTOOLS_VIEW, WEBTOOLS_VIEW) — explicitly not the ENTITY_MAINT permission the export feature declares and visibly refuses to render for — to export the contents of any database entity, including UserLogin with its currentPassword hashes, to any filesystem path the OFBiz process can write, including a web-served docroot, and to create arbitrary directories or truncate arbitrary existing files at those paths, because the XmlDsDump screen action writes the requested entity data via new FileOutputStream on unvalidated outpath and filename request parameters before the screen&apos;s ENTITY_MAINT permission check runs, unlike the equivalent Java service entityExportAll, which enforces both a permission check and a file-path allow-list. Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 7.1 | EPSS 0.6%</description>
+<description>Missing Authorization in XmlDsDump in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated attacker holding only the webtools base permissions (OFBTOOLS_VIEW, WEBTOOLS_VIEW) — explicitly not the ENTITY_MAINT permission the export feature declares and visibly refuses to render for — to export the contents of any database entity, including UserLogin with its currentPassword hashes, to any filesystem path the OFBiz process can write, including a web-served docroot, and to create arbitrary directories or truncate arbitrary existing files at those paths, because the XmlDsDump screen action writes the requested entity data via new FileOutputStream on unvalidated outpath and filename request parameters before the screen&apos;s ENTITY_MAINT permission check runs, unlike the equivalent Java service entityExportAll, which enforces both a permission check and a file-path allow-list. Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 7.1 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-82960 Apache ofbiz: Improper Control of Generation of Code (&apos;Code Injection&apos;) in ModelFormField in the Apache OFBiz cms plugin...</title>
@@ -419,7 +419,7 @@ The described vulnerability was discovered independantly twice, with each having
 
 
 
-Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 9.8 | EPSS 2.0%</description>
+Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 9.8 | EPSS 2.2%</description>
 </item>
 <item>
 <title>CVE-2026-84183 Apache ofbiz: Incorrect Authorization in the updateLayout simple-method in...</title>
@@ -435,7 +435,7 @@ Users are recommended to upgrade to version 24.09.08, which fixes this issue. | 
 <guid isPermaLink="false">CVE-2026-85627</guid>
 <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>Improper Neutralization of Special Elements Used in a Template Engine (&apos;Server-Side Template Injection&apos;) in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated attacker holding only a stock non-administrative account to execute arbitrary operating system commands as the OFBiz process user, by using the updateLayoutImage event, which writes DataResource fields with no permission check, to retype an attacker-created DataResource as an FTL template evaluating its own primary key, then using the resulting FreeMarker evaluation to plant an OFBiz Form Widget whose use-when attribute runs unsandboxed Groovy. Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 8.8 | EPSS 0.5%</description>
+<description>Improper Neutralization of Special Elements Used in a Template Engine (&apos;Server-Side Template Injection&apos;) in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated attacker holding only a stock non-administrative account to execute arbitrary operating system commands as the OFBiz process user, by using the updateLayoutImage event, which writes DataResource fields with no permission check, to retype an attacker-created DataResource as an FTL template evaluating its own primary key, then using the resulting FreeMarker evaluation to plant an OFBiz Form Widget whose use-when attribute runs unsandboxed Groovy. Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 8.8 | EPSS 0.6%</description>
 </item>
 <item>
 <title>CVE-2026-92887 Apache ofbiz: Incorrect default value in the REST API framework&apos;s .rest.xml definition parser (ModelApiReader) in Apache...</title>
@@ -445,7 +445,7 @@ Users are recommended to upgrade to version 24.09.08, which fixes this issue. | 
 <category>Application Platforms</category>
 <description>Incorrect default value in the REST API framework&apos;s .rest.xml definition parser (ModelApiReader) in Apache OFBiz through 24.09.07 on all platforms allows a remote, unauthenticated attacker to invoke a REST API operation without providing valid credentials via a .rest.xml resource or operation definition that omits the auth attribute, which ModelApiReader incorrectly resolves to false instead of the true default declared by rest-api.xsd.
 
-Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 7.3 | EPSS 0.6%</description>
+Users are recommended to upgrade to version 24.09.08, which fixes this issue. | CVSS 7.3 | EPSS 0.7%</description>
 </item>
 <item>
 <title>CVE-2026-90628 Apache openoffice: An uncontrolled memory access in the PDF export code of Apache OpenOffice versions through 4.1.16 allows a...</title>
@@ -813,7 +813,7 @@ Users are recommended to upgrade to versions 2.23.6, 2.22.5, or 2.20.18 which fi
 
 This issue affects Apache Struts: from 2.0.0 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.11.0, from 7.0.0 through 7.3.0.
 
-Users are recommended to upgrade to version 6.12.0 or 7.4.0, which fixes the issue. | CVSS 9.8 | EPSS 1.7%</description>
+Users are recommended to upgrade to version 6.12.0 or 7.4.0, which fixes the issue. | CVSS 9.8 | EPSS 2.5%</description>
 </item>
 <item>
 <title>CVE-2026-104712 Apache struts: Asymmetric resource consumption (amplification) vulnerability in Apache Struts.</title>
@@ -825,7 +825,7 @@ Users are recommended to upgrade to version 6.12.0 or 7.4.0, which fixes the iss
 
 This issue affects Apache Struts: from 2.5.14 through 2.5.33, from 6.0.0 through 6.11.0, from 7.0.0 through 7.3.0.
 
-Users are recommended to upgrade to version 6.12.0 or 7.4.0, which fixes the issue. | CVSS 7.5 | EPSS 0.8%</description>
+Users are recommended to upgrade to version 6.12.0 or 7.4.0, which fixes the issue. | CVSS 7.5 | EPSS 1.4%</description>
 </item>
 <item>
 <title>CVE-2026-104714 Apache struts: Concurrent execution using shared resource with improper synchronization (&apos;race condition&apos;) vulnerability in...</title>

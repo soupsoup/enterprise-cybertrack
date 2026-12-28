@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-103406</guid>
 <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-25) | EPSS 1.8%</description>
+<description>An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-11-25) | EPSS 1.9%</description>
 </item>
 <item>
 <title>CVE-2026-101986 Juniper junos os evolved: An  Improper Authentication vulnerability in J-Web of Juniper Networks Junos OS and Junos OS Evolved allows...</title>
