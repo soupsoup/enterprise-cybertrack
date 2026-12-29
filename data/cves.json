@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:25:52.305Z",
+ "generated": "2026-12-29T13:37:30.577Z",
  "cves": [
   {
    "id": "CVE-2026-125457",
@@ -18,6 +18,187 @@
     }
    ],
    "epss": 0.01235
+  },
+  {
+   "id": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "sma8200v",
+   "category": "Application Platforms",
+   "cvss": 9.8,
+   "kev": true,
+   "published": "2026-12-17",
+   "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has...",
+   "summary": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+   "affects": [
+    {
+     "vendor": "SonicWall",
+     "product": "sma8200v",
+     "from": "12.4.0",
+     "toExcl": "12.4.3-03670"
+    },
+    {
+     "vendor": "SonicWall",
+     "product": "sma7210 firmware",
+     "from": "12.4.0",
+     "toExcl": "12.4.3-03670"
+    },
+    {
+     "vendor": "SonicWall",
+     "product": "sma6210 firmware",
+     "from": "12.4.0",
+     "toExcl": "12.4.3-03670"
+    }
+   ],
+   "kevAdded": "2026-12-28",
+   "epss": 0.01991
+  },
+  {
+   "id": "CVE-2026-109489",
+   "vendor": "Microsoft",
+   "product": "entra id",
+   "category": "Identity & Directory",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to...",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "entra id"
+    }
+   ],
+   "epss": 0.01283
+  },
+  {
+   "id": "CVE-2026-116716",
+   "vendor": "Microsoft",
+   "product": "azure ai foundry",
+   "category": "Cloud & AI Services",
+   "cvss": 8.6,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a...",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure ai foundry"
+    }
+   ],
+   "epss": 0.01668
+  },
+  {
+   "id": "CVE-2026-122186",
+   "vendor": "Microsoft",
+   "product": "dataverse",
+   "category": "Cloud & AI Services",
+   "cvss": 9.3,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse...",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "dataverse"
+    }
+   ],
+   "epss": 0.01029
+  },
+  {
+   "id": "CVE-2026-124115",
+   "vendor": "Microsoft",
+   "product": "365 copilot",
+   "category": "Cloud & AI Services",
+   "cvss": 8.6,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose...",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 copilot"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "365 copilot chat"
+    }
+   ],
+   "epss": 0.0176
+  },
+  {
+   "id": "CVE-2026-124132",
+   "vendor": "Microsoft",
+   "product": "365 copilot",
+   "category": "Cloud & AI Services",
+   "cvss": 8.2,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an...",
+   "summary": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "365 copilot"
+    }
+   ],
+   "epss": 0.00909
+  },
+  {
+   "id": "CVE-2026-125148",
+   "vendor": "Microsoft",
+   "product": "purview ediscovery",
+   "category": "Application Platforms",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges...",
+   "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "purview ediscovery"
+    }
+   ],
+   "epss": 0.01821
+  },
+  {
+   "id": "CVE-2026-136560",
+   "vendor": "Microsoft",
+   "product": "azure synapse",
+   "category": "Cloud & AI Services",
+   "cvss": 7.4,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows...",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "azure synapse"
+    }
+   ],
+   "epss": 0.01205
+  },
+  {
+   "id": "CVE-2026-139928",
+   "vendor": "Microsoft",
+   "product": "exchange online",
+   "category": "Email & Collaboration",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-17",
+   "title": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker...",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "exchange online"
+    }
+   ],
+   "epss": 0.00585
   },
   {
    "id": "CVE-2026-131524",
@@ -225,6 +406,25 @@
    "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
    "affects": [],
    "epss": 0.00642
+  },
+  {
+   "id": "CVE-2026-145713",
+   "vendor": "Microsoft",
+   "product": "autoupdate",
+   "category": "Application Platforms",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-15",
+   "title": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges...",
+   "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "autoupdate",
+     "toExcl": "4.86"
+    }
+   ],
+   "epss": 0.0049
   },
   {
    "id": "CVE-2026-105519",
@@ -16243,6 +16443,987 @@
     }
    ],
    "epss": 0.00701
+  },
+  {
+   "id": "CVE-2026-132566",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.03037
+  },
+  {
+   "id": "CVE-2026-134149",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate...",
+   "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00243
+  },
+  {
+   "id": "CVE-2026-134152",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight...",
+   "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00238
+  },
+  {
+   "id": "CVE-2026-135349",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.0054
+  },
+  {
+   "id": "CVE-2026-135351",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an...",
+   "summary": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an adjacent network.",
+   "affects": [],
+   "epss": 0.00846
+  },
+  {
+   "id": "CVE-2026-135353",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 9.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+   "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.05589
+  },
+  {
+   "id": "CVE-2026-135354",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges...",
+   "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [],
+   "epss": 0.01666
+  },
+  {
+   "id": "CVE-2026-136557",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges...",
+   "summary": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00486
+  },
+  {
+   "id": "CVE-2026-136563",
+   "vendor": "Microsoft",
+   "product": "visual studio 2022",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00286
+  },
+  {
+   "id": "CVE-2026-136564",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00243
+  },
+  {
+   "id": "CVE-2026-136565",
+   "vendor": "Microsoft",
+   "product": "visual studio 2022",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00258
+  },
+  {
+   "id": "CVE-2026-136569",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-136571",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-136573",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00469
+  },
+  {
+   "id": "CVE-2026-136574",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-136575",
+   "vendor": "Microsoft",
+   "product": "visual studio 2026",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Time-of-check time-of-use (toctou) race condition in Visual Studio allows an authorized attacker to elevate...",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00386
+  },
+  {
+   "id": "CVE-2026-136577",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Visual Studio...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00428
+  },
+  {
+   "id": "CVE-2026-136578",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00469
+  },
+  {
+   "id": "CVE-2026-136579",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00469
+  },
+  {
+   "id": "CVE-2026-136582",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00514
+  },
+  {
+   "id": "CVE-2026-137213",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "summary": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00503
+  },
+  {
+   "id": "CVE-2026-137222",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00503
+  },
+  {
+   "id": "CVE-2026-137223",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Access Connection Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00386
+  },
+  {
+   "id": "CVE-2026-139915",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to...",
+   "summary": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.01527
+  },
+  {
+   "id": "CVE-2026-139917",
+   "vendor": "Microsoft",
+   "product": "exchange server subscription edition",
+   "category": "Email & Collaboration",
+   "cvss": 7.4,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to elevate...",
+   "summary": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to elevate privileges over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "exchange server subscription edition",
+     "toExcl": "15.02.2956.006"
+    }
+   ],
+   "epss": 0.0122
+  },
+  {
+   "id": "CVE-2026-139920",
+   "vendor": "Microsoft",
+   "product": "teams software development kit",
+   "category": "Email & Collaboration",
+   "cvss": 8.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose...",
+   "summary": "Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose information over a network.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "teams software development kit",
+     "toExcl": "1.7.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "teams software development kit",
+     "toExcl": "1.8.3"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "teams software development kit",
+     "toExcl": "1.11.1"
+    }
+   ],
+   "epss": 0.00823
+  },
+  {
+   "id": "CVE-2026-139924",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Heap-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00658
+  },
+  {
+   "id": "CVE-2026-139926",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00564
+  },
+  {
+   "id": "CVE-2026-139927",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00564
+  },
+  {
+   "id": "CVE-2026-141566",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-141567",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00469
+  },
+  {
+   "id": "CVE-2026-141568",
+   "vendor": "Microsoft",
+   "product": "visual studio 2017",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2017",
+     "from": "15.9",
+     "toExcl": "15.9.86"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2019",
+     "from": "16.11.0",
+     "toExcl": "16.11.64"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.0052
+  },
+  {
+   "id": "CVE-2026-141569",
+   "vendor": "Microsoft",
+   "product": "visual studio 2022",
+   "category": "Developer Tools & Libraries",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2022",
+     "from": "17.14.0",
+     "toExcl": "17.14.46"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.11.0",
+     "toExcl": "18.11.5"
+    },
+    {
+     "vendor": "Microsoft",
+     "product": "visual studio 2026",
+     "from": "18.12.0",
+     "toExcl": "18.12.2"
+    }
+   ],
+   "epss": 0.00453
+  },
+  {
+   "id": "CVE-2026-142663",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an authorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00333
+  },
+  {
+   "id": "CVE-2026-142664",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00276
   },
   {
    "id": "CVE-2026-145693",

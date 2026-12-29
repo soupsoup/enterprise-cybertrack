@@ -6,6 +6,30 @@
 <description>Newly published critical (CVSS 9.0+) enterprise vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/critical.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-152654 SonicWall sma8200v: The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-28) | EPSS 2.0%</description>
+</item>
+<item>
+<title>CVE-2026-122186 Microsoft dataverse: Improper neutralization of special elements used in an sql command (&apos;sql injection&apos;) in Microsoft Dataverse...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-122186</link>
+<guid isPermaLink="false">CVE-2026-122186</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<category>Cloud &amp; AI Services</category>
+<description>Improper neutralization of special elements used in an sql command (&apos;sql injection&apos;) in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.3 | EPSS 1.0%</description>
+</item>
+<item>
+<title>CVE-2026-125148 Microsoft purview ediscovery: Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-125148</link>
+<guid isPermaLink="false">CVE-2026-125148</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | EPSS 1.8%</description>
+</item>
+<item>
 <title>CVE-2026-131524 Cisco adaptive security appliance software: A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-131524</link>
 <guid isPermaLink="false">CVE-2026-131524</guid>
@@ -278,6 +302,22 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
 <description>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.8%</description>
+</item>
+<item>
+<title>CVE-2026-132566 Microsoft windows: Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-132566</link>
+<guid isPermaLink="false">CVE-2026-132566</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 3.0%</description>
+</item>
+<item>
+<title>CVE-2026-135353 Microsoft windows: Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-135353</link>
+<guid isPermaLink="false">CVE-2026-135353</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<category>Windows &amp; Endpoint</category>
+<description>Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 5.6%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>
@@ -805,46 +845,6 @@ Users who cannot upgrade right away should set &quot;enabledForExtensions&quot; 
 <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
 <description>Authentication bypass using an alternate path or channel in Windows Kerberos allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.8 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-121349 Microsoft windows: Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121349</link>
-<guid isPermaLink="false">CVE-2026-121349</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to gain elevated access or control over the victim&apos;s account or session. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.6 | EPSS 1.3%</description>
-</item>
-<item>
-<title>CVE-2026-121351 Microsoft windows: Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121351</link>
-<guid isPermaLink="false">CVE-2026-121351</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 10 | EPSS 1.2%</description>
-</item>
-<item>
-<title>CVE-2026-121352 Microsoft windows: Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121352</link>
-<guid isPermaLink="false">CVE-2026-121352</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to gain unauthorized access to sensitive resources. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 10 | EPSS 0.9%</description>
-</item>
-<item>
-<title>CVE-2026-121353 Microsoft windows: Adobe Connect is affected by an Improper Neutralization of CRLF Sequences (&apos;CRLF Injection&apos;) vulnerability...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121353</link>
-<guid isPermaLink="false">CVE-2026-121353</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Improper Neutralization of CRLF Sequences (&apos;CRLF Injection&apos;) vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim&apos;s account or session. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 10 | EPSS 1.1%</description>
-</item>
-<item>
-<title>CVE-2026-121354 Microsoft windows: Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path...</title>
-<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-121354</link>
-<guid isPermaLink="false">CVE-2026-121354</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-<category>Windows &amp; Endpoint</category>
-<description>Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed. | CVSS 9.9 | EPSS 1.2%</description>
 </item>
 </channel>
 </rss>

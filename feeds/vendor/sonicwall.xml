@@ -6,6 +6,14 @@
 <description>High and critical SonicWall vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/sonicwall.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-152654 SonicWall sma8200v: The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has...</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<category>Application Platforms</category>
+<description>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-28) | EPSS 2.0%</description>
+</item>
+<item>
 <title>CVE-2026-19868 SonicWall sonicos: An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials...</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-19868</link>
 <guid isPermaLink="false">CVE-2026-19868</guid>
