@@ -11,7 +11,7 @@
 <guid isPermaLink="false">CVE-2026-152654</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 <category>Application Platforms</category>
-<description>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-28) | EPSS 2.0%</description>
+<description>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system. | CVSS 9.8 | Known exploited (CISA KEV, added 2026-12-28) | EPSS 2.7%</description>
 </item>
 <item>
 <title>CVE-2026-122186 Microsoft dataverse: Improper neutralization of special elements used in an sql command (&apos;sql injection&apos;) in Microsoft Dataverse...</title>
@@ -19,7 +19,7 @@
 <guid isPermaLink="false">CVE-2026-122186</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Improper neutralization of special elements used in an sql command (&apos;sql injection&apos;) in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.3 | EPSS 1.0%</description>
+<description>Improper neutralization of special elements used in an sql command (&apos;sql injection&apos;) in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network. | CVSS 9.3 | EPSS 1.2%</description>
 </item>
 <item>
 <title>CVE-2026-125148 Microsoft purview ediscovery: Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges...</title>
@@ -301,7 +301,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-141666</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Cloud &amp; AI Services</category>
-<description>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.8%</description>
+<description>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 2.7%</description>
 </item>
 <item>
 <title>CVE-2026-132566 Microsoft windows: Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.</title>
@@ -317,7 +317,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 <guid isPermaLink="false">CVE-2026-135353</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
 <category>Windows &amp; Endpoint</category>
-<description>Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 5.6%</description>
+<description>Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network. | CVSS 9.8 | EPSS 5.5%</description>
 </item>
 <item>
 <title>CVE-2026-145693 Microsoft exchange server: Improper neutralization of input during web page generation (&apos;cross-site scripting&apos;) in Microsoft Exchange...</title>

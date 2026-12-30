@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:37:30.577Z",
+ "generated": "2026-12-30T12:54:50.564Z",
  "cves": [
   {
    "id": "CVE-2026-125457",
@@ -17,7 +17,7 @@
      "product": "365 copilot"
     }
    ],
-   "epss": 0.01235
+   "epss": 0.01551
   },
   {
    "id": "CVE-2026-152654",
@@ -50,7 +50,7 @@
     }
    ],
    "kevAdded": "2026-12-28",
-   "epss": 0.01991
+   "epss": 0.02665
   },
   {
    "id": "CVE-2026-109489",
@@ -68,7 +68,7 @@
      "product": "entra id"
     }
    ],
-   "epss": 0.01283
+   "epss": 0.01426
   },
   {
    "id": "CVE-2026-116716",
@@ -86,7 +86,7 @@
      "product": "azure ai foundry"
     }
    ],
-   "epss": 0.01668
+   "epss": 0.01632
   },
   {
    "id": "CVE-2026-122186",
@@ -104,7 +104,7 @@
      "product": "dataverse"
     }
    ],
-   "epss": 0.01029
+   "epss": 0.01167
   },
   {
    "id": "CVE-2026-124115",
@@ -126,7 +126,7 @@
      "product": "365 copilot chat"
     }
    ],
-   "epss": 0.0176
+   "epss": 0.01722
   },
   {
    "id": "CVE-2026-124132",
@@ -144,7 +144,7 @@
      "product": "365 copilot"
     }
    ],
-   "epss": 0.00909
+   "epss": 0.01111
   },
   {
    "id": "CVE-2026-125148",
@@ -162,7 +162,7 @@
      "product": "purview ediscovery"
     }
    ],
-   "epss": 0.01821
+   "epss": 0.01783
   },
   {
    "id": "CVE-2026-136560",
@@ -180,7 +180,7 @@
      "product": "azure synapse"
     }
    ],
-   "epss": 0.01205
+   "epss": 0.01179
   },
   {
    "id": "CVE-2026-139928",
@@ -198,7 +198,7 @@
      "product": "exchange online"
     }
    ],
-   "epss": 0.00585
+   "epss": 0.00572
   },
   {
    "id": "CVE-2026-131524",
@@ -389,7 +389,8 @@
     {
      "vendor": "Microsoft",
      "product": "windows admin center",
-     "toExcl": "2.8.1.6"
+     "from": "1809",
+     "toExcl": "2610"
     }
    ],
    "epss": 0.01757
@@ -424,7 +425,7 @@
      "toExcl": "4.86"
     }
    ],
-   "epss": 0.0049
+   "epss": 0.00479
   },
   {
    "id": "CVE-2026-105519",
@@ -468,7 +469,7 @@
     }
    ],
    "kevAdded": "2026-12-10",
-   "epss": 0.99906
+   "epss": 0.98558
   },
   {
    "id": "CVE-2026-139933",
@@ -13651,8 +13652,8 @@
    "cvss": 8.8,
    "kev": false,
    "published": "2026-12-08",
-   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
    "affects": [
     {
      "vendor": "Microsoft",
@@ -15628,7 +15629,7 @@
    "title": "Out-of-bounds write in Windows EAP-TTLS allows an unauthorized attacker to execute code over an adjacent...",
    "summary": "Out-of-bounds write in Windows EAP-TTLS allows an unauthorized attacker to execute code over an adjacent network.",
    "affects": [],
-   "epss": 0.0047
+   "epss": 0.0046
   },
   {
    "id": "CVE-2026-132565",
@@ -15641,7 +15642,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Wi-Fi...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Wi-Fi Direct Services Connection Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00208
+   "epss": 0.00203
   },
   {
    "id": "CVE-2026-141565",
@@ -15685,7 +15686,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00469
+   "epss": 0.00458
   },
   {
    "id": "CVE-2026-141575",
@@ -15871,7 +15872,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00333
+   "epss": 0.00325
   },
   {
    "id": "CVE-2026-141584",
@@ -15897,7 +15898,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-141666",
@@ -15916,7 +15917,7 @@
      "toExcl": "16.0.20729.20036"
     }
    ],
-   "epss": 0.02758
+   "epss": 0.02699
   },
   {
    "id": "CVE-2026-141667",
@@ -15935,7 +15936,7 @@
      "toExcl": "16.0.20729.20036"
     }
    ],
-   "epss": 0.00785
+   "epss": 0.00768
   },
   {
    "id": "CVE-2026-141668",
@@ -15954,7 +15955,7 @@
      "toExcl": "16.0.20729.20036"
     }
    ],
-   "epss": 0.00785
+   "epss": 0.00768
   },
   {
    "id": "CVE-2026-141669",
@@ -15973,7 +15974,7 @@
      "toExcl": "16.0.20729.20036"
     }
    ],
-   "epss": 0.00333
+   "epss": 0.00325
   },
   {
    "id": "CVE-2026-141670",
@@ -15992,7 +15993,7 @@
      "toExcl": "16.0.20729.20036"
     }
    ],
-   "epss": 0.0095
+   "epss": 0.00929
   },
   {
    "id": "CVE-2026-141671",
@@ -16018,7 +16019,7 @@
      "product": "office 2024"
     }
    ],
-   "epss": 0.00951
+   "epss": 0.0093
   },
   {
    "id": "CVE-2026-141674",
@@ -16455,7 +16456,7 @@
    "title": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
    "summary": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.03037
+   "epss": 0.02973
   },
   {
    "id": "CVE-2026-134149",
@@ -16468,7 +16469,7 @@
    "title": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate...",
    "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00243
+   "epss": 0.00238
   },
   {
    "id": "CVE-2026-134152",
@@ -16481,7 +16482,7 @@
    "title": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight...",
    "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00238
+   "epss": 0.00233
   },
   {
    "id": "CVE-2026-135349",
@@ -16494,7 +16495,7 @@
    "title": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.0054
+   "epss": 0.00527
   },
   {
    "id": "CVE-2026-135351",
@@ -16507,7 +16508,7 @@
    "title": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an...",
    "summary": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an adjacent network.",
    "affects": [],
-   "epss": 0.00846
+   "epss": 0.00828
   },
   {
    "id": "CVE-2026-135353",
@@ -16520,7 +16521,7 @@
    "title": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
    "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.05589
+   "epss": 0.05471
   },
   {
    "id": "CVE-2026-135354",
@@ -16533,7 +16534,7 @@
    "title": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges...",
    "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
    "affects": [],
-   "epss": 0.01666
+   "epss": 0.0163
   },
   {
    "id": "CVE-2026-136557",
@@ -16546,7 +16547,7 @@
    "title": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges...",
    "summary": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00486
+   "epss": 0.00475
   },
   {
    "id": "CVE-2026-136563",
@@ -17001,7 +17002,7 @@
    "title": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00514
+   "epss": 0.00503
   },
   {
    "id": "CVE-2026-137213",
@@ -17014,7 +17015,7 @@
    "title": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "summary": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00503
+   "epss": 0.00491
   },
   {
    "id": "CVE-2026-137222",
@@ -17027,7 +17028,7 @@
    "title": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00503
+   "epss": 0.00491
   },
   {
    "id": "CVE-2026-137223",
@@ -17040,7 +17041,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Access Connection Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00386
+   "epss": 0.00377
   },
   {
    "id": "CVE-2026-139915",
@@ -17053,7 +17054,7 @@
    "title": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to...",
    "summary": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.01527
+   "epss": 0.01495
   },
   {
    "id": "CVE-2026-139917",
@@ -17072,7 +17073,7 @@
      "toExcl": "15.02.2956.006"
     }
    ],
-   "epss": 0.0122
+   "epss": 0.01194
   },
   {
    "id": "CVE-2026-139920",
@@ -17101,7 +17102,7 @@
      "toExcl": "1.11.1"
     }
    ],
-   "epss": 0.00823
+   "epss": 0.00982
   },
   {
    "id": "CVE-2026-139924",
@@ -17189,7 +17190,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00564
+   "epss": 0.00551
   },
   {
    "id": "CVE-2026-139927",
@@ -17233,7 +17234,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00564
+   "epss": 0.00551
   },
   {
    "id": "CVE-2026-141566",
@@ -17410,7 +17411,7 @@
    "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an authorized attacker to elevate...",
    "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00333
+   "epss": 0.00325
   },
   {
    "id": "CVE-2026-142664",
@@ -17423,7 +17424,117 @@
    "title": "Use after free in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00276
+   "epss": 0.0027
+  },
+  {
+   "id": "CVE-2026-122199",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.1,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an...",
+   "summary": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
+   "affects": [],
+   "epss": 0.01637
+  },
+  {
+   "id": "CVE-2026-125530",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-125546",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Integer underflow (wrap or wraparound) in Microsoft User Experience Virtualization (UE-V) allows an...",
+   "summary": "Integer underflow (wrap or wraparound) in Microsoft User Experience Virtualization (UE-V) allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00388
+  },
+  {
+   "id": "CVE-2026-125604",
+   "vendor": "Microsoft",
+   "product": "windows server",
+   "category": "Windows & Endpoint",
+   "cvss": 7.5,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in DNS Server...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in DNS Server allows an authorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.00566
+  },
+  {
+   "id": "CVE-2026-126514",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update...",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00235
+  },
+  {
+   "id": "CVE-2026-126515",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+   "summary": "Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+   "affects": [],
+   "epss": 0.0095
+  },
+  {
+   "id": "CVE-2026-128180",
+   "vendor": "Microsoft",
+   "product": "windows",
+   "category": "Windows & Endpoint",
+   "cvss": 7,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+   "affects": [],
+   "epss": 0.00307
+  },
+  {
+   "id": "CVE-2026-131676",
+   "vendor": "Microsoft",
+   "product": "windows app",
+   "category": "Windows & Endpoint",
+   "cvss": 8.8,
+   "kev": false,
+   "published": "2026-12-08",
+   "title": "Heap-based buffer overflow in Windows Remote Desktop Services allows an authorized attacker to elevate...",
+   "summary": "Heap-based buffer overflow in Windows Remote Desktop Services allows an authorized attacker to elevate privileges locally.",
+   "affects": [
+    {
+     "vendor": "Microsoft",
+     "product": "windows app",
+     "toExcl": "2.0.1750.0"
+    }
+   ],
+   "epss": 0.00342
   },
   {
    "id": "CVE-2026-145693",
@@ -38046,7 +38157,7 @@
     }
    ],
    "kevAdded": "2026-11-18",
-   "epss": 0.71864
+   "epss": 0.99476
   },
   {
    "id": "CVE-2026-109928",
