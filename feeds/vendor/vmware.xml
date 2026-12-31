@@ -6,6 +6,24 @@
 <description>High and critical VMware vulnerabilities.</description>
 <atom:link href="https://soupsoup.github.io/enterprise-cybertrack/feeds/vendor/vmware.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>CVE-2026-149566 VMware vcenter server: VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow.</title>
+<link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-149566</link>
+<guid isPermaLink="false">CVE-2026-149566</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<category>Virtualization</category>
+<description>VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.
+VMware vCenter 9.1.x.x: fixed in 9.1.2.0100
+VMware vCenter 9.0.x.x: affected (see advisory for remediation)
+VMware vCenter 8.0: fixed in 8.0 U3n
+VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)
+VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)
+VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)
+VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)
+VMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)
+VMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)
+VMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation) | CVSS 7.2 | Known exploited (CISA KEV, added 2026-12-30) | EPSS 1.3%</description>
+</item>
+<item>
 <title>CVE-2026-123903 VMware cloud foundation: VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.</title>
 <link>https://soupsoup.github.io/enterprise-cybertrack/#cve=CVE-2026-123903</link>
 <guid isPermaLink="false">CVE-2026-123903</guid>

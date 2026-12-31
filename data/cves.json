@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:54:50.564Z",
+ "generated": "2026-12-31T13:12:49.827Z",
  "cves": [
   {
    "id": "CVE-2026-125457",
@@ -50,7 +50,7 @@
     }
    ],
    "kevAdded": "2026-12-28",
-   "epss": 0.02665
+   "epss": 0.02702
   },
   {
    "id": "CVE-2026-109489",
@@ -199,6 +199,55 @@
     }
    ],
    "epss": 0.00572
+  },
+  {
+   "id": "CVE-2026-149566",
+   "vendor": "VMware",
+   "product": "vcenter server",
+   "category": "Virtualization",
+   "cvss": 7.2,
+   "kev": true,
+   "published": "2026-12-17",
+   "title": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow.",
+   "summary": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
+   "affects": [
+    {
+     "vendor": "VMware",
+     "product": "vcenter server",
+     "from": "9.0",
+     "toExcl": "9.0.2.0400"
+    },
+    {
+     "vendor": "VMware",
+     "product": "vcenter server",
+     "from": "9.1",
+     "toExcl": "9.1.2.0100"
+    },
+    {
+     "vendor": "VMware",
+     "product": "vcenter server",
+     "version": "8.0"
+    },
+    {
+     "vendor": "VMware",
+     "product": "cloud foundation",
+     "from": "5.0",
+     "to": "5.2.5"
+    },
+    {
+     "vendor": "VMware",
+     "product": "telco cloud infrastructure",
+     "version": "3.0"
+    },
+    {
+     "vendor": "VMware",
+     "product": "telco cloud platform",
+     "from": "3.0",
+     "to": "5.2"
+    }
+   ],
+   "kevAdded": "2026-12-30",
+   "epss": 0.01263
   },
   {
    "id": "CVE-2026-131524",
@@ -16579,7 +16628,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00286
+   "epss": 0.00279
   },
   {
    "id": "CVE-2026-136564",
@@ -16623,7 +16672,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00243
+   "epss": 0.00238
   },
   {
    "id": "CVE-2026-136565",
@@ -16655,7 +16704,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00258
+   "epss": 0.00252
   },
   {
    "id": "CVE-2026-136569",
@@ -16699,7 +16748,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00508
   },
   {
    "id": "CVE-2026-136571",
@@ -16743,7 +16792,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00508
   },
   {
    "id": "CVE-2026-136573",
@@ -16787,7 +16836,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00469
+   "epss": 0.00458
   },
   {
    "id": "CVE-2026-136574",
@@ -16831,7 +16880,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00508
   },
   {
    "id": "CVE-2026-136575",
@@ -16857,7 +16906,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00386
+   "epss": 0.00377
   },
   {
    "id": "CVE-2026-136577",
@@ -16901,7 +16950,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00428
+   "epss": 0.00418
   },
   {
    "id": "CVE-2026-136578",
@@ -16945,7 +16994,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00469
+   "epss": 0.00458
   },
   {
    "id": "CVE-2026-136579",
@@ -16989,7 +17038,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00469
+   "epss": 0.00458
   },
   {
    "id": "CVE-2026-136582",
@@ -17146,7 +17195,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00658
+   "epss": 0.00642
   },
   {
    "id": "CVE-2026-139926",
@@ -17278,7 +17327,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00508
   },
   {
    "id": "CVE-2026-141567",
@@ -17322,7 +17371,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00469
+   "epss": 0.00458
   },
   {
    "id": "CVE-2026-141568",
@@ -17366,7 +17415,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.0052
+   "epss": 0.00508
   },
   {
    "id": "CVE-2026-141569",
@@ -17398,7 +17447,7 @@
      "toExcl": "18.12.2"
     }
    ],
-   "epss": 0.00453
+   "epss": 0.00443
   },
   {
    "id": "CVE-2026-142663",
@@ -17437,7 +17486,7 @@
    "title": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an...",
    "summary": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
    "affects": [],
-   "epss": 0.01637
+   "epss": 0.01602
   },
   {
    "id": "CVE-2026-125530",
@@ -17450,7 +17499,7 @@
    "title": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-125546",
@@ -17463,7 +17512,7 @@
    "title": "Integer underflow (wrap or wraparound) in Microsoft User Experience Virtualization (UE-V) allows an...",
    "summary": "Integer underflow (wrap or wraparound) in Microsoft User Experience Virtualization (UE-V) allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00388
+   "epss": 0.00379
   },
   {
    "id": "CVE-2026-125604",
@@ -17476,7 +17525,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in DNS Server...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in DNS Server allows an authorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.00566
+   "epss": 0.00567
   },
   {
    "id": "CVE-2026-126514",
@@ -17489,7 +17538,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update...",
    "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00235
+   "epss": 0.0023
   },
   {
    "id": "CVE-2026-126515",
@@ -17502,7 +17551,7 @@
    "title": "Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
    "summary": "Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
    "affects": [],
-   "epss": 0.0095
+   "epss": 0.00929
   },
   {
    "id": "CVE-2026-128180",
@@ -17515,7 +17564,7 @@
    "title": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
    "affects": [],
-   "epss": 0.00307
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-131676",
@@ -17534,7 +17583,7 @@
      "toExcl": "2.0.1750.0"
     }
    ],
-   "epss": 0.00342
+   "epss": 0.00334
   },
   {
    "id": "CVE-2026-145693",
@@ -38157,7 +38206,7 @@
     }
    ],
    "kevAdded": "2026-11-18",
-   "epss": 0.99476
+   "epss": 0.99685
   },
   {
    "id": "CVE-2026-109928",
