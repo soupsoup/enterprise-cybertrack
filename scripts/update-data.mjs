@@ -49,12 +49,15 @@ const cleanProduct = (p) => p
   .replace(/^windows (10|11|server|\d).*$/, (m) => m.startsWith('windows server') ? 'windows server' : 'windows')
   .replace(/^sql server \d+$/, 'sql server');
 
-async function getJson(url, headers = {}, tries = 4) {
+async function getJson(url, headers = {}, tries = 10) {
   for (let i = 0; i < tries; i++) {
-    const r = await fetch(url, { headers });
-    if (r.ok) return r.json();
-    if (![403, 429, 503].includes(r.status)) throw new Error(`${r.status} ${url}`);
-    await sleep(6000 * (i + 1));
+    const r = await fetch(url, { headers }).catch(() => null);
+    if (r?.ok) return r.json();
+    if (r && ![403, 429, 503].includes(r.status)) throw new Error(`${r.status} ${url}`);
+    // Upstream (NVD especially) 503s can last minutes; back off up to ~5 min total.
+    const wait = Math.min(6000 * 2 ** i, 60000);
+    console.log(`retry ${i + 1}/${tries} (${r ? r.status : 'network error'}), waiting ${wait / 1000}s`);
+    await sleep(wait);
   }
   throw new Error(`gave up on ${url}`);
 }
